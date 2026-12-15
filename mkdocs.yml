@@ -3,6 +3,9 @@ site_description: "An unofficial, plain-English field manual for UK Secure by De
 site_author: Iain Frame
 site_url: https://framey666.github.io/sbd-minus-smoke-and-mirrors/
 repo_url: https://github.com/framey666/sbd-minus-smoke-and-mirrors
+# Shown in the header next to the search box. It's a plain link: the theme's
+# usual star and fork counter is switched off in overrides/partials/source.html.
+repo_name: "Source on GitHub"
 copyright: "Unofficial. Not MOD or NCSC endorsed. Text CC BY 4.0, code MIT. Iain Frame, 2026."
 docs_dir: docs
 
@@ -12,6 +15,8 @@ theme:
   language: en
   # No web fonts: the site must not call out to Google Fonts (or anyone else).
   font: false
+  icon:
+    repo: fontawesome/brands/github
   features:
     - navigation.sections
     - navigation.top
@@ -35,6 +40,9 @@ markdown_extensions:
 # swaps each ```mermaid block for its picture. No diagram script in the browser.
 hooks:
   - hooks/static_diagrams.py
+  # Serves the data lists, lens scripts and licences from the site under
+  # files/, plus one zip, so they download even where GitHub is blocked.
+  - hooks/downloads.py
 
 extra_css:
   - assets/css/site.css
@@ -52,6 +60,7 @@ nav:
       - "7. Through-life": manual/07-through-life.md
   - "8. Measuring it": manual/08-measuring-it.md
   - The legacy lane: manual/legacy-lane.md
+  - Get the files: get-the-files.md
   - Appendices:
       - "A. Evidence test set": manual/appendix-a-evidence-tests.md
       - "B. Lenses": manual/appendix-b-lenses.md

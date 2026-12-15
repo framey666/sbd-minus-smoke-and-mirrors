@@ -90,6 +90,10 @@ def build(tests, full, partial, unknown):
     add("There are %d tests. That's deliberate. A test set you can read in one sitting "
         "gets used. A 4,000-row spreadsheet gets filled in." % len(tests))
     add("")
+    add("**Download:** [evidence-tests.csv](../files/evidence-tests.csv) (opens in Excel), "
+        "or [everything in one zip](../files/sbd-minus-smoke-and-mirrors-files.zip). "
+        "More on what's what in [Get the files](../get-the-files.md).")
+    add("")
     add("## How to use it")
     add("")
     add("- **Delivery teams:** work down your current step. Each test names the artefact "

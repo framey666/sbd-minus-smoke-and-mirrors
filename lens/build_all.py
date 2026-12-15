@@ -30,6 +30,15 @@ from sbd_data import BANNER, MANUAL, ROOT, load
 
 PAGE = os.path.join(MANUAL, "appendix-b-lenses.md")
 
+# The lists the website offers for download (see hooks/downloads.py).
+DOWNLOADS = [
+    "tests-by-csf-2.0.csv",
+    "tests-by-csf-1.1.csv",
+    "05-138-controls-and-tests.csv",
+    "csf-2.0-outcomes-without-a-test.csv",
+    "tests-without-a-05-138-link.csv",
+]
+
 
 def main():
     print(build_appendix.build_page())
@@ -53,6 +62,11 @@ def main():
         "Each lens below also comes as a plain list you can open in Excel, in the "
         "`lens/output` folder. Filter it, sort it, paste it into your own tracker. "
         "You don't need to run anything to use them.",
+        "",
+        "**Download the lists:** "
+        + ", ".join("[%s](../files/lens-output/%s)" % (n, n) for n in DOWNLOADS)
+        + ". Or [everything in one zip](../files/sbd-minus-smoke-and-mirrors-files.zip). "
+        "More on what's what in [Get the files](../get-the-files.md).",
         "",
         "| Lens | Question it answers | Most useful for |",
         "|---|---|---|",
