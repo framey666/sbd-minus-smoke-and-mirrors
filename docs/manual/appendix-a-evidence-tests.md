@@ -6,6 +6,8 @@ This is the book's single version of the truth. Each row is one test: a thing yo
 
 There are 67 tests. That's deliberate. A test set you can read in one sitting gets used. A 4,000-row spreadsheet gets filled in.
 
+**Download:** [evidence-tests.csv](../files/evidence-tests.csv) (opens in Excel), or [everything in one zip](../files/sbd-minus-smoke-and-mirrors-files.zip). More on what's what in [Get the files](../get-the-files.md).
+
 ## How to use it
 
 - **Delivery teams:** work down your current step. Each test names the artefact that answers it, so you produce one thing that satisfies several questions.

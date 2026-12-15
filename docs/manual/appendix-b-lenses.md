@@ -6,6 +6,8 @@ One list of tests, looked at three ways. That's what *map once, comply many* mea
 
 Each lens below also comes as a plain list you can open in Excel, in the `lens/output` folder. Filter it, sort it, paste it into your own tracker. You don't need to run anything to use them.
 
+**Download the lists:** [tests-by-csf-2.0.csv](../files/lens-output/tests-by-csf-2.0.csv), [tests-by-csf-1.1.csv](../files/lens-output/tests-by-csf-1.1.csv), [05-138-controls-and-tests.csv](../files/lens-output/05-138-controls-and-tests.csv), [csf-2.0-outcomes-without-a-test.csv](../files/lens-output/csf-2.0-outcomes-without-a-test.csv), [tests-without-a-05-138-link.csv](../files/lens-output/tests-without-a-05-138-link.csv). Or [everything in one zip](../files/sbd-minus-smoke-and-mirrors-files.zip). More on what's what in [Get the files](../get-the-files.md).
+
 | Lens | Question it answers | Most useful for |
 |---|---|---|
 | 1. CSF outcomes | Which tests tell me what evidence to look for when scoring CAAT? | DTSLs |
