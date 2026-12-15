@@ -1,6 +1,7 @@
 site_name: "Secure by Design, Minus the Smoke and Mirrors"
 site_description: "An unofficial, plain-English field manual for UK Secure by Design. Not MOD or NCSC endorsed."
 site_author: Iain Frame
+site_url: https://framey666.github.io/sbd-minus-smoke-and-mirrors/
 repo_url: https://github.com/framey666/sbd-minus-smoke-and-mirrors
 copyright: "Unofficial. Not MOD or NCSC endorsed. Text CC BY 4.0, code MIT. Iain Frame, 2026."
 docs_dir: docs
