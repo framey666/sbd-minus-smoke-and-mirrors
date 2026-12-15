@@ -1,0 +1,9 @@
+test,step,csf_2_0,test_text
+T1.04,1,GV.RM-02,"A risk appetite statement, per type of harm, is signed by the SRO"
+T1.05,1,GV.RM-03,The capability is registered and its CAAT record is open
+T2.03,2,GV.RM-06,The risk method is defined: likelihood and impact scales with written definitions tied to the appetite
+T3.08,3,GV.RM-05,Risks that land on other capabilities are communicated to their owners
+T4.06,4,PR.IR-01,Networks and environments are segmented to limit an attacker's movement
+T5.06,5,ID.RA-09,The integrity of hardware and software is checked before use
+T5.07,5,GV.SC-08,Contracts require suppliers to report incidents and vulnerabilities within set times
+T6.09,6,GV.RM-05,Test findings are shared with the Cyber Security Assessor

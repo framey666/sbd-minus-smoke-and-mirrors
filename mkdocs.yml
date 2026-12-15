@@ -1,0 +1,59 @@
+site_name: "Secure by Design, Minus the Smoke and Mirrors"
+site_description: "An unofficial, plain-English field manual for UK Secure by Design. Not MOD or NCSC endorsed."
+site_author: Iain Frame
+repo_url: https://github.com/framey666/sbd-minus-smoke-and-mirrors
+copyright: "Unofficial. Not MOD or NCSC endorsed. Text CC BY 4.0, code MIT. Iain Frame, 2026."
+docs_dir: docs
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: en
+  # No web fonts: the site must not call out to Google Fonts (or anyone else).
+  font: false
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+    - content.tabs.link
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: amber
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.superfences
+
+# Diagrams are drawn to SVG at build time (npm run diagrams), and this hook
+# swaps each ```mermaid block for its picture. No diagram script in the browser.
+hooks:
+  - hooks/static_diagrams.py
+
+extra_css:
+  - assets/css/site.css
+
+nav:
+  - Home: index.md
+  - Introduction: manual/00-introduction.md
+  - The seven steps:
+      - "1. Context": manual/01-context.md
+      - "2. Plan": manual/02-plan.md
+      - "3. Risk management": manual/03-risk-management.md
+      - "4. Define security controls": manual/04-define-controls.md
+      - "5. Supply chain": manual/05-supply-chain.md
+      - "6. Assure, verify, test": manual/06-assure-verify-test.md
+      - "7. Through-life": manual/07-through-life.md
+  - "8. Measuring it": manual/08-measuring-it.md
+  - The legacy lane: manual/legacy-lane.md
+  - Appendices:
+      - "A. Evidence test set": manual/appendix-a-evidence-tests.md
+      - "B. Lenses": manual/appendix-b-lenses.md
+      - Glossary: manual/glossary.md
+      - References: manual/references.md
+  - About: about.md

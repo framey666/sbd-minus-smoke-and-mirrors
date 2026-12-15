@@ -1,0 +1,36 @@
+function,outcome,note
+Detect,DE.AE-03,
+Detect,DE.AE-04,
+Detect,DE.AE-07,
+Detect,DE.AE-08,
+Detect,DE.CM-02,
+Detect,DE.CM-03,
+Detect,DE.CM-06,
+Govern,GV.OC-02,"Usually organisational: inherit it, with evidence (Chapter 4)"
+Govern,GV.OV-01,"Usually organisational: inherit it, with evidence (Chapter 4)"
+Govern,GV.OV-02,"Usually organisational: inherit it, with evidence (Chapter 4)"
+Govern,GV.PO-02,"Usually organisational: inherit it, with evidence (Chapter 4)"
+Govern,GV.RM-01,"Usually organisational: inherit it, with evidence (Chapter 4)"
+Govern,GV.RM-04,"Usually organisational: inherit it, with evidence (Chapter 4)"
+Govern,GV.RM-07,"Usually organisational: inherit it, with evidence (Chapter 4)"
+Govern,GV.SC-01,"Usually organisational: inherit it, with evidence (Chapter 4)"
+Govern,GV.SC-03,"Usually organisational: inherit it, with evidence (Chapter 4)"
+Protect,PR.AA-02,
+Protect,PR.AA-04,
+Protect,PR.DS-10,
+Protect,PR.IR-02,
+Protect,PR.IR-04,
+Protect,PR.PS-03,
+Protect,PR.PS-05,
+Recover,RC.CO-03,
+Recover,RC.CO-04,
+Recover,RC.RP-04,
+Recover,RC.RP-05,
+Recover,RC.RP-06,
+Respond,RS.AN-03,
+Respond,RS.AN-06,
+Respond,RS.AN-07,
+Respond,RS.AN-08,
+Respond,RS.CO-03,
+Respond,RS.MA-05,
+Respond,RS.MI-02,

@@ -1,0 +1,7 @@
+/* Pre-drawn diagrams: centred, never wider than the text column. */
+.md-typeset img.sbd-diagram {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1.2em auto;
+}

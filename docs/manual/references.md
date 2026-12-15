@@ -1,0 +1,62 @@
+> **Unofficial. Not MOD or NCSC endorsed.** All examples are notional. Any resemblance to a real programme would be deeply alarming.
+
+# References
+
+Everything this book relies on is public. If you can't find it on GOV.UK, ncsc.gov.uk, digital.mod.uk or a standards body's website, it isn't in here. Where a source has been updated since this was written, the newer version wins.
+
+ISO/IEC standards are referred to by clause or control ID only. Their text is copyright and isn't reproduced.
+
+## MOD
+
+| Source | What the book uses it for |
+|---|---|
+| MOD, *Industry Security Notice 2023/09: Secure by Design Requirements*, 21 July 2023, GOV.UK | The paragraph-numbered requirements quoted at the start of every step chapter |
+| MOD, *Industry Security Notice 2025/07: Implementation of Cyber Security Model version 4*, 26 November 2025, GOV.UK | CSM v4, the annual SAQ review, Def Stan 05-138 Issue 4 remediation timescales, and the CyDR name, Chapter 5 |
+| MOD, *Cyber Security Model* guidance, gov.uk/guidance/cyber-security-model, updated December 2026 | The supplier tool, and DCC as the primary organisational mechanism, Chapter 5 |
+| MOD, *JSP 440*, Leaflet 5C (Secure by Design), via digital.mod.uk | The policy that mandates Secure by Design in MOD |
+| MOD, *Secure by Design* guidance pages, digital.mod.uk: *What is Secure by Design*, *Who needs to do this*, *Capability registration*, *Assess your risk*, *CAAT maturity assessments* | Registration, CAAT, assessment frequency, evidence and the SRO's statement of assurance |
+| MOD, *Def Stan 05-138 Cyber Security for Defence Suppliers*, Issue 4, May 2024 | Supplier control levels 0 to 3 |
+| MOD, *Def Stan 05-138 Issue 4 Mapping v1*, GOV.UK | The CSF links behind the 05-138 column in Appendix A and Lens 2 in Appendix B |
+| MOD, *MOD works with industry to ensure supply chain is cyber secure*, press release, 9 December 2026, GOV.UK | Defence Cyber Certification, Chapter 5 |
+| Dstl, *Secure by Design Problem Book*, GOV.UK, April 2025 | Legacy and through-life problems, the legacy lane |
+
+## Cabinet Office and cross-government
+
+| Source | What the book uses it for |
+|---|---|
+| Cabinet Office, *Secure by Design principles*, security.gov.uk | The ten cross-government principles mapped against the seven MOD steps |
+| Cabinet Office, *National Cyber Action Plan*, CP 1733, 9 December 2026, GOV.UK | Supplier expectations, Cyber Essentials and DCC, Chapter 5 |
+| Cabinet Office, *Government Security Classifications Policy*, GOV.UK | Classification as one input to a supplier's level, Chapter 5 |
+| Cabinet Office, *Guidance on the Legacy IT Risk Assessment Framework*, GOV.UK, updated August 2026 | Triage of legacy systems, the legacy lane |
+
+## NCSC
+
+| Source | What the book uses it for |
+|---|---|
+| NCSC, *Cloud Security Principles*, ncsc.gov.uk | The 14-principle shared responsibility table, Chapters 1, 2, 4 and 5 |
+| NCSC, *Supply chain security guidance* (12 principles), ncsc.gov.uk | Supplier assurance, Chapter 5 |
+| NCSC, *Cyber Assessment Framework*, ncsc.gov.uk | Achieved / partly achieved / not achieved, and objectives C and D, Chapters 7 and 8 |
+| NCSC, *CHECK* penetration testing scheme, ncsc.gov.uk | ITHC providers, Chapter 6 |
+| NCSC, *Cyber Essentials*, ncsc.gov.uk (delivered by IASME) | The supplier baseline, Chapter 5 |
+| NCSC, *Obsolete products* device security guidance, ncsc.gov.uk | Containing old systems, the legacy lane |
+
+## Frameworks and standards
+
+| Source | What the book uses it for |
+|---|---|
+| NIST, *The NIST Cybersecurity Framework (CSF) 2.0*, CSWP 29, February 2024 | The book's control index |
+| NIST, *Framework for Improving Critical Infrastructure Cybersecurity*, version 1.1, April 2018 | The CSF 1.1 column, and today's CAAT question set |
+| NIST, *SP 800-37 Rev 2, Risk Management Framework for Information Systems and Organizations*, December 2018 | The *Prepare* step, inherited controls, entering the RMF at any step |
+| NIST, *SP 800-30 Rev 1, Guide for Conducting Risk Assessments*, September 2012 | Risk assessment method, Chapter 2 |
+| NIST, *SP 800-53 Rev 5, Security and Privacy Controls*, September 2020 | A catalogue to shop from, not a list to complete, Chapter 4 |
+| ISO/IEC 27001:2022 | Clause and control IDs only |
+| MITRE, *ATT&CK* knowledge base, attack.mitre.org | Attack sequencing in threat models and test scoping, Chapter 3 |
+| MITRE, *ATLAS*, atlas.mitre.org | Threats to AI systems, via the drone, Chapter 3 |
+| Lockheed Martin, *Cyber Kill Chain* | Attack sequencing, Chapter 3 |
+| CMMI Institute, *Capability Maturity Model Integration* | Where most people's idea of maturity "levels" comes from, Chapter 8 |
+
+## Other
+
+| Source | What the book uses it for |
+|---|---|
+| Australian Signals Directorate, *Managing the risks of legacy ICT: practitioner guidance*, cyber.gov.au | Compensating controls for old systems, the legacy lane |

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-labelledby="t">
+  <title id="t">Secure by Design, Minus the Smoke and Mirrors. Unofficial, not MOD or NCSC endorsed.</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101E36"/><stop offset="1" stop-color="#1C3357"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EAF1F6"/><stop offset="1" stop-color="#B9CAD8"/></linearGradient>
+    <radialGradient id="puff" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#F6EFE2" stop-opacity="0.5"/><stop offset="1" stop-color="#F6EFE2" stop-opacity="0"/></radialGradient>
+    <style>
+      .serif { font-family: Georgia, 'Bitstream Charter', 'DejaVu Serif', serif; }
+      .sans  { font-family: Inter, 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif; }
+    </style>
+  </defs>
+  <rect width="1280" height="640" fill="url(#sky)"/>
+  <rect width="1280" height="56" fill="#F2B544"/>
+  <text x="640" y="37" text-anchor="middle" class="sans" font-size="22" font-weight="700" letter-spacing="4" fill="#101E36">UNOFFICIAL · NOT MOD OR NCSC ENDORSED</text>
+  <text x="70" y="190" class="serif" font-size="74" fill="#F6EFE2">Secure by</text>
+  <text x="64" y="305" class="serif" font-size="128" font-weight="700" fill="#F6EFE2">Design</text>
+  <text x="72" y="370" class="serif" font-size="44" font-style="italic" fill="#E8684A">minus the</text>
+  <text x="68" y="450" class="serif" font-size="70" font-style="italic" fill="#E8684A">Smoke and Mirrors</text>
+  <text x="72" y="540" class="sans" font-size="26" fill="#F6EFE2" fill-opacity="0.85">A plain-English field manual for UK Secure by Design</text>
+  <text x="72" y="595" class="serif" font-size="30" fill="#F2B544">Iain Frame</text>
+  <g>
+    <circle cx="1150" cy="520" r="90" fill="url(#puff)"/>
+    <circle cx="1230" cy="440" r="80" fill="url(#puff)" opacity="0.7"/>
+    <ellipse cx="1010" cy="345" rx="125" ry="180" fill="url(#glass)" stroke="#F2B544" stroke-width="16"/>
+    <g class="sans" font-size="24" font-weight="700" text-anchor="middle" fill="#F6EFE2">
+      <rect x="935" y="215" width="150" height="42" rx="8" fill="#101E36"/><text x="1010" y="244">Threat</text>
+      <rect x="935" y="287" width="150" height="42" rx="8" fill="#101E36"/><text x="1010" y="316">Risk</text>
+      <rect x="935" y="359" width="150" height="42" rx="8" fill="#E8684A"/><text x="1010" y="388">Control</text>
+      <rect x="935" y="431" width="150" height="42" rx="8" fill="#101E36"/><text x="1010" y="460">Evidence</text>
+    </g>
+    <g stroke="#101E36" stroke-width="4" stroke-linecap="round" fill="none">
+      <path d="M1010 259V284M1002 276L1010 285L1018 276M1010 331V356M1002 348L1010 357L1018 348M1010 403V428M1002 420L1010 429L1018 420"/>
+    </g>
+  </g>
+</svg>

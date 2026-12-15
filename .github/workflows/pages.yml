@@ -1,0 +1,52 @@
+# Builds the website version of the book and publishes it with GitHub Pages.
+#
+# It only runs when someone presses "Run workflow" on the Actions tab, so
+# nothing is published by accident while the repository is private.
+# Before the first run: Settings > Pages > Source: GitHub Actions.
+
+name: Publish website
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements-docs.txt
+      # Diagrams are drawn to static SVG here, so the published site needs
+      # no diagram script and makes no outside requests. Versions are pinned
+      # in package.json and package-lock.json.
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - run: npm ci
+      - run: npm run diagrams
+      - run: mkdocs build --strict
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,14 @@
+{
+  "name": "sbd-minus-smoke-and-mirrors-site",
+  "private": true,
+  "description": "Build-time tools for the website version of the book. Not needed to read it or to run the lens scripts.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "diagrams": "node tools/render-diagrams.mjs"
+  },
+  "devDependencies": {
+    "@mermaid-js/mermaid-cli": "12.2.0",
+    "puppeteer": "25.19.0"
+  }
+}

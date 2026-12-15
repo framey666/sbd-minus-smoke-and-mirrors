@@ -1,0 +1,109 @@
+function,category,outcome,number_of_tests,tests
+Detect,DE.AE,DE.AE-01,0,
+Detect,DE.AE,DE.AE-02,1,T6.05
+Detect,DE.AE,DE.AE-03,0,
+Detect,DE.AE,DE.AE-04,0,
+Detect,DE.AE,DE.AE-05,1,T7.02
+Detect,DE.CM,DE.CM-01,1,T4.07
+Detect,DE.CM,DE.CM-02,0,
+Detect,DE.CM,DE.CM-03,0,
+Detect,DE.CM,DE.CM-04,2,T4.07; T7.08
+Detect,DE.CM,DE.CM-05,0,
+Detect,DE.CM,DE.CM-06,0,
+Detect,DE.CM,DE.CM-07,2,T4.07; T7.08
+Detect,DE.CM,DE.CM-08,0,
+Detect,DE.DP,DE.DP-01,0,
+Detect,DE.DP,DE.DP-02,0,
+Detect,DE.DP,DE.DP-03,0,
+Detect,DE.DP,DE.DP-04,0,
+Detect,DE.DP,DE.DP-05,0,
+Identify,ID.AM,ID.AM-01,1,T7.03
+Identify,ID.AM,ID.AM-02,1,T7.03
+Identify,ID.AM,ID.AM-03,1,T4.11
+Identify,ID.AM,ID.AM-04,2,T1.06; T4.10
+Identify,ID.AM,ID.AM-05,1,T3.01
+Identify,ID.AM,ID.AM-06,4,T2.01; T2.02; T5.10; T7.01
+Identify,ID.BE,ID.BE-01,1,T4.02
+Identify,ID.BE,ID.BE-02,1,T1.01
+Identify,ID.BE,ID.BE-03,1,T1.01
+Identify,ID.BE,ID.BE-04,1,T1.01
+Identify,ID.BE,ID.BE-05,1,T1.01
+Identify,ID.GV,ID.GV-01,1,T2.01
+Identify,ID.GV,ID.GV-02,1,T2.02
+Identify,ID.GV,ID.GV-03,2,T1.02; T3.07
+Identify,ID.GV,ID.GV-04,1,T1.05
+Identify,ID.RA,ID.RA-01,2,T6.02; T7.04
+Identify,ID.RA,ID.RA-02,1,T2.06
+Identify,ID.RA,ID.RA-03,2,T2.06; T3.02
+Identify,ID.RA,ID.RA-04,1,T3.04
+Identify,ID.RA,ID.RA-05,3,T3.03; T3.04; T7.07
+Identify,ID.RA,ID.RA-06,5,T3.05; T3.06; T4.01; T6.03; T6.08
+Identify,ID.RM,ID.RM-01,0,
+Identify,ID.RM,ID.RM-02,1,T1.04
+Identify,ID.RM,ID.RM-03,1,T1.04
+Identify,ID.SC,ID.SC-01,0,
+Identify,ID.SC,ID.SC-02,4,T4.02; T4.10; T5.01; T5.04
+Identify,ID.SC,ID.SC-03,1,T5.02
+Identify,ID.SC,ID.SC-04,4,T4.02; T5.04; T5.05; T5.09
+Identify,ID.SC,ID.SC-05,1,T5.07
+Protect,PR.AC,PR.AC-01,1,T4.03
+Protect,PR.AC,PR.AC-02,1,T4.12
+Protect,PR.AC,PR.AC-03,1,T4.03
+Protect,PR.AC,PR.AC-04,1,T4.03
+Protect,PR.AC,PR.AC-05,1,T4.06
+Protect,PR.AC,PR.AC-06,0,
+Protect,PR.AC,PR.AC-07,1,T4.03
+Protect,PR.AT,PR.AT-01,1,T7.11
+Protect,PR.AT,PR.AT-02,1,T2.05
+Protect,PR.AT,PR.AT-03,1,T2.05
+Protect,PR.AT,PR.AT-04,1,T2.05
+Protect,PR.AT,PR.AT-05,1,T2.05
+Protect,PR.DS,PR.DS-01,1,T4.04
+Protect,PR.DS,PR.DS-02,1,T4.04
+Protect,PR.DS,PR.DS-03,1,T7.12
+Protect,PR.DS,PR.DS-04,0,
+Protect,PR.DS,PR.DS-05,0,
+Protect,PR.DS,PR.DS-06,0,
+Protect,PR.DS,PR.DS-07,0,
+Protect,PR.DS,PR.DS-08,1,T5.06
+Protect,PR.IP,PR.IP-01,1,T4.05
+Protect,PR.IP,PR.IP-02,1,T4.09
+Protect,PR.IP,PR.IP-03,2,T4.05; T7.06
+Protect,PR.IP,PR.IP-04,2,T4.08; T6.06
+Protect,PR.IP,PR.IP-05,0,
+Protect,PR.IP,PR.IP-06,1,T7.12
+Protect,PR.IP,PR.IP-07,0,
+Protect,PR.IP,PR.IP-08,0,
+Protect,PR.IP,PR.IP-09,2,T6.07; T6.10
+Protect,PR.IP,PR.IP-10,6,T2.07; T6.01; T6.02; T6.04; T6.05; T6.11
+Protect,PR.IP,PR.IP-11,1,T7.11
+Protect,PR.IP,PR.IP-12,1,T7.04
+Protect,PR.MA,PR.MA-01,0,
+Protect,PR.MA,PR.MA-02,0,
+Protect,PR.PT,PR.PT-01,1,T4.07
+Protect,PR.PT,PR.PT-02,0,
+Protect,PR.PT,PR.PT-03,0,
+Protect,PR.PT,PR.PT-04,1,T4.06
+Protect,PR.PT,PR.PT-05,1,T4.08
+Recover,RC.CO,RC.CO-01,0,
+Recover,RC.CO,RC.CO-02,0,
+Recover,RC.CO,RC.CO-03,0,
+Recover,RC.IM,RC.IM-01,1,T7.10
+Recover,RC.IM,RC.IM-02,0,
+Recover,RC.RP,RC.RP-01,2,T6.07; T6.10
+Respond,RS.AN,RS.AN-01,1,T7.02
+Respond,RS.AN,RS.AN-02,0,
+Respond,RS.AN,RS.AN-03,0,
+Respond,RS.AN,RS.AN-04,1,T6.10
+Respond,RS.AN,RS.AN-05,1,T7.05
+Respond,RS.CO,RS.CO-01,0,
+Respond,RS.CO,RS.CO-02,1,T6.10
+Respond,RS.CO,RS.CO-03,0,
+Respond,RS.CO,RS.CO-04,0,
+Respond,RS.CO,RS.CO-05,0,
+Respond,RS.IM,RS.IM-01,2,T7.07; T7.10
+Respond,RS.IM,RS.IM-02,1,T7.10
+Respond,RS.MI,RS.MI-01,1,T6.10
+Respond,RS.MI,RS.MI-02,0,
+Respond,RS.MI,RS.MI-03,1,T6.03
+Respond,RS.RP,RS.RP-01,1,T6.05

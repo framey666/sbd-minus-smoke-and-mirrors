@@ -1,0 +1,107 @@
+function,category,outcome,number_of_tests,tests
+Detect,DE.AE,DE.AE-02,1,T6.05
+Detect,DE.AE,DE.AE-03,0,
+Detect,DE.AE,DE.AE-04,0,
+Detect,DE.AE,DE.AE-06,1,T7.02
+Detect,DE.AE,DE.AE-07,0,
+Detect,DE.AE,DE.AE-08,0,
+Detect,DE.CM,DE.CM-01,1,T4.07
+Detect,DE.CM,DE.CM-02,0,
+Detect,DE.CM,DE.CM-03,0,
+Detect,DE.CM,DE.CM-06,0,
+Detect,DE.CM,DE.CM-09,2,T4.07; T7.08
+Govern,GV.OC,GV.OC-01,1,T1.01
+Govern,GV.OC,GV.OC-02,0,
+Govern,GV.OC,GV.OC-03,2,T1.02; T3.07
+Govern,GV.OC,GV.OC-04,1,T1.01
+Govern,GV.OC,GV.OC-05,2,T1.01; T4.02
+Govern,GV.OV,GV.OV-01,0,
+Govern,GV.OV,GV.OV-02,0,
+Govern,GV.OV,GV.OV-03,4,T6.01; T7.07; T7.08; T7.09
+Govern,GV.PO,GV.PO-01,1,T2.01
+Govern,GV.PO,GV.PO-02,0,
+Govern,GV.RM,GV.RM-01,0,
+Govern,GV.RM,GV.RM-02,1,T1.04
+Govern,GV.RM,GV.RM-03,1,T1.05
+Govern,GV.RM,GV.RM-04,0,
+Govern,GV.RM,GV.RM-05,2,T3.08; T6.09
+Govern,GV.RM,GV.RM-06,1,T2.03
+Govern,GV.RM,GV.RM-07,0,
+Govern,GV.RR,GV.RR-01,3,T1.03; T3.06; T6.08
+Govern,GV.RR,GV.RR-02,4,T2.01; T2.02; T4.01; T7.01
+Govern,GV.RR,GV.RR-03,2,T2.02; T2.04
+Govern,GV.RR,GV.RR-04,1,T7.11
+Govern,GV.SC,GV.SC-01,0,
+Govern,GV.SC,GV.SC-02,1,T5.10
+Govern,GV.SC,GV.SC-03,0,
+Govern,GV.SC,GV.SC-04,1,T5.01
+Govern,GV.SC,GV.SC-05,1,T5.02
+Govern,GV.SC,GV.SC-06,1,T5.03
+Govern,GV.SC,GV.SC-07,4,T4.02; T4.10; T5.04; T5.05
+Govern,GV.SC,GV.SC-08,1,T5.07
+Govern,GV.SC,GV.SC-09,1,T5.09
+Govern,GV.SC,GV.SC-10,1,T5.08
+Identify,ID.AM,ID.AM-01,1,T7.03
+Identify,ID.AM,ID.AM-02,1,T7.03
+Identify,ID.AM,ID.AM-03,1,T4.11
+Identify,ID.AM,ID.AM-04,2,T1.06; T4.10
+Identify,ID.AM,ID.AM-05,1,T3.01
+Identify,ID.AM,ID.AM-07,1,T1.07
+Identify,ID.AM,ID.AM-08,1,T7.12
+Identify,ID.IM,ID.IM-01,2,T6.11; T7.10
+Identify,ID.IM,ID.IM-02,5,T2.07; T6.01; T6.02; T6.04; T6.05
+Identify,ID.IM,ID.IM-03,2,T7.07; T7.10
+Identify,ID.IM,ID.IM-04,2,T6.07; T6.10
+Identify,ID.RA,ID.RA-01,2,T6.02; T7.04
+Identify,ID.RA,ID.RA-02,1,T2.06
+Identify,ID.RA,ID.RA-03,2,T2.06; T3.02
+Identify,ID.RA,ID.RA-04,1,T3.04
+Identify,ID.RA,ID.RA-05,2,T3.03; T3.04
+Identify,ID.RA,ID.RA-06,5,T3.05; T3.06; T4.01; T6.03; T6.08
+Identify,ID.RA,ID.RA-07,1,T7.06
+Identify,ID.RA,ID.RA-08,1,T7.05
+Identify,ID.RA,ID.RA-09,1,T5.06
+Identify,ID.RA,ID.RA-10,1,T5.04
+Protect,PR.AA,PR.AA-01,1,T4.03
+Protect,PR.AA,PR.AA-02,0,
+Protect,PR.AA,PR.AA-03,1,T4.03
+Protect,PR.AA,PR.AA-04,0,
+Protect,PR.AA,PR.AA-05,1,T4.03
+Protect,PR.AA,PR.AA-06,1,T4.12
+Protect,PR.AT,PR.AT-01,1,T7.11
+Protect,PR.AT,PR.AT-02,1,T2.05
+Protect,PR.DS,PR.DS-01,1,T4.04
+Protect,PR.DS,PR.DS-02,1,T4.04
+Protect,PR.DS,PR.DS-10,0,
+Protect,PR.DS,PR.DS-11,2,T4.08; T6.06
+Protect,PR.IR,PR.IR-01,1,T4.06
+Protect,PR.IR,PR.IR-02,0,
+Protect,PR.IR,PR.IR-03,1,T4.08
+Protect,PR.IR,PR.IR-04,0,
+Protect,PR.PS,PR.PS-01,1,T4.05
+Protect,PR.PS,PR.PS-02,1,T7.04
+Protect,PR.PS,PR.PS-03,0,
+Protect,PR.PS,PR.PS-04,1,T4.07
+Protect,PR.PS,PR.PS-05,0,
+Protect,PR.PS,PR.PS-06,1,T4.09
+Recover,RC.CO,RC.CO-03,0,
+Recover,RC.CO,RC.CO-04,0,
+Recover,RC.RP,RC.RP-01,1,T6.07
+Recover,RC.RP,RC.RP-02,1,T6.10
+Recover,RC.RP,RC.RP-03,1,T6.06
+Recover,RC.RP,RC.RP-04,0,
+Recover,RC.RP,RC.RP-05,0,
+Recover,RC.RP,RC.RP-06,0,
+Respond,RS.AN,RS.AN-03,0,
+Respond,RS.AN,RS.AN-06,0,
+Respond,RS.AN,RS.AN-07,0,
+Respond,RS.AN,RS.AN-08,0,
+Respond,RS.CO,RS.CO-02,1,T6.10
+Respond,RS.CO,RS.CO-03,0,
+Respond,RS.MA,RS.MA-01,1,T6.05
+Respond,RS.MA,RS.MA-02,1,T7.02
+Respond,RS.MA,RS.MA-03,1,T6.10
+Respond,RS.MA,RS.MA-04,1,T6.10
+Respond,RS.MA,RS.MA-05,0,
+Respond,RS.MI,RS.MI-01,1,T6.10
+Respond,RS.MI,RS.MI-02,0,

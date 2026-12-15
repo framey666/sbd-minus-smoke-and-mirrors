@@ -1,0 +1,67 @@
+> **Unofficial. Not MOD or NCSC endorsed.** All examples are notional. Any resemblance to a real programme would be deeply alarming.
+
+# Glossary
+
+Defence runs on acronyms, and security runs on more of them. Here's every one this book uses, in plain words. Where a term has an official definition, that wins: these are here to get you through the sentence, not to settle an argument.
+
+| Term | What it means | Where it comes up |
+|---|---|---|
+| 05-138 | See *Def Stan 05-138* | |
+| Accreditation | The old way: an accreditor looked at your system, accepted the risk on the organisation's behalf and let you into service. Replaced in MOD by Secure by Design | Introduction |
+| Appetite (risk appetite) | How much risk the SRO is willing to accept, per type of harm, written in plain words. Everything else is scored against it | Chapters 1, 3, 8 |
+| Artefact | A document, record or other piece of evidence the process produces. Fewer, better artefacts beat more | Throughout |
+| ATLAS | MITRE ATLAS: a catalogue of attacks on AI and machine learning systems, in the style of ATT&CK | Chapter 3 (the drone) |
+| ATT&CK | MITRE's catalogue of real attacker techniques, used to sequence attacks in threat models and test scopes | Chapter 3 |
+| AtO | Authorisation to Operate: the decision that a capability can go live, with the risks known and accepted | Chapters 6, 8 |
+| BC/DR | Business continuity and disaster recovery: how the capability keeps going, or gets going again, after something bad happens | Chapters 4, 6 |
+| CADMID/T | The MOD equipment lifecycle: Concept, Assessment, Demonstration, Manufacture, In-service, Disposal (T for Termination, in the IT variant) | Introduction, Chapter 7 |
+| CAF | NCSC's Cyber Assessment Framework: outcomes judged achieved, partially achieved or not achieved | Chapters 7, 8 |
+| CAAT | Cyber Activity and Assurance Tracker: MOD's tool for recording Secure by Design activity and maturity scores. It records what you say; it doesn't check it | Chapters 1, 6, 7, 8 |
+| Capability | The thing being delivered: a system, a service, a piece of equipment, or all three | Throughout |
+| CHECK | NCSC's scheme for approved penetration testing companies. MOD ITHCs use CHECK providers or specialist military units | Chapter 6 |
+| CIA | Confidentiality, integrity and availability: the three ways data or a system can be harmed | Chapter 3 |
+| Context statement | One page saying what the capability is for, where its edges are, what data it holds, who's involved and what it depends on | Chapter 1 |
+| Control | Something that reduces a risk: a technical measure, a process or a person doing a job. Every control should trace to a risk or a requirement | Chapter 4 |
+| CRP | Cyber Risk Profile: the Def Stan 05-138 level (0 to 3) a contract requires, set by MOD's risk assessment for that contract | Chapter 5 |
+| CSA | Cyber Security Assessor: the MOD role that receives test findings and supports pan-Defence analysis | Chapter 6 |
+| CSF | NIST Cybersecurity Framework. This book indexes to CSF 2.0, with 1.1 alongside | Introduction, Appendices |
+| CSM | Cyber Security Model: MOD's process for setting a contract's Cyber Risk Profile and assuring suppliers against it. Version 4 reinstated by ISN 2025/07 from 3 December 2025 | Chapter 5 |
+| CSPs | NCSC's 14 Cloud Security Principles, used in this book as a shared responsibility checklist | Chapters 1, 2, 4, 5 |
+| CyDR | Directorate of Cyber Defence and Risk, in Defence Digital. Where capabilities are registered, and the contact for the Cyber Security Model. Name as given in ISN 2025/07; some older GOV.UK pages say "Cyber Defence and Resilience" | Chapter 1, Chapter 5 |
+| CySAAS | Cyber Security and Assurance Service, part of CyDR. The successor to the old accreditors | Introduction, Chapter 6 |
+| DART | The assurance tool before CAAT. Records were migrated across | Legacy lane |
+| DCC | Defence Cyber Certification: a supplier's organisation-wide cyber certification, delivered through IASME, Levels 0 to 3 | Chapter 5 |
+| DCPP | Defence Cyber Protection Partnership: the earlier MOD and industry scheme behind Def Stan 05-138 and the SAQ. Its processes now run as the Cyber Security Model | Chapter 5 |
+| Def Stan 05-138 | MOD's cyber security standard for suppliers. Issue 4 sets controls at Levels 0 to 3 | Chapter 5, Appendices |
+| DEFCON | A standard MOD contract condition, such as DEFCON 658 (cyber) | Chapter 5 |
+| DLOD | Defence Lines of Development: training, equipment, personnel, information, concepts and doctrine, organisation, infrastructure, logistics, plus interoperability. Security touches all of them | Chapter 7 |
+| DPIA | Data Protection Impact Assessment, required when personal data is processed in risky ways | Chapter 3 |
+| DTL | Delivery Team Leader: runs the delivery team and carries much of the ISN's responsibility | Throughout |
+| DTSL | Delivery Team Security Lead: the person who actually does most of what this book describes | Throughout |
+| Evidence test | One thing you can show, or can't. The book's 67 tests are in Appendix A | Chapter 8, Appendix A |
+| GSCP | Government Security Classifications Policy: the scheme that defines OFFICIAL and the other markings | Chapter 5 |
+| HSM | Hardware security module: a tamper-resistant box for keeping keys safe | Chapters 4, 8 |
+| IASME | The organisation that runs Cyber Essentials and DCC certification | Chapter 5 |
+| Inherited control | A control provided by someone else (the enterprise, a cloud provider, a supplier) that your capability relies on. You still need their evidence | Chapter 4 |
+| ISMS | Information security management system, as in ISO/IEC 27001 | Chapter 4 |
+| ISN 2023/09 | MOD's Industry Security Notice *Secure by Design Requirements*, July 2023: the public, paragraph-numbered source this book quotes | Every step chapter |
+| ITHC | IT Health Check: vulnerability assessment, configuration review and penetration testing, usually by a CHECK provider | Chapters 6, 7 |
+| JSP 440 Leaflet 5C | The MOD policy leaflet that mandates Secure by Design | Introduction |
+| Legacy lane | This book's route for capabilities already in service before Secure by Design | Legacy lane chapter |
+| Lens | A way of looking at the one set of tests through a particular framework. See Appendix B | Appendix B |
+| Lines of assessment | First line: the delivery team and SRO. Second line: CySAAS spot checks. Third line: independent assessment, kept for high-threat cases or on request. This is the book's understanding; confirm it locally | Chapter 6 |
+| Maturity level | In this book, the highest evidence test a control passes, 0 to 4 | Chapter 8 |
+| NCSC | National Cyber Security Centre, part of GCHQ. Successor to CESG | Throughout |
+| NIST | US National Institute of Standards and Technology, publisher of CSF and the SP 800 series | Throughout |
+| OSD | Out-of-service date: when the capability is planned to leave service. Matters a lot in the legacy lane | Chapter 7, Legacy lane |
+| Residual risk | The risk left after controls, which the SRO accepts or doesn't | Chapter 3 |
+| RMF | NIST Risk Management Framework (SP 800-37). Its *Prepare* step is where MOD's foundation questions come from | Introduction, Chapter 8 |
+| SAL | Security Aspects Letter: tells a supplier what's sensitive about a contract. It doesn't say how to protect it, so requirements must go with it | Chapter 5 |
+| SAQ | Supplier Assurance Questionnaire: the self-declared, per-contract evidence against Def Stan 05-138 under the Cyber Security Model. Live, with annual review, under ISN 2025/07. May be replaced as DCC matures | Chapter 5 |
+| SbD | Secure by Design | Everywhere |
+| SMP | Security Management Plan: who does what, how risk is judged, which control index, when you'll review | Chapter 2 |
+| SRO | Senior Responsible Owner: accountable for the capability, including its cyber risk. Usually double-hatted | Throughout |
+| Statement of assurance | The SRO's endorsement of a CAAT report. Only endorsed reports go to major milestones | Chapter 8 |
+| Step | One of MOD's seven Secure by Design stages, 1 Context to 7 Through-life. The ISN calls them principles; this book says *steps* to avoid confusion with the Cabinet Office's ten principles | Introduction |
+| Threat model | A picture of how an attacker would go after the things that matter, and where | Chapter 3 |
+| TLB | Top Level Budget: a major MOD budget area, such as a front-line command | Chapter 3 |

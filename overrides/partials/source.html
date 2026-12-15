@@ -1,0 +1,14 @@
+{#-
+  Plain link to the repository. The theme's own version asks api.github.com
+  for star and fork counts from the reader's browser; we don't want the site
+  making any outside calls, so this one is just a link.
+-#}
+<a href="{{ config.repo_url }}" title="{{ lang.t('source') }}" class="md-source">
+  <div class="md-source__icon md-icon">
+    {% set icon = config.theme.icon.repo or "fontawesome/brands/git-alt" %}
+    {% include ".icons/" ~ icon ~ ".svg" %}
+  </div>
+  <div class="md-source__repository">
+    {{ config.repo_name }}
+  </div>
+</a>
