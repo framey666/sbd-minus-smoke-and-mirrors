@@ -8,7 +8,7 @@ The trebuchet, the drone and the goat are good for making a point. They're less 
 
 So here is something you'll actually meet: a cloud-hosted maintenance tracking system with tablets in the field, a supplier running it, and a cable into a database that is older than some of the engineers using it. Every part of this example is boring on purpose. Boring systems are where most of the real risk lives, because nobody thinks they're worth a threat model.
 
-This page follows Chapter 3's steps 1 to 4 (categorise, assess the threat, model the threat, write the risks) and stops at the hand-off to the risk register. A later worked example will run the book's lens scripts over the same system.
+This page follows Chapter 3's steps 1 to 4 (categorise, assess the threat, model the threat, write the risks) and stops at the hand-off to the risk register. [Worked example 2](worked-example-lenses.md) runs the book's lens scripts over the same system.
 
 ## The system, in one paragraph
 

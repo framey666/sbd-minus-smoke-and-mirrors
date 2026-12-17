@@ -15,20 +15,29 @@ It will:
     2. rebuild Appendix A (the evidence test set)
     3. run the three lenses and write their lists into lens/output
     4. rebuild Appendix B (the lenses)
+    5. run Lens 4 over each worked example's risks and controls, and refresh
+       the generated tables on that example's page
 
-It reads the files in data/ and writes only to lens/output/ and two pages in
+It reads the files in data/ and writes only to lens/output/ and to pages in
 docs/manual/. It touches nothing else.
 """
 
 import os
 
 import build_appendix
+import lens_capability
 import lens_framework
 import lens_gaps
 import lens_supplier
 from sbd_data import BANNER, MANUAL, ROOT, load
 
 PAGE = os.path.join(MANUAL, "appendix-b-lenses.md")
+
+# Worked examples that Lens 4 runs over: (name in data/examples, the
+# supplier's contracted 05-138 level, the page whose tables it refreshes).
+WORKED_EXAMPLES = [
+    ("spanner", "L2", "worked-example-lenses.md"),
+]
 
 # The lists the website offers for download (see hooks/downloads.py).
 DOWNLOADS = [
@@ -73,6 +82,9 @@ def main():
         "| 1. CSF outcomes | Which tests tell me what evidence to look for when scoring CAAT? | DTSLs |",
         "| 2. 05-138 levels | Which of my contracted controls line up with the tests? | Suppliers |",
         "| 3. Gaps | What isn't covered, and is that on purpose? | Everyone |",
+        "| 4. One capability | For my risks and controls: what's my CAAT target, what can "
+        "my supplier reuse, and what does my SRO need to decide? | Everyone; see "
+        "[worked example 2](worked-example-lenses.md) |",
         "",
     ]
     outro = [
@@ -89,6 +101,17 @@ def main():
     with open(PAGE, "w", encoding="utf-8") as f:
         f.write("\n".join(intro + sections + outro))
     print("Wrote %s and %d lists in lens/output." % (os.path.relpath(PAGE, ROOT), len(files)))
+
+    for name, level, page in WORKED_EXAMPLES:
+        written, md = lens_capability.run(name, level, tests, controls)
+        if written is None:
+            print("Problems in the %s example, so its page was left alone:" % name)
+            for p in md:
+                print("  - " + p)
+            continue
+        lens_capability.fill_page(os.path.join(MANUAL, page), md)
+        print("Ran Lens 4 over %s: refreshed docs/manual/%s and %d lists." % (
+            name, page, len(written)))
 
 
 if __name__ == "__main__":

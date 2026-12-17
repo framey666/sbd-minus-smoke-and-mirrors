@@ -13,6 +13,7 @@ Each lens below also comes as a plain list you can open in Excel, in the `lens/o
 | 1. CSF outcomes | Which tests tell me what evidence to look for when scoring CAAT? | DTSLs |
 | 2. 05-138 levels | Which of my contracted controls line up with the tests? | Suppliers |
 | 3. Gaps | What isn't covered, and is that on purpose? | Everyone |
+| 4. One capability | For my risks and controls: what's my CAAT target, what can my supplier reuse, and what does my SRO need to decide? | Everyone; see [worked example 2](worked-example-lenses.md) |
 
 ## Lens 1: the tests as CSF outcomes
 

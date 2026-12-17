@@ -1,0 +1,25 @@
+risk,short_name,priority,control,control_text,delivered_by,target,due_by_service,score,status,evidence
+R1,False maintenance sign-off returns unsafe equipment to use,High,C01,Individual sign-in and re-authentication at sign-off,Shared,3,2,2,On track,Design note and acceptance test record from the last release
+R1,False maintenance sign-off returns unsafe equipment to use,High,C02,Second-person countersign for safety-critical tasks,MOD,3,2,1,Short now,Agreed at the design review; not yet built into the app
+R1,False maintenance sign-off returns unsafe equipment to use,High,C03,Append-only record history,Supplier,3,2,2,On track,Control statement and test record from build acceptance
+R1,False maintenance sign-off returns unsafe equipment to use,High,C04,"Sync conflicts queued for review, never silently resolved",Supplier,3,2,1,Short now,Defect raised; fix planned for the next release
+R1,False maintenance sign-off returns unsafe equipment to use,High,C05,Sign-off checks reviewed by supervisors,MOD,3,2,0,Short now,Not started
+R2,Supplier admin phished; records and backups encrypted,High,C06,Contract requirements for supplier access,MOD,3,2,2,On track,Contract schedule with security requirements; checked at contract award
+R2,Supplier admin phished; records and backups encrypted,High,C07,Phishing-resistant MFA for supplier admins,Supplier,3,2,2,On track,Configuration export and test record
+R2,Supplier admin phished; records and backups encrypted,High,C08,Just-in-time admin access approved by MOD,Shared,3,2,1,Short now,Process written; standing admin accounts still exist
+R2,Supplier admin phished; records and backups encrypted,High,C09,"Immutable backups in a separate account, restore tested",Supplier,3,2,2,On track,Backup design and one restore test record
+R2,Supplier admin phished; records and backups encrypted,High,C10,MOD visibility of supplier admin activity,Shared,3,2,0,Short now,No log feed to MOD yet (flow F8)
+R3,Connector used as a bridge into Doris and the MOD network,High,C11,Brokered interface allowing only named calls to Doris,Shared,4,2,1,Short now,Designed; the general-purpose VPN is still in use
+R3,Connector used as a bridge into Doris and the MOD network,High,C12,Least-privilege service account on Doris,MOD,4,2,1,Short now,Account narrowed in part; Doris limits how far
+R3,Connector used as a bridge into Doris and the MOD network,High,C13,"Connector credentials in a credential vault, rotated",Supplier,4,2,2,On track,Vault configuration and rotation test record
+R3,Connector used as a bridge into Doris and the MOD network,High,C14,Doris segmented from the wider network,MOD,4,2,2,On track,Network design and firewall rule review record
+R3,Connector used as a bridge into Doris and the MOD network,High,C15,Connector activity monitored,Shared,4,2,1,Short now,Connector logs exist; nobody reviews them yet
+R4,Fleet availability picture mapped by a hostile state,Medium,C16,SRO and data owner decide how the aggregate is handled,MOD,2,2,1,Short now,Question raised with the SRO; decision pending
+R4,Fleet availability picture mapped by a hostile state,Medium,C17,Role-based access by fleet,Supplier,2,2,2,At target,Role design and access test record
+R4,Fleet availability picture mapped by a hostile state,Medium,C18,Exports limited to what the dashboard needs,Supplier,2,2,2,At target,Export specification and test record
+R4,Fleet availability picture mapped by a hostile state,Medium,C19,Bulk-read alerts,Supplier,2,2,0,Short now,Not started
+R5,Malicious code shipped through the supplier's build pipeline,Medium,C20,"Secure development requirements in the contract, including a software bill of materials",Shared,3,2,2,On track,Contract schedule and first software bill of materials
+R5,Malicious code shipped through the supplier's build pipeline,Medium,C21,Signed builds checked before MOD's tablet management will deploy them,Shared,3,2,2,On track,Signing design and a rejected unsigned build in the test record
+R5,Malicious code shipped through the supplier's build pipeline,Medium,C22,Supplier assurance at step 5,MOD,3,2,2,On track,Supplier assurance record for Sprocket & Daughters
+R6,Stolen tablet's offline cache read,Low,C23,Managed tablets with encryption and remote wipe (inherited from MOD tablet management),MOD,2,2,3,At target,Tablet management service's compliance reports from the last two quarters
+R6,Stolen tablet's offline cache read,Low,C24,Offline cache limited to the engineer's own jobs and a few days,Supplier,2,2,2,At target,Design note and test record

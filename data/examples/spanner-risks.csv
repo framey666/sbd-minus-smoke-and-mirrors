@@ -1,0 +1,7 @@
+risk,short_name,priority,impact,capable_adapting_threat,threats
+R1,False maintenance sign-off returns unsafe equipment to use,High,5,no,TH01; TH03; TH04
+R2,Supplier admin phished; records and backups encrypted,High,4,no,TH05; TH06; TH11
+R3,Connector used as a bridge into Doris and the MOD network,High,5,yes,TH08; TH09; TH10
+R4,Fleet availability picture mapped by a hostile state,Medium,3,yes,TH12; TH13
+R5,Malicious code shipped through the supplier's build pipeline,Medium,4,no,TH07
+R6,Stolen tablet's offline cache read,Low,2,no,TH01; TH02
