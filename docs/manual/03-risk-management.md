@@ -259,6 +259,10 @@ The third one is the interesting one. Nothing is "hacked". The system works perf
 
 Nobody could score the likelihood with confidence, so the team scored it high, wrote down why, and flagged each one as an assumption for step 6 to test. An honest "we don't know yet" beats a precise number made up in a workshop.
 
+### A full worked example
+
+The trebuchet shows the shape. For a complete threat model of an ordinary system, start to finish, with every flow walked and the worst routes sequenced in ATT&CK, see [Worked example 1: threat modelling a maintenance tracker](worked-example-threat-model.md).
+
 ## Legacy lane
 
 > **Already in service?** This is where a legacy system spends most of its onboarding effort. Pull every assumption out of the old accreditation ("it's isolated", "the vendor patches it"), test each against the running system, and turn the broken or untestable ones into risks. Treatment options are wider and blunter than for new systems: fix, contain, accept until a date, or retire. Every acceptance gets an expiry date. See [The legacy lane](legacy-lane.md).
