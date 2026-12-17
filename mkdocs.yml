@@ -60,6 +60,8 @@ nav:
       - "7. Through-life": manual/07-through-life.md
   - "8. Measuring it": manual/08-measuring-it.md
   - The legacy lane: manual/legacy-lane.md
+  - Worked examples:
+      - "1. Threat model: maintenance tracker": manual/worked-example-threat-model.md
   - Get the files: get-the-files.md
   - Appendices:
       - "A. Evidence test set": manual/appendix-a-evidence-tests.md
