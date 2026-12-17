@@ -34,12 +34,18 @@ SINGLE_FILES = [
     ("lens/output/05-138-controls-and-tests.csv", "lens-output/05-138-controls-and-tests.csv"),
     ("lens/output/csf-2.0-outcomes-without-a-test.csv", "lens-output/csf-2.0-outcomes-without-a-test.csv"),
     ("lens/output/tests-without-a-05-138-link.csv", "lens-output/tests-without-a-05-138-link.csv"),
+    ("data/examples/spanner-risks.csv", "examples/spanner-risks.csv"),
+    ("data/examples/spanner-controls.csv", "examples/spanner-controls.csv"),
+    ("lens/output/spanner-sro-view.csv", "lens-output/spanner-sro-view.csv"),
+    ("lens/output/spanner-caat-view.csv", "lens-output/spanner-caat-view.csv"),
+    ("lens/output/spanner-supplier-view.csv", "lens-output/spanner-supplier-view.csv"),
     ("lens/sbd_data.py", "lens/sbd_data.py"),
     ("lens/build_all.py", "lens/build_all.py"),
     ("lens/build_appendix.py", "lens/build_appendix.py"),
     ("lens/lens_framework.py", "lens/lens_framework.py"),
     ("lens/lens_supplier.py", "lens/lens_supplier.py"),
     ("lens/lens_gaps.py", "lens/lens_gaps.py"),
+    ("lens/lens_capability.py", "lens/lens_capability.py"),
     # Served as .txt so browsers show them rather than treating them as pages.
     ("LICENSE", "LICENSE-code-MIT.txt"),
     ("LICENSE-CONTENT.md", "LICENSE-content-CC-BY-4.0.txt"),
@@ -48,7 +54,7 @@ SINGLE_FILES = [
 # What goes in the zip, keeping the repository's folder layout so the
 # scripts still work from an unzipped copy.
 ZIP_TOP_FILES = ["README.md", "LICENSE", "LICENSE-CONTENT.md"]
-ZIP_FOLDERS = [("data", ".csv"), ("lens", ".py"), ("lens/output", ".csv"), ("docs/manual", ".md")]
+ZIP_FOLDERS = [("data", ".csv"), ("data/examples", ".csv"), ("lens", ".py"), ("lens/output", ".csv"), ("docs/manual", ".md")]
 
 # A fixed date inside the zip, so the same files always make the same zip.
 ZIP_DATE = (2026, 1, 1, 0, 0, 0)

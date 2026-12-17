@@ -62,6 +62,7 @@ nav:
   - The legacy lane: manual/legacy-lane.md
   - Worked examples:
       - "1. Threat model: maintenance tracker": manual/worked-example-threat-model.md
+      - "2. Lenses: maintenance tracker": manual/worked-example-lenses.md
   - Get the files: get-the-files.md
   - Appendices:
       - "A. Evidence test set": manual/appendix-a-evidence-tests.md

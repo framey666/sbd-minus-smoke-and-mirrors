@@ -24,13 +24,15 @@ Some mail guards and web proxies take a dim view of zips with scripts inside. If
 | [05-138-controls-and-tests.csv](files/lens-output/05-138-controls-and-tests.csv) | Each Def Stan 05-138 control, its levels, and the tests that line up with it | [Appendix B, Lens 2](manual/appendix-b-lenses.md) |
 | [csf-2.0-outcomes-without-a-test.csv](files/lens-output/csf-2.0-outcomes-without-a-test.csv) | CSF 2.0 outcomes with no test, for you to decide whether that's a gap | [Appendix B, Lens 3](manual/appendix-b-lenses.md) |
 | [tests-without-a-05-138-link.csv](files/lens-output/tests-without-a-05-138-link.csv) | Tests that no 05-138 control maps to | [Appendix B, Lens 3](manual/appendix-b-lenses.md) |
+| [spanner-risks.csv](files/examples/spanner-risks.csv), [spanner-controls.csv](files/examples/spanner-controls.csv) | The notional SPANNER risk register and control list. Copy and rename them to run Lens 4 on your own capability | [Worked example 2](manual/worked-example-lenses.md) |
+| [spanner-sro-view.csv](files/lens-output/spanner-sro-view.csv), [spanner-caat-view.csv](files/lens-output/spanner-caat-view.csv), [spanner-supplier-view.csv](files/lens-output/spanner-supplier-view.csv) | Lens 4's three views of SPANNER: per risk for the SRO, per CSF outcome for CAAT, per control for the supplier | [Worked example 2](manual/worked-example-lenses.md) |
 | [def-stan-05-138-csf.csv](files/def-stan-05-138-csf.csv) | 05-138 control IDs, short names, levels and CSF links, from MOD's published Issue 4 mapping. No requirement text. | [Appendix A](manual/appendix-a-evidence-tests.md) |
 
 They're CSV: plain text in columns. Excel, LibreOffice and Notepad all open them. If your browser shows the text instead of downloading it, right-click the link and choose *Save link as*.
 
 ## The scripts (optional, honestly)
 
-You never have to run a script to use this book. They only exist to rebuild the appendix pages and the lists above after someone changes the tests. They need Python 3 and nothing else: no extra packages, no internet, no admin rights. Each is short and commented, so you or your IT security team can read the lot before running anything.
+You never have to run a script to use this book. Most of them only exist to rebuild the appendix pages and the lists above after someone changes the tests. The exception is Lens 4, which you can point at your own capability's risks and controls ([worked example 2](manual/worked-example-lenses.md) shows how). They need Python 3 and nothing else: no extra packages, no internet, no admin rights. Each is short and commented, so you or your IT security team can read the lot before running anything.
 
 | Script | What it does |
 |---|---|
@@ -39,6 +41,7 @@ You never have to run a script to use this book. They only exist to rebuild the 
 | [lens_framework.py](files/lens/lens_framework.py) | Lens 1: tests by CSF outcome |
 | [lens_supplier.py](files/lens/lens_supplier.py) | Lens 2: tests by 05-138 control and level |
 | [lens_gaps.py](files/lens/lens_gaps.py) | Lens 3: gaps, both ways |
+| [lens_capability.py](files/lens/lens_capability.py) | Lens 4: one capability's risks and controls, as SRO, CAAT and supplier views |
 | [sbd_data.py](files/lens/sbd_data.py) | Shared helpers: reads the lists, checks CSF IDs |
 
 The scripts expect the repository's folder layout (`data/`, `lens/`, `docs/manual/`), so the zip is the easier route if you want to run them. From the unzipped folder, type `python lens/build_all.py`.

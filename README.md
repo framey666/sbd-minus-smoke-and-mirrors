@@ -42,7 +42,7 @@ The scripts are there for one job: keeping a page tidy and consistent when someo
 
 - No extra software to install, no add-ons, no internet connection.
 - No administrator rights.
-- They read two lists in the `data` folder and write two pages in the `docs` folder and a few lists in `lens/output`. They don't touch anything else on your machine.
+- They read the lists in the `data` folder and write a few pages in the `docs` folder and some lists in `lens/output`. They don't touch anything else on your machine.
 - Each script is short, plain and commented, so you (or your IT security team) can read the whole thing in a few minutes before running it.
 
 To run it, open a command prompt in the book's folder and type:
