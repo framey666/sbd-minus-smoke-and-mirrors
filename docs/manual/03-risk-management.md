@@ -166,6 +166,8 @@ For each top risk, give the SRO one page that answers three questions:
 
 That's it. No average scores, no spider diagrams, no maturity levels rolled up across unrelated controls. A residual risk per risk, in words, against an appetite they set. That's something a busy colonel can actually decide on.
 
+Chapter 8 has [a one-page brief you can hand to your SRO](08-measuring-it.md#the-one-page-brief-for-your-sro), explaining why they should ask for this page rather than a dashboard.
+
 ## The trap
 
 The template register. Fifty risks copied from another programme or a generic library, scored in an afternoon, owned by "the SRO", reviewed by changing the date. It looks thorough. It tells you nothing about this capability, and because it looks thorough, nobody questions it.
