@@ -10,6 +10,60 @@ The usual scene goes like this. A workshop. A long spreadsheet. Someone reads ou
 
 None of that is anyone's fault. People were handed a maturity tool with no guidance on how to score it, and they did their best. This chapter supplies the missing guidance.
 
+It starts with a page for the person who signs the report, because everything else in the chapter exists to give them something real to sign.
+
+## The one-page brief for your SRO
+
+This section is written to the SRO, not to you. Print it, forward it, or leave it artfully on their desk. The rest of the chapter is how you produce what it asks for.
+
+> **For the SRO.** About one page. No acronyms you weren't already issued with.
+
+You own the cyber risk for this capability. Every quarter you'll be asked to endorse a CAAT (Cyber Activity and Assurance Tracker) report through a statement of assurance, and the MOD guidance says plainly that the tracker "does not provide assurance or validation". It records what the team says. Your signature is what turns it into a decision. So it's worth knowing what you're signing.
+
+There are two questions you could be answering when you sign:
+
+| Looking back | Looking forward |
+|---|---|
+| "Did we follow the rules?" | "What risk am I accepting, and is it within my appetite?" |
+
+Secure by Design exists to answer the second one. That doesn't make rules the enemy. Def Stan 05-138, Defence Cyber Certification and Cyber Essentials are measurable, contracts need them, and meeting them is useful evidence. The trouble starts when a control is in place because it was on a list, not because a risk or requirement needed it. Then you can tick every box and still not know what's left.
+
+### Why green can mislead you
+
+Nobody is trying to fool you. The system rewards passing the next gate, so over time reports get very good at passing gates. Here's where that shows:
+
+| What you're shown | What it can hide | Ask for instead |
+|---|---|---|
+| A category score of 3.2 | Four strong controls and one at 0. The attacker only needs the 0 | The lowest score in each category, with the range |
+| "Target 3" everywhere | Effort spread evenly, whatever the controls protect. Nobody knows where the 3 came from | Each control's target, and the risk that set it |
+| Scores up since last quarter | Scores that rose before a gate with no new evidence | What evidence changed, not just what number changed |
+| A green RAG | That the report was complete, not that the risk is acceptable | Residual risk per risk, against your appetite |
+| A thick evidence pack | Money spent writing documents rather than testing and watching | Test results and monitoring records |
+
+### What to ask for
+
+One page: the gap list. For each control below its target, one line with:
+
+- the risk it affects, and what the gap means for that risk
+- the residual risk, and whether it's inside your appetite
+- the action, an owner and a date
+
+If every line is inside appetite, you can endorse with a clear conscience. If one isn't, that's the decision you're actually being asked to make: fund the fix, accept the risk for a stated period, or change how the capability is used.
+
+### Five questions before you sign
+
+1. Which controls are below target, and which risks does that touch?
+2. For each of those risks, is what's left within my appetite?
+3. Where did the targets come from?
+4. Show me the evidence for one score I pick. (It should take minutes.)
+5. What changed since last quarter, and what evidence changed with it?
+
+### One thing only you can do
+
+Make it safe to report a low score. A control honestly at 1, with evidence and a plan, is a good report. A 3 with nothing behind it is a bad one, however nice it looks on the spider diagram. If the honest 1 gets a harder time, your team will learn to send you 3s, and you'll be signing off risk you can't see.
+
+*End of the brief. Back to the DTSL.*
+
 ## What the policy says
 
 The public MOD guidance on CAAT (the Cyber Activity and Assurance Tracker) is short, and worth knowing precisely.
