@@ -181,7 +181,7 @@ flowchart TB
 
 **7. Give the SRO the gap list, not the spider.** The SRO's statement of assurance is a real decision, and it should be made on the real information: which controls are below target, which risks that leaves partly covered, and what's being done. That's the same three-question page from Chapter 3. If the SRO wants the spider diagram too, fine, but it goes at the back.
 
-**8. Let the second line check a sample.** A spot check should pick a few scores and ask for the evidence. If the first line has done the job, that takes minutes. If a score isn't supported, it drops, and the reason goes back into the next scoring round.
+**8. Be ready for the second line to check a sample.** CyDR's second line assesses selected projects, so you may never be picked. Score as if you will be. A spot check should pick a few scores and ask for the evidence. If the first line has done the job, that takes minutes. If a score isn't supported, it drops, and the reason goes back into the next scoring round.
 
 ## What you produce
 

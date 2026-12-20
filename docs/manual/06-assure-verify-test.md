@@ -112,13 +112,15 @@ Severity from the tester's report is an input, not the answer. A "medium" findin
 
 ## Lines of assessment
 
-Who checks the checkers? My understanding of the MOD model, which you should confirm locally, is three lines:
+Who checks the checkers? MOD talks publicly about a second line. The first line follows from who owns the risk. The third line is my experience, not something I can point to in a public document, so confirm it locally.
 
-| Line | Who | What they do |
-|---|---|---|
-| First | Delivery team and SRO | Do the assurance in this chapter and own the result |
-| Second | CySAAS | Spot-check the first line's evidence and reasoning |
-| Third | Independent third party | Deeper independent assessment, for high-threat cases or on request |
+| Line | Who | What they do | Where that comes from |
+|---|---|---|---|
+| First | Delivery team and SRO | Do the assurance in this chapter and own the result | ISN 2023/09 makes the delivery team responsible and the SRO accountable |
+| Second | CyDR's Cyber Security Assessors (CySAAS) | Independent assessment of selected projects, at key stages | CyDR lists "Second Line Assessments of selected projects" on GOV.UK. ISN 2023/09 says the Cyber Security Assessor is "responsible for independent assessment" of delivery teams' adherence to SbD |
+| Third | Independent third party | Deeper independent assessment, for high-threat cases or on request | The author's experience |
+
+Two things follow from the public wording. The second line chooses which projects it looks at, so most capabilities won't see one in a given year. And the Cyber Security Assessor role took over from the old accreditors (ISN 2023/09 says so in a footnote), but the job is now to assess and advise. The SRO accepts the risk.
 
 The practical point is the same whichever line you're in: the first line's evidence has to be good enough that a spot check finds it in order. If the second line has to redo the assessment, the first line didn't do it.
 

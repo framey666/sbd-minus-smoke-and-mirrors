@@ -23,12 +23,12 @@ Defence runs on acronyms, and security runs on more of them. Here's every one th
 | Context statement | One page saying what the capability is for, where its edges are, what data it holds, who's involved and what it depends on | Chapter 1 |
 | Control | Something that reduces a risk: a technical measure, a process or a person doing a job. Every control should trace to a risk or a requirement | Chapter 4 |
 | CRP | Cyber Risk Profile: the Def Stan 05-138 level (0 to 3) a contract requires, set by MOD's risk assessment for that contract | Chapter 5 |
-| CSA | Cyber Security Assessor: the MOD role that receives test findings and supports pan-Defence analysis | Chapter 6 |
+| CSA | Cyber Security Assessor: the CyDR role that independently assesses delivery teams' adherence to Secure by Design, receives test findings for pan-Defence analysis, and replaced the old CyDR and TLB accreditor roles (ISN 2023/09) | Chapter 6 |
 | CSF | NIST Cybersecurity Framework. This book indexes to CSF 2.0, with 1.1 alongside | Introduction, Appendices |
 | CSM | Cyber Security Model: MOD's process for setting a contract's Cyber Risk Profile and assuring suppliers against it. Version 4 reinstated by ISN 2025/07 from 3 December 2025 | Chapter 5 |
 | CSPs | NCSC's 14 Cloud Security Principles, used in this book as a shared responsibility checklist | Chapters 1, 2, 4, 5 |
 | CyDR | Directorate of Cyber Defence and Risk, in Defence Digital. Where capabilities are registered, and the contact for the Cyber Security Model. Name as given in ISN 2025/07; some older GOV.UK pages say "Cyber Defence and Resilience" | Chapter 1, Chapter 5 |
-| CySAAS | Cyber Security and Assurance Service, part of CyDR. The successor to the old accreditors | Introduction, Chapter 6 |
+| CySAAS | Cyber Security Assessment & Advisory Services, in CyDR: home of the Cyber Security Assessors, who took over from the old accreditors. Name as given on GOV.UK's CyDR page | Chapter 6 |
 | DART | The assurance tool before CAAT. Records were migrated across | Legacy lane |
 | DCC | Defence Cyber Certification: a supplier's organisation-wide cyber certification, delivered through IASME, Levels 0 to 3 | Chapter 5 |
 | DCPP | Defence Cyber Protection Partnership: the earlier MOD and industry scheme behind Def Stan 05-138 and the SAQ. Its processes now run as the Cyber Security Model | Chapter 5 |
@@ -49,9 +49,9 @@ Defence runs on acronyms, and security runs on more of them. Here's every one th
 | JSP 440 Leaflet 5C | The MOD policy leaflet that mandates Secure by Design | Introduction |
 | Legacy lane | This book's route for capabilities already in service before Secure by Design | Legacy lane chapter |
 | Lens | A way of looking at the one set of tests through a particular framework. See Appendix B | Appendix B |
-| Lines of assessment | First line: the delivery team and SRO. Second line: CySAAS spot checks. Third line: independent assessment, kept for high-threat cases or on request. This is the book's understanding; confirm it locally | Chapter 6 |
+| Lines of assessment | First line: the delivery team and SRO. Second line: CyDR assessment of selected projects (public). Third line: independent assessment for high-threat cases or on request (the author's experience; confirm it locally) | Chapter 6 |
 | Maturity level | In this book, the highest evidence test a control passes, 0 to 4 | Chapter 8 |
-| NCSC | National Cyber Security Centre, part of GCHQ. Successor to CESG | Throughout |
+| NCSC | National Cyber Security Centre, part of GCHQ. Opened 3 October 2016, bringing together CESG, CERT-UK and other bodies | Throughout |
 | NIST | US National Institute of Standards and Technology, publisher of CSF and the SP 800 series | Throughout |
 | OSD | Out-of-service date: when the capability is planned to leave service. Matters a lot in the legacy lane | Chapter 7, Legacy lane |
 | Residual risk | The risk left after controls, which the SRO accepts or doesn't | Chapter 3 |
