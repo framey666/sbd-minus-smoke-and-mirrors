@@ -27,6 +27,9 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements-docs.txt
+      # The principles and steps figures and Appendix C come from plain
+      # Python scripts, so they're redrawn from source on every publish.
+      - run: python tools/figures/build_figures.py
       # Diagrams are drawn to static SVG here, so the published site needs
       # no diagram script and makes no outside requests. Versions are pinned
       # in package.json and package-lock.json.

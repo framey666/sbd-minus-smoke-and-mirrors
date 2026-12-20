@@ -53,6 +53,8 @@ python lens/build_all.py
 
 If it finds a mistake in the list, such as a CSF reference that doesn't exist, it tells you in plain words and changes nothing.
 
+The big principles and steps pictures, and the crosswalk in Appendix C, come from scripts in `tools/figures`, same rules as above. To redraw them after editing a script, run `python tools/figures/build_figures.py`.
+
 **On a locked-down work machine?** Many MOD and supplier desktops don't have Python, or don't allow new programs. That's normal and not a problem: edit the list in Excel, and rebuild the page on any machine you're allowed to use, or ask whoever looks after your copy of the book to do it. Please don't raise a software request on our account.
 
 ## Reading it
