@@ -6,7 +6,7 @@ Congratulations, the capability is in service. The delivery team has moved on to
 
 Now it has to stay secure for twenty years.
 
-This is the step where the old accreditation model quietly fell apart. Annual re-accreditation turned into a last-minute document refresh. Designs went stale. Nobody measured anything. By the time anyone looked properly, the system on the floor bore only a passing resemblance to the system on paper. Secure by Design will go the same way unless step 7 is done properly, and done properly mostly means done simply, so that it actually happens.
+This is the step where the old accreditation model quietly fell apart. In my experience, periodic re-accreditation tended to turn into a last-minute document refresh. Designs went stale. Risk was rarely measured in any real sense. By the time anyone looked properly, the system on the floor bore only a passing resemblance to the system on paper. Secure by Design will go the same way unless step 7 is done properly, and done properly mostly means done simply, so that it actually happens.
 
 Everything in the previous six chapters was set up to make this one easier. The risk register is live, the controls have owners and evidence, the tests are automated where possible, and the through-life cost line exists. This chapter is about using all of that, rather than letting it rot.
 
