@@ -67,6 +67,7 @@ nav:
   - Appendices:
       - "A. Evidence test set": manual/appendix-a-evidence-tests.md
       - "B. Lenses": manual/appendix-b-lenses.md
+      - "C. Principles and steps crosswalk": manual/appendix-c-crosswalk.md
       - Glossary: manual/glossary.md
       - References: manual/references.md
   - About: about.md

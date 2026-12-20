@@ -41,6 +41,12 @@ There are two layers worth keeping in your head, and a lot of confusion comes fr
 
 The ten Cabinet Office principles are the "what good looks like" layer. Things like *create responsibility for cyber security risk*, *adopt a risk-driven approach* and *embed continuous assurance*. They are sensible, short and deliberately not prescriptive.
 
+They aren't ten separate chores. Two of them, *create responsibility* and *adopt a risk-driven approach*, are the roots: someone owns the risk, and the risk drives everything else. The design principles hang off those. Continuous assurance wraps the lot and feeds what it finds back into the risk register, and every change goes back through an impact review.
+
+[![How the ten Secure by Design principles fit together: governance roots, design principles below, secure change at the bottom, continuous assurance as a ring around everything](../assets/figures/sbd-ten-principles.svg){ .sbd-diagram loading=lazy }](../assets/figures/sbd-ten-principles.svg)
+
+*Tap or click the picture to open it full size. Unofficial redraw, not MOD or NCSC endorsed.*
+
 The seven MOD steps are the "when, and in what order" layer. They walk a capability from first idea to living in service:
 
 ```mermaid
@@ -54,6 +60,14 @@ flowchart LR
     S7 -. assurance loop .-> S4
     S7 -. change .-> S2
 ```
+
+Here's the same thing with the furniture in, showing what typically happens in each step, where CAAT and training fit, and the loops that keep it alive in service. Don't treat the boxes as a template; the chapters say what's actually needed.
+
+[![The seven MOD Secure by Design steps as one flow, with example activities in each step, a training lane, a CAAT lane, the assurance loop and the change path](../assets/figures/sbd-seven-steps.svg){ .sbd-diagram loading=lazy }](../assets/figures/sbd-seven-steps.svg)
+
+*Tap or click the picture to open it full size. Unofficial redraw, not MOD or NCSC endorsed.*
+
+If you want to see which principle does its work in which step, [Appendix C](appendix-c-crosswalk.md) puts the two layers side by side.
 
 MOD mandates SbD in JSP 440 Leaflet 5C, and told industry what it expects in Industry Security Notice (ISN) 2023/09, *Secure by Design Requirements*. The ISN is public, short and, honestly, not bad. Where this book helps is in the bits the policy points at but doesn't walk through: how to actually do a threat assessment, what a risk register should say, and how to measure whether any of it is working. Throughout the book you'll see a little device: *what the policy says*, followed by *but think of it like this*.
 
@@ -149,7 +163,7 @@ Around that core you'll find:
 - A chapter on CAAT and maturity scoring that people can defend
 - *Appendix A*: the evidence test set itself, generated from one data file
 - *Appendix B*: lenses that show the same tests as CSF outcomes, as Def Stan 05-138 levels, and as gaps
-- A crosswalk between principles, steps and common frameworks
+- *Appendix C*: a crosswalk of the ten principles against the seven steps
 - A glossary, references and a changelog
 
 The lens scripts are deliberately plain: standard library only, no network calls, nothing clever. They are written for engineers who want a tool, not developers who want a project.

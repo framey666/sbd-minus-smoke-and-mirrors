@@ -1,0 +1,257 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2700" height="1060" viewBox="0 0 2700 1060" font-family="Helvetica, Arial, sans-serif"><defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0612b"/></marker><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d2b36"/></marker><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b4fa0"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fa8"/></marker></defs><rect width="2700" height="1060" fill="#ffffff"/>
+<text x="40" y="38.0" font-size="24" font-weight="700" fill="#1d2b36" text-anchor="start" dominant-baseline="middle">MOD Secure by Design: the seven steps as one flow</text>
+<text x="40" y="68.0" font-size="14" font-weight="400" fill="#55636e" text-anchor="start" dominant-baseline="middle">Redrawn from an example delivery-team flow. Illustrative: the boxes in each step are examples, not a template. The service in step 7 is one example.</text>
+<rect x="30" y="95" width="1960" height="850" rx="14" fill="#f1f6fa" stroke="#9bb3c4" stroke-width="1.5"/>
+<rect x="1995" y="95" width="680" height="850" rx="14" fill="#fdf1ec" stroke="#d9a58c" stroke-width="1.5"/>
+<text x="46" y="116.0" font-size="13" font-weight="700" fill="#3d6f8f" text-anchor="start" dominant-baseline="middle">DELIVERY</text>
+<text x="2660" y="116.0" font-size="13" font-weight="700" fill="#a3542c" text-anchor="end" dominant-baseline="middle">IN SERVICE: CONTINUOUS ASSURANCE</text>
+<line x1="435" y1="140" x2="435" y2="830" stroke="#8a9aa6" stroke-width="1.2" stroke-dasharray="3 5"/>
+<line x1="705" y1="140" x2="705" y2="830" stroke="#8a9aa6" stroke-width="1.2" stroke-dasharray="3 5"/>
+<line x1="1015" y1="140" x2="1015" y2="830" stroke="#8a9aa6" stroke-width="1.2" stroke-dasharray="3 5"/>
+<line x1="1705" y1="140" x2="1705" y2="830" stroke="#8a9aa6" stroke-width="1.2" stroke-dasharray="3 5"/>
+<line x1="1995" y1="140" x2="1995" y2="830" stroke="#8a9aa6" stroke-width="1.2" stroke-dasharray="3 5"/>
+<line x1="2255" y1="140" x2="2255" y2="830" stroke="#8a9aa6" stroke-width="1.2" stroke-dasharray="3 5"/>
+<line x1="160" y1="140" x2="160" y2="830" stroke="#8a9aa6" stroke-width="1.2" stroke-dasharray="3 5"/>
+<rect x="178.0" y="135" width="244" height="46" rx="23" fill="#f6d55c" stroke="#a88a1c" stroke-width="1.5"/>
+<circle cx="202.0" cy="158" r="15" fill="#fff" stroke="#a88a1c" stroke-width="1.5"/>
+<text x="202.0" y="158.0" font-size="14" font-weight="700" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">1</text>
+<text x="314.0" y="158.0" font-size="13" font-weight="600" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Context</text>
+<rect x="448.0" y="135" width="244" height="46" rx="23" fill="#f6d55c" stroke="#a88a1c" stroke-width="1.5"/>
+<circle cx="472.0" cy="158" r="15" fill="#fff" stroke="#a88a1c" stroke-width="1.5"/>
+<text x="472.0" y="158.0" font-size="14" font-weight="700" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">2</text>
+<text x="584.0" y="158.0" font-size="13" font-weight="600" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Plan</text>
+<rect x="718.0" y="135" width="284" height="46" rx="23" fill="#f6d55c" stroke="#a88a1c" stroke-width="1.5"/>
+<circle cx="742.0" cy="158" r="15" fill="#fff" stroke="#a88a1c" stroke-width="1.5"/>
+<text x="742.0" y="158.0" font-size="14" font-weight="700" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">3</text>
+<text x="874.0" y="158.0" font-size="13" font-weight="600" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Risk management</text>
+<rect x="1028.0" y="135" width="664" height="46" rx="23" fill="#f6d55c" stroke="#a88a1c" stroke-width="1.5"/>
+<circle cx="1052.0" cy="158" r="15" fill="#fff" stroke="#a88a1c" stroke-width="1.5"/>
+<text x="1052.0" y="158.0" font-size="14" font-weight="700" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">4</text>
+<text x="1374.0" y="158.0" font-size="13" font-weight="600" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Define security controls</text>
+<rect x="1718.0" y="135" width="254" height="46" rx="23" fill="#f6d55c" stroke="#a88a1c" stroke-width="1.5"/>
+<circle cx="1742.0" cy="158" r="15" fill="#fff" stroke="#a88a1c" stroke-width="1.5"/>
+<text x="1742.0" y="158.0" font-size="14" font-weight="700" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">5</text>
+<text x="1859.0" y="158.0" font-size="13" font-weight="600" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Supply chain</text>
+<rect x="2008.0" y="135" width="234" height="46" rx="23" fill="#f6d55c" stroke="#a88a1c" stroke-width="1.5"/>
+<circle cx="2032.0" cy="158" r="15" fill="#fff" stroke="#a88a1c" stroke-width="1.5"/>
+<text x="2032.0" y="158.0" font-size="14" font-weight="700" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">6</text>
+<text x="2139.0" y="158.0" font-size="12" font-weight="600" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Assure, verify, test</text>
+<rect x="2268.0" y="135" width="384" height="46" rx="23" fill="#f6d55c" stroke="#a88a1c" stroke-width="1.5"/>
+<circle cx="2292.0" cy="158" r="15" fill="#fff" stroke="#a88a1c" stroke-width="1.5"/>
+<text x="2292.0" y="158.0" font-size="14" font-weight="700" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">7</text>
+<text x="2474.0" y="158.0" font-size="13" font-weight="600" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Through-life</text>
+<rect x="45" y="410" width="100" height="60" rx="30" fill="#1d2b36" stroke="#1d2b36" stroke-width="1.5"/>
+<text x="95.0" y="432.5" font-size="12" font-weight="600" fill="#fff" text-anchor="middle" dominant-baseline="middle">New</text>
+<text x="95.0" y="447.5" font-size="12" font-weight="600" fill="#fff" text-anchor="middle" dominant-baseline="middle">capability</text>
+<polyline points="145,440 183,440" fill="none" stroke="#c0612b" stroke-width="2" marker-end="url(#o)"/>
+<polygon points="95,575 150,630 95,685 40,630" fill="#b5541c" stroke="#7d3712" stroke-width="1.5"/>
+<text x="95" y="622.5" font-size="12" font-weight="600" fill="#fff" text-anchor="middle" dominant-baseline="middle">Impact</text>
+<text x="95" y="637.5" font-size="12" font-weight="600" fill="#fff" text-anchor="middle" dominant-baseline="middle">review</text>
+<rect x="185" y="330" width="230" height="80" rx="8" fill="#dbeaf5" stroke="#3d6f8f" stroke-width="1.5"/>
+<text x="300.0" y="361.9" font-size="13" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Governance structure:</text>
+<text x="300.0" y="378.1" font-size="13" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">SRO, risk owner, DTSL</text>
+<rect x="185" y="450" width="230" height="90" rx="8" fill="#dbeaf5" stroke="#3d6f8f" stroke-width="1.5"/>
+<text x="300.0" y="478.8" font-size="13" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Business definition</text>
+<text x="300.0" y="495.0" font-size="13" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">and context: boundary,</text>
+<text x="300.0" y="511.2" font-size="13" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">assets, data, users</text>
+<polyline points="300,410 300,448" fill="none" stroke="#c0612b" stroke-width="2" marker-end="url(#o)"/>
+<polyline points="415,495 453,495" fill="none" stroke="#c0612b" stroke-width="2" marker-end="url(#o)"/>
+<rect x="455" y="330" width="230" height="80" rx="8" fill="#dbeaf5" stroke="#3d6f8f" stroke-width="1.5"/>
+<text x="570.0" y="353.8" font-size="13" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Security approach:</text>
+<text x="570.0" y="370.0" font-size="13" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">risk method,</text>
+<text x="570.0" y="386.2" font-size="13" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">control index</text>
+<rect x="455" y="450" width="230" height="90" rx="8" fill="#dbeaf5" stroke="#3d6f8f" stroke-width="1.5"/>
+<text x="570.0" y="478.8" font-size="13" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Security management</text>
+<text x="570.0" y="495.0" font-size="13" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">plan (SMP), assurance</text>
+<text x="570.0" y="511.2" font-size="13" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">and test plan</text>
+<polyline points="570,410 570,448" fill="none" stroke="#c0612b" stroke-width="2" marker-end="url(#o)"/>
+<polyline points="150,630 570,630 570,542" fill="none" stroke="#c0612b" stroke-width="2" marker-end="url(#o)"/>
+<text x="360" y="618.0" font-size="11" font-weight="600" fill="#a3542c" text-anchor="middle" dominant-baseline="middle">change enters at step 2</text>
+<polyline points="685,495 723,495" fill="none" stroke="#c0612b" stroke-width="2" marker-end="url(#o)"/>
+<rect x="725" y="240" width="160" height="310" rx="8" fill="#ffffff" stroke="#3d6f8f" stroke-width="1.5"/>
+<text x="805" y="253.9" font-size="13" font-weight="600" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Threat and risk</text>
+<text x="805" y="270.1" font-size="13" font-weight="600" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">assessment</text>
+<rect x="740" y="300" width="130" height="95" rx="8" fill="#dbeaf5" stroke="#3d6f8f" stroke-width="1.5"/>
+<text x="805.0" y="331.2" font-size="13" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Macro-level</text>
+<text x="805.0" y="347.5" font-size="13" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">threats and</text>
+<text x="805.0" y="363.8" font-size="13" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">risks</text>
+<rect x="740" y="420" width="130" height="115" rx="8" fill="#dbeaf5" stroke="#3d6f8f" stroke-width="1.5"/>
+<text x="805.0" y="461.2" font-size="13" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Programme-level</text>
+<text x="805.0" y="477.5" font-size="13" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">threat model,</text>
+<text x="805.0" y="493.8" font-size="13" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">risks (CIA)</text>
+<polyline points="885,495 895,495" fill="none" stroke="#c0612b" stroke-width="2" marker-end="url(#o)"/>
+<polygon points="945,443 997,495 945,547 893,495" fill="#f7c6cc" stroke="#b54b5a" stroke-width="1.5"/>
+<text x="945" y="486.9" font-size="13" font-weight="600" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Risk</text>
+<text x="945" y="503.1" font-size="13" font-weight="600" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">register</text>
+<polyline points="997,495 1033,495" fill="none" stroke="#c0612b" stroke-width="2" marker-end="url(#o)"/>
+<rect x="1035" y="430" width="145" height="130" rx="8" fill="#dbeaf5" stroke="#3d6f8f" stroke-width="1.5"/>
+<text x="1107.5" y="470.6" font-size="13" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Control index</text>
+<text x="1107.5" y="486.9" font-size="13" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">(CSF 2.0;</text>
+<text x="1107.5" y="503.1" font-size="13" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Def Stan 05-138</text>
+<text x="1107.5" y="519.4" font-size="13" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">for suppliers)</text>
+<rect x="1195" y="430" width="145" height="130" rx="8" fill="#dbeaf5" stroke="#3d6f8f" stroke-width="1.5"/>
+<text x="1267.5" y="462.5" font-size="13" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Controls traced</text>
+<text x="1267.5" y="478.8" font-size="13" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">to risks:</text>
+<text x="1267.5" y="495.0" font-size="13" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">physical,</text>
+<text x="1267.5" y="511.2" font-size="13" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">technical,</text>
+<text x="1267.5" y="527.5" font-size="13" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">admin</text>
+<polyline points="1180,495 1193,495" fill="none" stroke="#c0612b" stroke-width="2" marker-end="url(#o)"/>
+<polyline points="1340,495 1358,495" fill="none" stroke="#c0612b" stroke-width="2" marker-end="url(#o)"/>
+<rect x="1360" y="215" width="330" height="470" rx="12" fill="#eef7fb" stroke="#2d8fb8" stroke-width="1.5"/>
+<text x="1420" y="236.0" font-size="12" font-weight="700" fill="#1f6f91" text-anchor="middle" dominant-baseline="middle">Example controls</text>
+<text x="1560" y="236.0" font-size="12" font-weight="700" fill="#1f6f91" text-anchor="middle" dominant-baseline="middle">System design</text>
+<rect x="1368" y="255" width="104" height="44" rx="20" fill="#ffffff" stroke="#5b7c8f" stroke-width="1.5"/>
+<text x="1420.0" y="277.0" font-size="10.5" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">IdAM</text>
+<rect x="1368" y="307" width="104" height="44" rx="20" fill="#ffffff" stroke="#5b7c8f" stroke-width="1.5"/>
+<text x="1420.0" y="322.4" font-size="10.5" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Information</text>
+<text x="1420.0" y="335.6" font-size="10.5" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">protection</text>
+<rect x="1368" y="359" width="104" height="44" rx="20" fill="#ffffff" stroke="#5b7c8f" stroke-width="1.5"/>
+<text x="1420.0" y="374.4" font-size="10.5" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Cloud security</text>
+<text x="1420.0" y="387.6" font-size="10.5" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">controls</text>
+<rect x="1368" y="411" width="104" height="44" rx="20" fill="#ffffff" stroke="#5b7c8f" stroke-width="1.5"/>
+<text x="1420.0" y="426.4" font-size="10.5" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Endpoint</text>
+<text x="1420.0" y="439.6" font-size="10.5" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">security</text>
+<rect x="1368" y="463" width="104" height="44" rx="20" fill="#ffffff" stroke="#5b7c8f" stroke-width="1.5"/>
+<text x="1420.0" y="478.4" font-size="10.5" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Logging and</text>
+<text x="1420.0" y="491.6" font-size="10.5" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">SIEM</text>
+<rect x="1368" y="515" width="104" height="44" rx="20" fill="#ffffff" stroke="#5b7c8f" stroke-width="1.5"/>
+<text x="1420.0" y="530.4" font-size="10.5" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Security</text>
+<text x="1420.0" y="543.6" font-size="10.5" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">operations</text>
+<rect x="1368" y="567" width="104" height="44" rx="20" fill="#ffffff" stroke="#5b7c8f" stroke-width="1.5"/>
+<text x="1420.0" y="582.4" font-size="10.5" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Data</text>
+<text x="1420.0" y="595.6" font-size="10.5" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">management</text>
+<rect x="1368" y="619" width="104" height="44" rx="20" fill="#ffffff" stroke="#5b7c8f" stroke-width="1.5"/>
+<text x="1420.0" y="634.4" font-size="10.5" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Policies and</text>
+<text x="1420.0" y="647.6" font-size="10.5" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">procedures</text>
+<rect x="1485" y="252" width="140" height="420" rx="8" fill="#ffffff" stroke="#5b7c8f" stroke-width="1.5"/>
+<text x="1555" y="268.0" font-size="11" font-weight="600" fill="#55636e" text-anchor="middle" dominant-baseline="middle">System or service</text>
+<rect x="1495" y="284" width="120" height="68" rx="8" fill="#f9c784" stroke="#8a7a5a" stroke-width="1.5"/>
+<text x="1555.0" y="318.0" font-size="11" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Landing zone</text>
+<rect x="1495" y="361" width="120" height="68" rx="8" fill="#f9c784" stroke="#8a7a5a" stroke-width="1.5"/>
+<text x="1555.0" y="381.2" font-size="11" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Cloud (CSP)</text>
+<text x="1555.0" y="395.0" font-size="11" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">services</text>
+<text x="1555.0" y="408.8" font-size="11" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">assurance</text>
+<rect x="1495" y="438" width="120" height="68" rx="8" fill="#f9c784" stroke="#8a7a5a" stroke-width="1.5"/>
+<text x="1555.0" y="458.2" font-size="11" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Non-CSP</text>
+<text x="1555.0" y="472.0" font-size="11" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">cloud</text>
+<text x="1555.0" y="485.8" font-size="11" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">controls</text>
+<rect x="1495" y="515" width="120" height="68" rx="8" fill="#a8d4f0" stroke="#4f86a8" stroke-width="1.5"/>
+<text x="1555.0" y="535.2" font-size="11" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Enterprise</text>
+<text x="1555.0" y="549.0" font-size="11" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">technology</text>
+<text x="1555.0" y="562.8" font-size="11" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">controls</text>
+<rect x="1495" y="592" width="120" height="68" rx="8" fill="#a8d4f0" stroke="#4f86a8" stroke-width="1.5"/>
+<text x="1555.0" y="626.0" font-size="11" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">HLD / LLD</text>
+<rect x="1636" y="260" width="44" height="400" rx="22" fill="none" stroke="#1d2b36" stroke-width="3"/>
+<polygon points="1636,430 1628,448 1644,448" fill="#1d2b36"/><polygon points="1680,490 1672,472 1688,472" fill="#1d2b36"/>
+<text x="1658" y="460" font-size="12" font-weight="600" fill="#1d2b36" text-anchor="middle" transform="rotate(-90 1658 460)" dominant-baseline="middle">High-level to low-level design iterations</text>
+<polyline points="1690,495 1723,495" fill="none" stroke="#c0612b" stroke-width="2" marker-end="url(#o)"/>
+<rect x="1725" y="250" width="240" height="80" rx="8" fill="#dbeaf5" stroke="#3d6f8f" stroke-width="1.5"/>
+<text x="1845.0" y="273.8" font-size="13" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Map the supply chain;</text>
+<text x="1845.0" y="290.0" font-size="13" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">rate suppliers by</text>
+<text x="1845.0" y="306.2" font-size="13" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">what they could do</text>
+<rect x="1725" y="355" width="240" height="80" rx="8" fill="#dbeaf5" stroke="#3d6f8f" stroke-width="1.5"/>
+<text x="1845.0" y="378.8" font-size="13" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Measurable requirements;</text>
+<text x="1845.0" y="395.0" font-size="13" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">SAL and DCC</text>
+<text x="1845.0" y="411.2" font-size="13" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">flowed down by contract</text>
+<rect x="1725" y="455" width="240" height="80" rx="8" fill="#dbeaf5" stroke="#3d6f8f" stroke-width="1.5"/>
+<text x="1845.0" y="478.8" font-size="13" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Supplier evidence</text>
+<text x="1845.0" y="495.0" font-size="13" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">judged against your</text>
+<text x="1845.0" y="511.2" font-size="13" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">control index</text>
+<rect x="1725" y="555" width="240" height="60" rx="8" fill="#f7c6cc" stroke="#b54b5a" stroke-width="1.5"/>
+<text x="1845.0" y="585.0" font-size="12" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Risk register updated</text>
+<polyline points="1845,330 1845,353" fill="none" stroke="#c0612b" stroke-width="2" marker-end="url(#o)"/>
+<polyline points="1845,435 1845,453" fill="none" stroke="#c0612b" stroke-width="2" marker-end="url(#o)"/>
+<polyline points="1845,535 1845,553" fill="none" stroke="#c0612b" stroke-width="2" marker-end="url(#o)"/>
+<polyline points="1965,495 2013,495 2013,285 2028,285" fill="none" stroke="#c0612b" stroke-width="2" marker-end="url(#o)"/>
+<rect x="2030" y="250" width="205" height="70" rx="8" fill="#ffffff" stroke="#2d8fb8" stroke-width="1.5"/>
+<text x="2132.5" y="277.5" font-size="12" font-weight="600" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Secure service</text>
+<text x="2132.5" y="292.5" font-size="12" font-weight="600" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">(completed system)</text>
+<rect x="2030" y="345" width="98" height="80" rx="8" fill="#bfe8b4" stroke="#4d8f3d" stroke-width="1.5"/>
+<text x="2079.0" y="370.6" font-size="11.5" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Acceptance</text>
+<text x="2079.0" y="385.0" font-size="11.5" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">test</text>
+<text x="2079.0" y="399.4" font-size="11.5" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">report(s)</text>
+<rect x="2137" y="345" width="98" height="80" rx="8" fill="#bfe8b4" stroke="#4d8f3d" stroke-width="1.5"/>
+<text x="2186.0" y="370.6" font-size="11.5" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Threat-led</text>
+<text x="2186.0" y="385.0" font-size="11.5" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">ITHC / pen</text>
+<text x="2186.0" y="399.4" font-size="11.5" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">test report</text>
+<polyline points="2079,320 2079,343" fill="none" stroke="#c0612b" stroke-width="2" marker-end="url(#o)"/>
+<polyline points="2186,320 2186,343" fill="none" stroke="#c0612b" stroke-width="2" marker-end="url(#o)"/>
+<rect x="2050" y="455" width="165" height="80" rx="8" fill="#bfe8b4" stroke="#4d8f3d" stroke-width="1.5"/>
+<text x="2132.5" y="479.4" font-size="12.5" font-weight="600" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">SRO accepts</text>
+<text x="2132.5" y="495.0" font-size="12.5" font-weight="600" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">residual risk;</text>
+<text x="2132.5" y="510.6" font-size="12.5" font-weight="600" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">sign-off</text>
+<polyline points="2079,425 2079,453" fill="none" stroke="#c0612b" stroke-width="2" marker-end="url(#o)"/>
+<polyline points="2186,425 2186,453" fill="none" stroke="#c0612b" stroke-width="2" marker-end="url(#o)"/>
+<polyline points="2215,495 2273,495" fill="none" stroke="#c0612b" stroke-width="2" marker-end="url(#o)"/>
+<rect x="2275" y="250" width="370" height="34" rx="8" fill="#f6c1d7" stroke="#a8466f" stroke-width="1.5"/>
+<text x="2460.0" y="267.0" font-size="12" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Governance, risk and compliance</text>
+<rect x="2275.0" y="300" width="67.6" height="64" rx="8" fill="#f6d3e2" stroke="#a8466f" stroke-width="1.5"/>
+<text x="2308.8" y="325.1" font-size="11" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">SOC</text>
+<text x="2308.8" y="338.9" font-size="11" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">(SIEM)</text>
+<rect x="2350.6" y="300" width="67.6" height="64" rx="8" fill="#f6d3e2" stroke="#a8466f" stroke-width="1.5"/>
+<text x="2384.4" y="325.1" font-size="11" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Threat</text>
+<text x="2384.4" y="338.9" font-size="11" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">intel</text>
+<rect x="2426.2" y="300" width="67.6" height="64" rx="8" fill="#f6d3e2" stroke="#a8466f" stroke-width="1.5"/>
+<text x="2460.0" y="325.1" font-size="11" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Vuln</text>
+<text x="2460.0" y="338.9" font-size="11" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">mgmt</text>
+<rect x="2501.8" y="300" width="67.6" height="64" rx="8" fill="#f6d3e2" stroke="#a8466f" stroke-width="1.5"/>
+<text x="2535.6000000000004" y="332.0" font-size="11" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">ITSM</text>
+<rect x="2577.4" y="300" width="67.6" height="64" rx="8" fill="#f6d3e2" stroke="#a8466f" stroke-width="1.5"/>
+<text x="2611.2000000000003" y="332.0" font-size="11" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Other</text>
+<polyline points="2308.8,368 2308.8,453" fill="none" stroke="#1d2b36" stroke-width="1.5" marker-end="url(#k)" marker-start="url(#k)"/>
+<polyline points="2308.8,539 2308.8,571" fill="none" stroke="#1d2b36" stroke-width="1.5" marker-end="url(#k)" marker-start="url(#k)"/>
+<polyline points="2384.4,368 2384.4,453" fill="none" stroke="#1d2b36" stroke-width="1.5" marker-end="url(#k)" marker-start="url(#k)"/>
+<polyline points="2384.4,539 2384.4,571" fill="none" stroke="#1d2b36" stroke-width="1.5" marker-end="url(#k)" marker-start="url(#k)"/>
+<polyline points="2460.0,368 2460.0,453" fill="none" stroke="#1d2b36" stroke-width="1.5" marker-end="url(#k)" marker-start="url(#k)"/>
+<polyline points="2460.0,539 2460.0,571" fill="none" stroke="#1d2b36" stroke-width="1.5" marker-end="url(#k)" marker-start="url(#k)"/>
+<polyline points="2535.6000000000004,368 2535.6000000000004,453" fill="none" stroke="#1d2b36" stroke-width="1.5" marker-end="url(#k)" marker-start="url(#k)"/>
+<polyline points="2535.6000000000004,539 2535.6000000000004,571" fill="none" stroke="#1d2b36" stroke-width="1.5" marker-end="url(#k)" marker-start="url(#k)"/>
+<polyline points="2611.2000000000003,368 2611.2000000000003,453" fill="none" stroke="#1d2b36" stroke-width="1.5" marker-end="url(#k)" marker-start="url(#k)"/>
+<polyline points="2611.2000000000003,539 2611.2000000000003,571" fill="none" stroke="#1d2b36" stroke-width="1.5" marker-end="url(#k)" marker-start="url(#k)"/>
+<rect x="2275" y="455" width="370" height="82" rx="8" fill="#bfe8b4" stroke="#4d8f3d" stroke-width="1.5"/>
+<text x="2460.0" y="487.9" font-size="13" font-weight="600" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Assured service in operation</text>
+<text x="2460.0" y="504.1" font-size="13" font-weight="600" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">(e.g. cloud collaboration service)</text>
+<rect x="2275" y="573" width="370" height="34" rx="8" fill="#2f6fa8" stroke="#1f4e78" stroke-width="1.5"/>
+<text x="2460.0" y="590.0" font-size="12" font-weight="600" fill="#fff" text-anchor="middle" dominant-baseline="middle">Service management</text>
+<polygon points="2610,646 2654,690 2610,734 2566,690" fill="#b5541c" stroke="#7d3712" stroke-width="1.5"/>
+<text x="2610" y="683.1" font-size="11" font-weight="600" fill="#fff" text-anchor="middle" dominant-baseline="middle">Change</text>
+<text x="2610" y="696.9" font-size="11" font-weight="600" fill="#fff" text-anchor="middle" dominant-baseline="middle">request</text>
+<polyline points="2610,607 2610,644" fill="none" stroke="#c0612b" stroke-width="2" marker-end="url(#o)"/>
+<polyline points="2645,496 2665,496 2665,200 1525,200 1525,213" fill="none" stroke="#6b4fa0" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#p)"/>
+<text x="2060" y="186.0" font-size="12" font-weight="600" fill="#6b4fa0" text-anchor="middle" dominant-baseline="middle">Assurance loop: findings and new threats go back to the risk register and controls (steps 3 to 4)</text>
+<text x="46" y="755.0" font-size="12" font-weight="700" fill="#55636e" text-anchor="start" dominant-baseline="middle">Training</text>
+<rect x="225.0" y="727" width="150" height="56" rx="8" fill="#2f6fa8" stroke="#1f4e78" stroke-width="1.5"/>
+<text x="300.0" y="747.5" font-size="12" font-weight="600" fill="#fff" text-anchor="middle" dominant-baseline="middle">Training</text>
+<text x="300.0" y="762.5" font-size="12" font-weight="600" fill="#fff" text-anchor="middle" dominant-baseline="middle">discovery</text>
+<rect x="495.0" y="727" width="150" height="56" rx="8" fill="#2f6fa8" stroke="#1f4e78" stroke-width="1.5"/>
+<text x="570.0" y="747.5" font-size="12" font-weight="600" fill="#fff" text-anchor="middle" dominant-baseline="middle">Training needs</text>
+<text x="570.0" y="762.5" font-size="12" font-weight="600" fill="#fff" text-anchor="middle" dominant-baseline="middle">analysis</text>
+<polygon points="1190,717 1228,755 1190,793 1152,755" fill="#f7c6cc" stroke="#b54b5a" stroke-width="1.5"/>
+<text x="1190" y="748.1" font-size="11" font-weight="600" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Training</text>
+<text x="1190" y="761.9" font-size="11" font-weight="600" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">plan</text>
+<rect x="2350.0" y="727" width="220" height="56" rx="8" fill="#2f6fa8" stroke="#1f4e78" stroke-width="1.5"/>
+<text x="2460.0" y="747.5" font-size="12" font-weight="600" fill="#fff" text-anchor="middle" dominant-baseline="middle">Training delivered;</text>
+<text x="2460.0" y="762.5" font-size="12" font-weight="600" fill="#fff" text-anchor="middle" dominant-baseline="middle">refreshed at each review</text>
+<polyline points="375.0,755 493.0,755" fill="none" stroke="#2f6fa8" stroke-width="2" marker-end="url(#b)"/>
+<polyline points="645.0,755 1150,755" fill="none" stroke="#2f6fa8" stroke-width="2" marker-end="url(#b)"/>
+<polyline points="1228,755 2348.0,755" fill="none" stroke="#2f6fa8" stroke-width="2" marker-end="url(#b)"/>
+<line x1="185" y1="820" x2="2580" y2="820" stroke="#6b4fa0" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="46" y="820.0" font-size="12" font-weight="700" fill="#6b4fa0" text-anchor="start" dominant-baseline="middle">CAAT</text>
+<rect x="215.5" y="796" width="169" height="48" rx="10" fill="#ece6f7" stroke="#6b4fa0" stroke-width="1.5"/>
+<text x="300.0" y="813.1" font-size="11" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Capability registered</text>
+<text x="300.0" y="826.9" font-size="11" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">on CAAT</text>
+<rect x="800.0" y="796" width="120" height="48" rx="10" fill="#ece6f7" stroke="#6b4fa0" stroke-width="1.5"/>
+<text x="860.0" y="813.1" font-size="11" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Risks and gaps</text>
+<text x="860.0" y="826.9" font-size="11" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">scored</text>
+<rect x="1272.0" y="796" width="176" height="48" rx="10" fill="#ece6f7" stroke="#6b4fa0" stroke-width="1.5"/>
+<text x="1360.0" y="813.1" font-size="11" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Control maturity and</text>
+<text x="1360.0" y="826.9" font-size="11" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">risk-based targets set</text>
+<rect x="2054.5" y="800" width="141" height="40" rx="10" fill="#ece6f7" stroke="#6b4fa0" stroke-width="1.5"/>
+<text x="2125.0" y="820.0" font-size="11" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">CAAT (in-service)</text>
+<rect x="2354.5" y="800" width="211" height="40" rx="10" fill="#ece6f7" stroke="#6b4fa0" stroke-width="1.5"/>
+<text x="2460.0" y="820.0" font-size="11" font-weight="400" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Reviewed at least quarterly</text>
+<polygon points="185,868 2550,868 2550,856 2590,890 2550,924 2550,912 185,912" fill="#ffffff" stroke="#1d2b36" stroke-width="1.5"/>
+<text x="1400" y="890.0" font-size="14" font-weight="500" fill="#1d2b36" text-anchor="middle" dominant-baseline="middle">Collect evidence and signed-off risk acceptances as you go, at every step, so assurance is a by-product of the work and not a last-minute document refresh</text>
+<polyline points="2610,734 2610,980 95,980 95,687" fill="none" stroke="#c0612b" stroke-width="2.5" marker-end="url(#o)"/>
+<text x="1400" y="996.0" font-size="12" font-weight="600" fill="#a3542c" text-anchor="middle" dominant-baseline="middle">Change path: every change request goes through impact review and re-enters at step 2</text>
+<text x="40" y="1040.0" font-size="12" font-weight="400" fill="#55636e" text-anchor="start" dominant-baseline="middle">Unofficial redraw for “Secure by Design, Minus the Smoke and Mirrors”. Not MOD or NCSC endorsed. CAAT = Cyber Assurance Activity Tracker. ITHC = IT Health Check. SAL = Security Assurance Level.</text></svg>
