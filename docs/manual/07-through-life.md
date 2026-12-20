@@ -80,7 +80,7 @@ The test is the one from Chapter 1: could the new owner explain the capability's
 
 **4. Check every change.** Principle 10 says make changes securely. Every change gets a security impact check, proportionate to its size. Most take five minutes: does this change the boundary, the data, the suppliers, the attack routes or a control? If no, record that and carry on. If yes, it's a significant change, and it re-enters the seven steps at step 2, as the flow diagram in the introduction shows. A new cloud region, a new supplier, a new interface or a new data type is significant. A font change on the crew display is not.
 
-**5. Review what changed, not what exists.** In service, the quarterly review is the main thing standing between you and the accreditation failure mode (see *The trap*, below). Ask the five "what changed?" questions from Chapter 3, plus one that matters more in service: has any risk acceptance reached its expiry date?
+**5. Review what changed, not what exists.** In service, the quarterly review is the main thing standing between you and the accreditation failure mode. There's a full thirty-minute script [below](#the-quarterly-review-that-isnt-lip-service); here's the short version. Ask the five "what changed?" questions from Chapter 3, plus one that matters more in service: has any risk acceptance reached its expiry date?
 
 If every answer is no, the review takes ten minutes, and that's a success, not a failure. Record that you asked. If any answer is yes, rescore the affected risks and take anything outside appetite to the SRO.
 
@@ -107,6 +107,142 @@ Reviews should also be triggered by events, not just the calendar: a significant
 **9. Learn and improve.** Para 45 also asks for a culture of learning and visible improvement. Every incident, near miss and test finding should leave the capability slightly better than before. Write down what you changed because of it.
 
 **10. Plan the exit.** CADMID ends with D for disposal, and so does security. When the capability leaves service: MOD data returned or securely destroyed, with certificates from suppliers (Chapter 5); keys and certificates revoked; accounts closed; the risk register closed with a final note; and the lessons passed to whoever builds the replacement.
+
+## The quarterly review that isn't lip service
+
+Every capability on the central CAAT register gets reviewed at least every three months, and again after any significant change, new threat or breach. On paper that's exactly right. In practice, multiply it by a few hundred capabilities and a small central team, and something has to give. What usually gives is the review itself. It shrinks to a score check and a date change, because that's the only version that fits the time available.
+
+Nobody designed it that way. The system counts reviews *done*, not decisions *made*, so a review that changed nothing looks exactly as good as one that caught a problem. People respond sensibly to what's counted.
+
+The way out is to stop reviewing the capability and start reviewing the *change*. The register, the controls and the scores were all agreed last time. The only questions worth thirty minutes of anyone's quarter are: what's different now, which risks does it touch, and does anyone need to decide anything?
+
+### The six inputs
+
+The DTSL builds a short change pack before the meeting. If the automation described above is in place, most of it assembles itself. Each input has a job: it tells the review which risks to look at, and which to leave alone.
+
+| Input | Where it comes from | What it changes in the review |
+|---|---|---|
+| New or changed threats | Threat reporting, NCSC advisories, incidents at similar capabilities, new techniques against the attack routes in the threat model | Recheck the likelihood of the risks on those routes |
+| Changes to the system | Change impact records since last time (point 4 above) | Confirm the significant ones went back to step 2; check nothing slipped through as "minor" |
+| Findings | Vulnerability scans, ITHC, audits, supplier notifications | Trace each one to a risk; any that trace to none mean the threat model has a gap |
+| Incidents and near misses | Your own SOC and service desk | Did the controls on that route work? A control that worked in anger is the best evidence you'll get |
+| Stale evidence | Controls whose newest evidence is older than one review cycle | Under [rule 2 of the rubric](08-measuring-it.md#four-rules-that-stop-the-drift), anything at 3 or above drops a level until refreshed |
+| Risks on the move | Acceptances reaching their expiry date, residual risk drifting towards the edge of appetite, out-of-service date changes, supplier changes | These are the SRO's decisions coming due. Get them on the table early |
+
+If an input is empty, write "checked, nothing" against it and name the source. "Nothing changed" is an answer. "Nobody looked" isn't, and the record should make it obvious which one you've got.
+
+### The thirty minutes
+
+Chaired by the in-service DTSL. In the room (or on the call): the Capability Owner or their deputy, the supplier's service manager, and whoever runs operations or the SOC. The SRO doesn't usually attend. They get one page afterwards, and that page is the point of the meeting.
+
+| Minutes | Item | The question | What comes out |
+|---|---|---|---|
+| 0 to 5 | Last time's actions | Closed, with evidence? Or just closed? | Actions closed or carried, with reasons |
+| 5 to 15 | Walk the change pack | For each item: which risk does it touch? | A short list of affected risks. Everything else is untouched and stays that way |
+| 15 to 22 | Rescore what moved | Using the [Chapter 8 rubric](08-measuring-it.md#the-rubric): what does the evidence say now? | Updated control scores and residual risks, for the affected risks only |
+| 22 to 27 | The gap list | Which controls are below target, which risk does each touch, and is what's left inside appetite? | The gap list from the [SRO brief](08-measuring-it.md#what-to-ask-for), refreshed |
+| 27 to 30 | Decide and escalate | Does anything need the SRO, or another capability's owner? | Escalations, actions with owners and dates, and any new triggers |
+
+If the change pack is empty and no acceptance is due, skip to the last item. Ten minutes, recorded, done. That's a good review, not a lazy one.
+
+Two health checks stop the short version becoming the only version. If a capability reports "nothing changed" four quarters running, suspect the inputs, not the capability: somebody has stopped feeding the change pack. And if the gap list never has anything on it, check the targets. Targets set [from risk](08-measuring-it.md#targets-from-risk-not-habit) usually leave a few honest gaps in a living system.
+
+```mermaid
+flowchart TB
+    subgraph SRC[Sources, mostly automated]
+        S1[Threat reporting<br/>and advisories]
+        S2[Change impact<br/>records]
+        S3[Scans, ITHC,<br/>supplier notices]
+        S4[SOC incidents<br/>and near misses]
+        S5[Evidence ages<br/>and expiry dates]
+    end
+    subgraph DTSL[In-service DTSL]
+        P1[Build the<br/>change pack]
+    end
+    subgraph REV[Review meeting, 30 minutes]
+        R1{Anything<br/>changed?}
+        R2[Which risks<br/>does it touch?]
+        R3[Rescore those<br/>risks only]
+        R4[Refresh the<br/>gap list]
+        R0[Record: checked,<br/>nothing changed]
+    end
+    subgraph SRO[SRO]
+        D1{Outside<br/>appetite?}
+        D2[Fund the fix,<br/>accept for a period,<br/>or change the use]
+        D3[Endorse the<br/>CAAT update]
+    end
+    S1 --> P1
+    S2 --> P1
+    S3 --> P1
+    S4 --> P1
+    S5 --> P1
+    P1 --> R1
+    R1 -- no --> R0 --> D3
+    R1 -- yes --> R2 --> R3 --> R4 --> D1
+    D1 -- yes --> D2 --> D3
+    D1 -- no --> D3
+    R2 -. significant change .-> ST2([Back to step 2])
+```
+
+### What comes out
+
+| Output | Goes to | Good enough |
+|---|---|---|
+| Review record | File, and the CAAT entry | Each input named, with "checked, nothing" or what was found |
+| Updated risk register | Everyone who uses it | Only the affected risks touched, each with the reason |
+| Gap list | SRO | One line per control below target: risk, residual, action, owner, date |
+| SRO decision | Review record, CAAT, contract where needed | One of: endorse, fund the fix, accept for a stated period, or change how the capability is used |
+| CAAT update | Central register | Scores that moved, and the evidence that moved them |
+
+The CAAT update comes last on purpose. It's the output of the review, not the review.
+
+### When to escalate
+
+Some things shouldn't wait for the next meeting, and some shouldn't stop at the DTSL. Write these into the SMP so nobody has to argue about them on the day.
+
+| Trigger | Goes to | By when |
+|---|---|---|
+| A residual risk is now outside appetite | SRO | Before the CAAT update is endorsed |
+| A risk acceptance expires within the next quarter | SRO | At this review, so there's time to fix or renew |
+| A capable threat is actively using one of your attack routes | SRO, and operations | Now, out of cycle. Don't wait for the meeting |
+| Evidence for a control on an impact 5 risk has been stale for two cycles | SRO | At this review. It's a quiet way of not knowing |
+| The supplier has missed the agreed patch time twice | Commercial lead | At this review. That's a contract conversation |
+| A significant change | Back to step 2 | Before the change goes live |
+| A risk you hold lands on another capability | That capability's owner | At this review. Tell them; don't assume |
+
+### SPANNER's first quarter in service
+
+> **Notional example.** SPANNER, Sprocket & Daughters, Doris and everything that happened to them are fictional. The system, its risks R1 to R6 and controls C01 to C24 come from [worked example 1](worked-example-threat-model.md) and [worked example 2](worked-example-lenses.md).
+
+At entry to service, SPANNER's SRO made four decisions, [recorded in worked example 2](worked-example-lenses.md#the-sro-view-what-youre-accepting). Three of them came due at the first quarterly review, which is exactly why they were dated. The DTSL's change pack:
+
+| Input | What was in it | Risk touched |
+|---|---|---|
+| Threats | An advisory on criminal groups phishing IT suppliers' admins with repeated push prompts | R2 |
+| Changes | Sprocket brought in a subcontractor for out-of-hours tablet support | R2, R5 |
+| Findings | Nothing new from scans. The ITHC's Route C retest passed | R1 |
+| Incidents | Two sync conflicts in the quarter. Both were queued for review, not silently resolved | R1 |
+| Stale evidence | C23 (tablet encryption, inherited from MOD tablet management) scored 3 on a compliance report now five months old | R6 |
+| Risks on the move | C05's paper-sample acceptance ends this quarter. C08 and C10's three-month acceptance ends this quarter. The R3 nightly-export decision was due for review | R1, R2, R3 |
+
+The meeting took 28 minutes. What it found:
+
+- **R1 got better.** The two queued sync conflicts are the first cycle of real-world records for C04, and the retest is evidence for C02. The in-app supervisor review (C05) shipped in month two, so the paper sample was stopped. C05 moved from 0 to 2. One more clean cycle and C04 can go to 3.
+- **R6 dropped a level on paper.** C23's evidence was older than one cycle, so under rule 2 it fell from 3 to 2. The fix was one email to the tablet management service for its current report, which arrived the next day. Rule 4 (inherited controls carry their source's evidence) did the rest. No real risk change, but this is how stale evidence quietly piles up if nobody's counting.
+- **R2 got worse.** The advisory raised the likelihood of the very attack R2 describes. C07 (phishing-resistant MFA) holds against push-prompt phishing, but the subcontractor's new admins had been set up with ordinary push prompts, so C07 dropped from 2 to 1 for part of the boundary. Standing admin accounts still existed (C08 at 1) and MOD still couldn't see admin activity (C10 at 0). The acceptance was about to expire. Residual risk: outside appetite. Escalated.
+- **R3 held.** The brokered interface (C11) was built and tested, now at 2. The least-privilege account (C12) wasn't finished. The review recommended keeping the nightly export for another quarter.
+- **The subcontractor** was checked as a change. New people with access to tablets, so it went back through step 2 at light weight: supplier assurance (C22) extended to cover them, and their admins added to the scope of C08.
+
+The SRO's page had two lines on it. The decisions:
+
+| Risk | Decision | Condition | Owner, date |
+|---|---|---|---|
+| R2 | Not accepted again. Fund the fix | Subcontractor admins moved to phishing-resistant MFA now; standing admin accounts removed within four weeks, paid for from the in-service budget; log feed (C10) in the next contract change, with a date | Commercial lead and DTSL, four weeks for C08, next contract change for C10 |
+| R3 | Keep the nightly export one more quarter | No live write path to Doris until C12 is finished and tested | SRO, next quarterly |
+
+Then the CAAT entry was updated: three scores moved (C05 and C11 up, C07 down), C23 dipped and recovered within the week, and each change came with the evidence behind it. The colonel noted that it was the first CAAT update they'd signed that came with reasons.
+
+Not one minute was spent on R4, on R5's build pipeline controls, or on the controls nothing had touched. That's not cutting corners. That's where the corners weren't.
 
 ## Measures that mean something
 
@@ -153,7 +289,7 @@ Notice what isn't there: an average maturity score. Averages hide the weakest li
 
 The quarterly ritual. Every capability on the register must be reviewed at least quarterly, and at scale that can turn into lip service: open the record, glance at the scores, change the date, move on. It feels like compliance. It's actually the accreditation failure mode, rebuilt with a new name.
 
-The fix isn't more paperwork. It's making the review ask about change, making it short when nothing has changed, and making events, not just the calendar, trigger it.
+The fix isn't more paperwork. It's making the review ask about change, making it short when nothing has changed, and making events, not just the calendar, trigger it. The [thirty-minute script](#the-quarterly-review-that-isnt-lip-service) above is one way to do that.
 
 The second trap is evidence rot. The capability passed every test at acceptance. Five years later, nobody has tested anything since, the patching contract lapsed in year three, and the alerting goes to a mailbox nobody reads. Everything looks fine on paper, because the paper hasn't changed.
 
@@ -206,6 +342,7 @@ The goat's gateway has a quarterly vulnerability scan, an annual certificate ren
 
 - Did the handover pass the "explain it back without phoning anyone" test?
 - Does every review ask what changed, and record the answer?
+- Are escalation triggers written into the SMP, so nobody argues about them on the day?
 - Are review triggers defined, beyond the calendar?
 - Does every change get a security check, with significant changes going back to step 2?
 - Is most evidence refreshed automatically, with its age tracked?
