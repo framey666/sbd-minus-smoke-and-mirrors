@@ -225,7 +225,7 @@ The update service is the trebuchet's riskiest component (R2), so it gets the fu
 | 13 | Audit information and alerting | Prime, with delivery team | Prime sends signing and admin events to the delivery team monthly, and immediately on anomaly |
 | 14 | Secure use of the service | Delivery team | MOD's own accounts and access configuration. Tested in Chapter 6 |
 
-Two things jump out. Most of the table points at Chapter 5, which is right: the prime holds most of this service, and the delivery team's job is to check the prime's evidence, not to re-implement it. And principle 9 found a gap nobody had spotted in the threat model: MOD fault-log access had no owner. That's now R4, and it's exactly why the table is worth doing.
+Two things jump out. Most of the table points at Chapter 5, which is right: the prime holds most of this service, and the delivery team's job is to check the prime's evidence, not to re-implement it. And cloud principle 9 found a gap nobody had spotted in the threat model: MOD fault-log access had no owner. That's now R4, and it's exactly why the table is worth doing.
 
 ### The goat, briefly
 

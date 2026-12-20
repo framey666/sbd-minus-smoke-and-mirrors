@@ -61,7 +61,7 @@ flowchart LR
     S7 -. change .-> S2
 ```
 
-Here's the same thing with the furniture in, showing what typically happens in each step, where CAAT and training fit, and the loops that keep it alive in service. Don't treat the boxes as a template; the chapters say what's actually needed.
+Here's the same thing with the furniture in, showing what typically happens in each step, where CAAT (MOD's Cyber Activity and Assurance Tracker) and training fit, and the loops that keep it alive in service. Don't treat the boxes as a template; the chapters say what's actually needed.
 
 [![The seven MOD Secure by Design steps as one flow, with example activities in each step, a training lane, a CAAT lane, the assurance loop and the change path](../assets/figures/sbd-seven-steps.svg){ .sbd-diagram loading=lazy }](../assets/figures/sbd-seven-steps.svg)
 
@@ -111,7 +111,7 @@ People love arguing about control frameworks. NIST CSF or CAF? 800-53 or 05-138?
 
 The thing that makes or breaks assurance is the lifecycle: knowing your context, owning your risks, tracing every control to a reason, testing what matters, and keeping it true in service. Do that well and almost any sensible framework will be satisfied. Do it badly and the best framework in the world just gives you a tidier list of things you haven't done.
 
-So this book doesn't ask you to pick a winner. It keeps its own short set of evidence tests, hung on the seven MOD steps. Each test is indexed to NIST CSF, because that's what MOD's own assurance tracker, CAAT (the Cyber Activity and Assurance Tracker), uses, and suppliers end up answering to their MOD customer's view of the world. Def Stan 05-138 and CAAT are shown alongside as mapped columns, so a supplier working to 05-138 and a delivery team filling in CAAT are looking at the same evidence from different angles.
+So this book doesn't ask you to pick a winner. It keeps its own short set of evidence tests, hung on the seven MOD steps. Each test is indexed to NIST CSF, because that's what MOD's own assurance tracker, CAAT, uses, and suppliers end up answering to their MOD customer's view of the world. Def Stan 05-138 and CAAT are shown alongside as mapped columns, so a supplier working to 05-138 and a delivery team filling in CAAT are looking at the same evidence from different angles.
 
 Which version of CSF? MOD material in circulation uses both 1.1 and 2.0, so the book indexes to 2.0, the current version, and shows 1.1 alongside. The full set is in *Appendix A: The evidence test set*.
 

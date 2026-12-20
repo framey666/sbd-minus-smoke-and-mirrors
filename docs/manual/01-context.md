@@ -18,7 +18,7 @@ MOD mandates Secure by Design in JSP 440 Leaflet 5C. The public, industry-facing
 | Para 14a-g | At minimum: what the capability is used for, risk appetite, high-level risks, who operates and supports it, how MOD data is accessed, stored and processed, the role of suppliers, and how it works end to end with its interdependencies | Capability Sponsor |
 | Para 15 | An initial cyber security risk assessment, used by the Delivery Team Leader to plan security activity | Capability Sponsor |
 | Para 16 | A defined and published risk appetite, derived from MOD's risk appetite statements | SRO |
-| Para 17 | The capability registered with CyDR | DTSL |
+| Para 17 | The capability registered with CyDR (the Directorate of Cyber Defence and Risk, in Defence Digital) | DTSL |
 
 Check GOV.UK for any later notice before you rely on paragraph numbers. Policy moves; this book will lag it.
 

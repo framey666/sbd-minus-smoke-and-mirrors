@@ -15,6 +15,7 @@ A plain-English field manual for UK Secure by Design. For Delivery Team Security
 | Have a system already in service | [The legacy lane](manual/legacy-lane.md) |
 | Have to score CAAT | [Chapter 8: Measuring it](manual/08-measuring-it.md) and [Appendix A](manual/appendix-a-evidence-tests.md) |
 | Are a supplier | The *For suppliers* section of each chapter, [Chapter 5](manual/05-supply-chain.md), and Lens 2 in [Appendix B](manual/appendix-b-lenses.md) |
+| Keep mixing up the ten principles and the seven steps | The two pictures in the [Introduction](manual/00-introduction.md), then [Appendix C](manual/appendix-c-crosswalk.md), which joins them |
 | Hit an acronym | The [Glossary](manual/glossary.md) |
 | Want the tests and lists in Excel | [Get the files](get-the-files.md): direct downloads, no GitHub needed |
 

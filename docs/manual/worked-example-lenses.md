@@ -26,7 +26,7 @@ flowchart LR
     V3 --> P3([Sprocket: send evidence])
 ```
 
-## Step 1: write two lists
+## Part 1: write two lists
 
 The lens doesn't need anything clever. It needs the risk register and the control list from worked example 1, as two plain CSV files. Excel, LibreOffice or Notepad will do.
 
@@ -54,7 +54,7 @@ Three things to notice. The evidence column is where the honesty lives: if you c
 
 Drawing up both lists took the DTSL and Sprocket's lead engineer about an hour, most of it spent agreeing that C08 was a 1 and not a 2. (It was a 1. There's a written process for just-in-time access, but the standing admin accounts still exist. A process nobody has switched on is a design note.)
 
-## Step 2: run it
+## Part 2: run it
 
 From the book's folder:
 

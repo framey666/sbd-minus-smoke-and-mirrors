@@ -57,6 +57,7 @@ ISO/IEC standards are referred to by clause or control ID only. Their text is co
 | MITRE, *ATT&CK* knowledge base, attack.mitre.org | Attack sequencing in threat models and test scoping, Chapter 3 |
 | MITRE, *ATLAS*, atlas.mitre.org | Threats to AI systems, via the drone, Chapter 3 |
 | Lockheed Martin, *Cyber Kill Chain* | Attack sequencing, Chapter 3 |
+| Loren Kohnfelder and Praerit Garg, *The threats to our products*, Microsoft, 1999 | The STRIDE prompt list, Chapter 3 and worked example 1 |
 | CMMI Institute, *Capability Maturity Model Integration* | Where most people's idea of maturity "levels" comes from, Chapter 8 |
 
 ## Other
@@ -64,3 +65,4 @@ ISO/IEC standards are referred to by clause or control ID only. Their text is co
 | Source | What the book uses it for |
 |---|---|
 | Australian Signals Directorate, *Managing the risks of legacy ICT: practitioner guidance*, cyber.gov.au | Compensating controls for old systems, the legacy lane |
+| *UK General Data Protection Regulation*, Article 35, legislation.gov.uk | When a DPIA is required, Chapter 3 |

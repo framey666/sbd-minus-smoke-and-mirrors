@@ -142,6 +142,6 @@ text(1400,EY,"Collect evidence and signed-off risk acceptances as you go, at eve
 # change path
 arrow([(2610,734),(2610,980),(95,980),(95,687)],w=2.5)
 text(1400,996,"Change path: every change request goes through impact review and re-enters at step 2",12,600,"#a3542c")
-text(40,1040,"Unofficial redraw for “Secure by Design, Minus the Smoke and Mirrors”. Not MOD or NCSC endorsed. CAAT = Cyber Assurance Activity Tracker. ITHC = IT Health Check. SAL = Security Assurance Level.",12,400,"#55636e","start")
+text(40,1040,"Unofficial redraw for “Secure by Design, Minus the Smoke and Mirrors”. Not MOD or NCSC endorsed. CAAT = Cyber Activity and Assurance Tracker. ITHC = IT Health Check. SAL = Security Aspects Letter.",12,400,"#55636e","start")
 defs="<defs>"+"".join(f'<marker id="{k}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="{c}"/></marker>' for c,k in MK.items())+"</defs>"
 SVG=f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="Helvetica, Arial, sans-serif">{defs}'+"\n".join(o)+"</svg>"
