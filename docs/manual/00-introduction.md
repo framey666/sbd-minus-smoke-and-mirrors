@@ -67,7 +67,9 @@ So when someone asks "are we SbD compliant?", the honest answer is "we can show 
 
 Before SbD there was accreditation. An accreditor, working to the old CESG Information Assurance Standards (IS1 and IS2, for those of us with the scars), looked at your system, formally accepted the risk on behalf of the organisation and let you into service. It was clear who the gatekeeper was.
 
-It also had problems. Over time, annual re-accreditation tended to turn into a last-minute document refresh. Designs went stale. Risk was rarely measured in any real sense. Confidence drained away, and what was left looked a lot like a compliance exercise.
+IS1 and IS2 went first. CESG formally deprecated them, and NCSC, which absorbed CESG when it opened on 3 October 2016, now treats them as legacy documents and tells organisations to move away from static accreditation. MOD's own accreditation lasted longer: it stopped when MOD launched SbD on 28 July 2023, and systems with a current accreditation were allowed to run to its expiry date.
+
+It also had problems. In my experience, periodic re-accreditation tended to turn into a last-minute document refresh. Designs went stale. Risk was rarely measured in any real sense. Confidence drained away, and what was left looked a lot like a compliance exercise.
 
 SbD moved the ownership of risk to the people who own the capability: SROs and capability owners, advised by DTSLs, with central assurance teams providing oversight. That is the right idea. People who understand the capability should own its risk.
 

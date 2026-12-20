@@ -18,6 +18,8 @@ ISO/IEC standards are referred to by clause or control ID only. Their text is co
 | MOD, *Def Stan 05-138 Cyber Security for Defence Suppliers*, Issue 4, May 2024 | Supplier control levels 0 to 3 |
 | MOD, *Def Stan 05-138 Issue 4 Mapping v1*, GOV.UK | The CSF links behind the 05-138 column in Appendix A and Lens 2 in Appendix B |
 | MOD, *MOD works with industry to ensure supply chain is cyber secure*, press release, 9 December 2026, GOV.UK | Defence Cyber Certification, Chapter 5 |
+| MOD, *CyDR Defence Industry Cyber Security Assurance and Risk Balance Case processes*, GOV.UK, updated June 2024 | SbD launch date (28 July 2023), the end of accreditation, CyDR's second line assessments, the CySAAS name, Chapter 6 |
+| Defence Digital, *Secure by Design: a new way to manage cyber risk in capabilities*, blog, 30 May 2023 | The end of accreditation and the new second line assurance function, Introduction and Chapter 6 |
 | Dstl, *Secure by Design Problem Book*, GOV.UK, April 2025 | Legacy and through-life problems, the legacy lane |
 
 ## Cabinet Office and cross-government
@@ -38,6 +40,8 @@ ISO/IEC standards are referred to by clause or control ID only. Their text is co
 | NCSC, *Cyber Assessment Framework*, ncsc.gov.uk | Achieved / partly achieved / not achieved, and objectives C and D, Chapters 7 and 8 |
 | NCSC, *CHECK* penetration testing scheme, ncsc.gov.uk | ITHC providers, Chapter 6 |
 | NCSC, *Cyber Essentials*, ncsc.gov.uk (delivered by IASME) | The supplier baseline, Chapter 5 |
+| NCSC, *Risk management: component-driven risk management methods*, ncsc.gov.uk | IS1 and IS2 formally deprecated, Introduction |
+| GCHQ, *New National Cyber Security Centre becomes operational*, 4 October 2016 | When CESG became part of NCSC, Introduction |
 | NCSC, *Obsolete products* device security guidance, ncsc.gov.uk | Containing old systems, the legacy lane |
 
 ## Frameworks and standards
