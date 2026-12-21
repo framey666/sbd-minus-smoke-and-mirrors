@@ -1,0 +1,97 @@
+<svg role="img" aria-label="Line drawing of a footpath across a field and up a hill to a small tower with a flag. Seven numbered waymarks line the path. At the start, a trebuchet with a solar panel, a goat, a drone wearing a witch's hat, and a top hat with its smoke drifting away beside a cast-off mirror." focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 216" class="sbd-art-svg">
+  <!-- Home page cover drawing. Secure by Design, Minus the Smoke and Mirrors. CC BY 4.0. -->
+  <style>
+    .art-ln{fill:none;stroke:var(--sbd-art-ink,#101e36);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-fn{fill:none;stroke:var(--sbd-art-ink,#101e36);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+    .art-ac{fill:none;stroke:var(--sbd-art-accent,#e8684a);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-wf{fill:var(--sbd-art-wash,#e4e9f1)}
+    .art-pf{fill:var(--sbd-art-paper,#fbf8f1)}
+    .art-af{fill:var(--sbd-art-accent,#e8684a)}
+    .art-if{fill:var(--sbd-art-ink,#101e36)}
+    .art-tx{fill:var(--sbd-art-ink,#101e36);font-family:Georgia,"Iowan Old Style",serif;font-weight:700;font-size:14px;text-anchor:middle}
+  </style>
+
+  <path class="art-fn" d="M8 150 C90 132 170 128 250 138 C320 146 380 120 440 108 C520 92 600 96 692 92"/>
+  <circle class="art-ac" cx="556" cy="36" r="16"/>
+  <path class="art-fn" d="M470 40 q5 -5 10 0 q5 -5 10 0 M500 28 q4 -4 8 0 q4 -4 8 0"/>
+  <path class="art-wf" d="M296 206 C322 196 334 178 345 170 C400 160 440 142 490 118 C540 94 575 78 612 70 L656 70 C662 110 660 160 668 206 Z"/>
+  <path class="art-ln" d="M296 206 C322 196 334 178 345 170 C400 160 440 142 490 118 C540 94 575 78 612 70 L656 70 C662 110 660 160 668 206"/>
+  <path class="art-fn" d="M420 196 C470 170 520 140 560 120 M500 200 C540 176 590 150 630 132 M600 204 C620 190 640 180 652 172"/>
+  <path class="art-pf" d="M620 70 V36 h5 v-6 h6 v6 h6 v-6 h6 v6 h5 V70 Z"/>
+  <path class="art-ln" d="M620 70 V36 h5 v-6 h6 v6 h6 v-6 h6 v6 h5 V70 Z"/>
+  <path class="art-ln" d="M629 70 v-10 a4 4 0 0 1 8 0 v10"/>
+  <path class="art-ln" d="M633 30 V8"/>
+  <path class="art-af" d="M633 8 L651 13 L633 18 Z"/>
+  <path class="art-fn" d="M626 48 h4 M638 48 h4"/>
+  <path class="art-ln" d="M8 206 C200 203 480 203 692 206"/>
+  <path class="art-fn" d="M20 206 l-2 -7 M25 206 l1 -8 M30 206 l3 -6 M262 206 l-2 -6 M266 206 l2 -7 M676 206 l-2 -7 M681 206 l2 -6"/>
+  <path class="art-ac" style="stroke-width:1.6" stroke-dasharray="2 5" d="M196 192 C250 189 300 184 345 176 C400 166 440 148 490 124 C540 100 575 86 612 78"/>
+  <path class="art-ln" style="stroke-width:1.8" d="M209 188 v-12"/>
+  <path class="art-pf" d="M203 176 h12 v-12 h-12 Z" style="stroke-width:1.6"/>
+  <path class="art-ln" d="M203 176 h12 v-12 h-12 Z" style="stroke-width:1.6"/>
+  <text class="art-tx" style="font-size:9px" x="209" y="173.5">1</text>
+  <path class="art-ln" style="stroke-width:1.8" d="M276 183 v-12"/>
+  <path class="art-pf" d="M270 171 h12 v-12 h-12 Z" style="stroke-width:1.6"/>
+  <path class="art-ln" d="M270 171 h12 v-12 h-12 Z" style="stroke-width:1.6"/>
+  <text class="art-tx" style="font-size:9px" x="276" y="168.5">2</text>
+  <path class="art-ln" style="stroke-width:1.8" d="M343 173 v-12"/>
+  <path class="art-pf" d="M337 161 h12 v-12 h-12 Z" style="stroke-width:1.6"/>
+  <path class="art-ln" d="M337 161 h12 v-12 h-12 Z" style="stroke-width:1.6"/>
+  <text class="art-tx" style="font-size:9px" x="343" y="158.5">3</text>
+  <path class="art-ln" style="stroke-width:1.8" d="M408 156 v-12"/>
+  <path class="art-pf" d="M402 144 h12 v-12 h-12 Z" style="stroke-width:1.6"/>
+  <path class="art-ln" d="M402 144 h12 v-12 h-12 Z" style="stroke-width:1.6"/>
+  <text class="art-tx" style="font-size:9px" x="408" y="141.5">4</text>
+  <path class="art-ln" style="stroke-width:1.8" d="M470 130 v-12"/>
+  <path class="art-pf" d="M464 118 h12 v-12 h-12 Z" style="stroke-width:1.6"/>
+  <path class="art-ln" d="M464 118 h12 v-12 h-12 Z" style="stroke-width:1.6"/>
+  <text class="art-tx" style="font-size:9px" x="470" y="115.5">5</text>
+  <path class="art-ln" style="stroke-width:1.8" d="M531 102 v-12"/>
+  <path class="art-pf" d="M525 90 h12 v-12 h-12 Z" style="stroke-width:1.6"/>
+  <path class="art-ln" d="M525 90 h12 v-12 h-12 Z" style="stroke-width:1.6"/>
+  <text class="art-tx" style="font-size:9px" x="531" y="87.5">6</text>
+  <path class="art-ln" style="stroke-width:1.8" d="M595 79 v-12"/>
+  <path class="art-pf" d="M589 67 h12 v-12 h-12 Z" style="stroke-width:1.6"/>
+  <path class="art-ln" d="M589 67 h12 v-12 h-12 Z" style="stroke-width:1.6"/>
+  <text class="art-tx" style="font-size:9px" x="595" y="64.5">7</text>
+  <circle class="art-pf" cx="52" cy="198" r="7"/><circle class="art-ln" cx="52" cy="198" r="7"/>
+  <circle class="art-pf" cx="124" cy="198" r="7"/><circle class="art-ln" cx="124" cy="198" r="7"/>
+  <path class="art-ln" d="M38 190 H138 M60 190 L88 128 L116 190 M70 168 H106"/>
+  <path class="art-ln" style="stroke-width:3.5" d="M70 144 L156 74"/>
+  <path class="art-ln" d="M70 144 v6"/>
+  <path class="art-pf" d="M58 150 h24 v22 h-24 Z"/>
+  <path class="art-ln" d="M58 150 h24 v22 h-24 Z"/>
+  <path class="art-fn" style="opacity:.8" d="M58 157.3 h24 M58 164.6 h24 M66 150 v22 M74 150 v22"/>
+  <circle class="art-if" cx="88" cy="129" r="3.5"/>
+  <path class="art-fn" d="M156 74 C166 90 166 104 156 114"/>
+  <path class="art-pf" d="M150 114 q6 6 12 0 Z" style="stroke-width:1.8"/>
+  <path class="art-ln" d="M150 114 q6 6 12 0 Z" style="stroke-width:1.8"/>
+  <circle class="art-af" cx="156" cy="112" r="3"/>
+  <path class="art-fn" d="M176 170 C168 156 180 148 172 136 C166 126 176 116 168 104 M168 104 C162 94 150 96 146 88 M172 136 C180 130 186 126 184 116"/>
+  <path class="art-fn" style="opacity:.3" d="M160 84 q-6 -6 0 -12 M150 76 q-4 -4 2 -8"/>
+  <path class="art-pf" d="M165 204 L167 178 H187 L189 204 Z"/>
+  <path class="art-ln" d="M165 204 L167 178 H187 L189 204 Z"/>
+  <path class="art-ac" style="stroke-width:3" d="M166.5 196 H187.5"/>
+  <path class="art-ln" d="M159 205 Q177 209 195 205"/>
+  <path class="art-pf" d="M144 205 L152 188" style="stroke-width:3"/>
+  <path class="art-ln" d="M144 205 L152 188" style="stroke-width:3"/>
+  <ellipse class="art-pf" cx="156" cy="178" rx="7" ry="10" transform="rotate(22 156 178)"/>
+  <ellipse class="art-ln" cx="156" cy="178" rx="7" ry="10" transform="rotate(22 156 178)"/>
+  <path class="art-fn" d="M152 174 l5 -4 M152 181 l7 -7"/>
+  <path class="art-pf" d="M266 180 c0 -6 6 -8 12 -8 h14 c6 0 9 3 9 8 c0 5 -3 8 -9 8 h-18 c-5 0 -8 -3 -8 -8 Z" style="stroke-width:2"/>
+  <path class="art-ln" d="M266 180 c0 -6 6 -8 12 -8 h14 c6 0 9 3 9 8 c0 5 -3 8 -9 8 h-18 c-5 0 -8 -3 -8 -8 Z" style="stroke-width:2"/>
+  <path class="art-ln" style="stroke-width:2" d="M270 187 v16 M276 188 v16 M290 188 v16 M296 187 v16"/>
+  <path class="art-pf" d="M298 176 l6 -10 c2 -3 7 -3 9 0 l4 8 c1 3 -1 5 -4 5 l-5 0 Z" style="stroke-width:2"/>
+  <path class="art-ln" d="M298 176 l6 -10 c2 -3 7 -3 9 0 l4 8 c1 3 -1 5 -4 5 l-5 0 Z" style="stroke-width:2"/>
+  <path class="art-ln" style="stroke-width:2" d="M306 166 c-2 -6 -8 -8 -12 -6 M309 167 c0 -6 -4 -10 -9 -10"/>
+  <path class="art-fn" style="opacity:.9" d="M313 179 l1 6 l-3 -4 M266 178 l-5 -5"/>
+  <circle class="art-if" cx="310" cy="172" r="1.3"/>
+  <path class="art-ln" style="stroke-width:2" d="M374 58 H410 M374 58 v-5 M410 58 v-5"/>
+  <path class="art-fn" style="opacity:.9" d="M366 53 h16 M402 53 h16"/>
+  <path class="art-pf" d="M384 64 h16 v-8 h-16 Z" style="stroke-width:2"/>
+  <path class="art-ln" d="M384 64 h16 v-8 h-16 Z" style="stroke-width:2"/>
+  <path class="art-pf" d="M385 56 C389 48 391 40 396 36 C398 39 401 40 405 38 C400 44 397 50 399 56 Z" style="stroke-width:2"/>
+  <path class="art-ln" d="M385 56 C389 48 391 40 396 36 C398 39 401 40 405 38 C400 44 397 50 399 56 Z" style="stroke-width:2"/>
+  <path class="art-ln" style="stroke-width:2" d="M378 56 H406"/>
+  <path class="art-fn" stroke-dasharray="1 4" d="M362 68 q-20 6 -36 0"/>
+</svg>

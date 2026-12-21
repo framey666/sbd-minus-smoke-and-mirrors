@@ -1,370 +1,494 @@
-/*
-  Site styling for "Secure by Design, Minus the Smoke and Mirrors".
+/* Secure by Design, Minus the Smoke and Mirrors: site styles.
+ *
+ * The same design as its sister book, the DCC Field Guide: a practitioner's
+ * book, not a product page. Paper, a navy header and ink, one coral accent
+ * for the things you should notice, amber kept for the unofficial notice.
+ * Line drawings take their colours from the tokens below. System fonts
+ * only: the site makes no outside calls. Every text colour below is
+ * checked at 4.5:1 or better against the background it sits on, in light
+ * and dark mode.
+ */
 
-  Colours come from the cover: navy #101E36, amber #F2B544, coral #E8684A,
-  cream #F6EFE2. Fonts are the reader's own system fonts, so nothing is
-  fetched from anywhere: serif headings to echo the cover, sans body text.
-  Every text colour pair here meets WCAG AA (4.5:1) or better.
-*/
-
-/* ---------- Tokens ---------- */
+/* ------------------------------------------------------------------ */
+/* Tokens                                                              */
+/* ------------------------------------------------------------------ */
 
 :root {
-  --sbd-navy: #101E36;
-  --sbd-navy-2: #1D3A66;
-  --sbd-amber: #F2B544;
-  --sbd-coral: #E8684A;
-  --sbd-coral-deep: #A63F26; /* coral dark enough for text on paper */
-  --sbd-cream: #F6EFE2;
-  --sbd-paper: #FBF8F1;
-
-  --sbd-serif: "Iowan Old Style", Charter, "Bitstream Charter", Georgia,
-    Cambria, "DejaVu Serif", "Times New Roman", serif;
-  --sbd-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto,
-    "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
-  --sbd-mono: ui-monospace, SFMono-Regular, Menlo, Consolas,
-    "Liberation Mono", monospace;
+  /* Book type: a serif for headings, the system sans for reading. */
+  --sbd-serif: "Iowan Old Style", "Charter", "Bitstream Charter",
+    "Sitka Text", Cambria, Georgia, serif;
+  --md-text-font-family: system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  --md-code-font-family: ui-monospace, "SF Mono", "Cascadia Mono", Menlo,
+    Consolas, "Liberation Mono", monospace;
+  --sbd-radius: 6px;
+  --sbd-measure: 42rem;
 }
 
-/* Material reads these for its own components. */
+/* Light ("paper"): navy leads, coral is the one accent. */
 [data-md-color-scheme="default"] {
-  --md-primary-fg-color: var(--sbd-navy);
-  --md-primary-fg-color--light: var(--sbd-navy-2);
-  --md-primary-fg-color--dark: #0A1426;
-  --md-primary-bg-color: var(--sbd-cream);
-  --md-primary-bg-color--light: rgba(246, 239, 226, 0.75);
-  --md-accent-fg-color: var(--sbd-coral-deep);
-  --md-accent-fg-color--transparent: rgba(166, 63, 38, 0.1);
+  --md-primary-fg-color: #101e36;          /* header: navy */
+  --md-primary-fg-color--light: #1d3a66;
+  --md-primary-fg-color--dark: #0a1426;
+  --md-primary-bg-color: #ffffff;
+  --md-primary-bg-color--light: #ffffffb3;
+  --md-accent-fg-color: #a63f26;           /* coral, deep enough for text */
+  --md-accent-fg-color--transparent: #a63f261a;
 
-  --md-default-bg-color: var(--sbd-paper);
-  --md-default-fg-color: rgba(16, 30, 54, 0.92);
-  --md-default-fg-color--light: rgba(16, 30, 54, 0.72);
-  --md-default-fg-color--lighter: rgba(16, 30, 54, 0.4);
-  --md-default-fg-color--lightest: rgba(16, 30, 54, 0.1);
+  --md-default-bg-color: #fbf9f4;          /* paper with a hint of cream */
+  --md-default-fg-color: #141d2e;
+  --md-default-fg-color--light: #444d5e;
+  --md-default-fg-color--lighter: #5c6577; /* small meta */
+  --md-default-fg-color--lightest: #141d2e14;
+  --md-typeset-color: #141d2e;
+  --md-typeset-a-color: #1d4f8c;           /* blue links */
+  --md-code-bg-color: #eef0f4;
+  --md-code-fg-color: #232c3c;
+  --md-footer-bg-color: #101e36;
+  --md-footer-bg-color--dark: #0a1426;
 
-  --md-typeset-color: #18233A;
-  --md-typeset-a-color: var(--sbd-navy-2);
-  --md-code-bg-color: #F1EADB;
-  --md-code-fg-color: #2A2F3A;
-  --md-typeset-table-color: rgba(16, 30, 54, 0.14);
-  --md-typeset-mark-color: rgba(242, 181, 68, 0.45);
-  --md-footer-bg-color: var(--sbd-navy);
-  --md-footer-bg-color--dark: #0A1426;
+  --sbd-surface: #ffffff;
+  --sbd-tint: #eef1f6;                     /* pale slate */
+  --sbd-rule: #d8dde6;
+  --sbd-cool-tint: #e9eff8;
+  --sbd-cool-edge: #2f5f9e;
+  --sbd-warm-tint: #fcf3e2;
+  --sbd-warm-edge: #c98a14;                /* amber */
+  --sbd-myth-tint: #f9eeec;
+  --sbd-myth-edge: #a23b2c;
+  --sbd-myth-ink: #8a2e21;
+  --sbd-diagram-bg: #ffffff;
 
-  --sbd-rule: rgba(16, 30, 54, 0.14);
-  --sbd-card: #FFFFFF;
-  --sbd-callout-bg: var(--sbd-cream);
-  --sbd-table-head-bg: var(--sbd-navy);
-  --sbd-table-head-fg: var(--sbd-cream);
-  --sbd-table-stripe: rgba(246, 239, 226, 0.7);
-  --sbd-heading: var(--sbd-navy);
+  /* Line drawings (assets/art/): ink, one coral accent, a slate wash. */
+  --sbd-art-ink: #101e36;
+  --sbd-art-accent: #e8684a;
+  --sbd-art-wash: #e4e9f1;
+  --sbd-art-paper: #fbf9f4;
 }
 
+/* Dark ("after hours"): navy-black, not grey. */
 [data-md-color-scheme="slate"] {
   --md-hue: 218;
-  --md-primary-fg-color: #0A1426;
-  --md-primary-fg-color--light: var(--sbd-navy-2);
-  --md-primary-fg-color--dark: #060D1A;
-  --md-primary-bg-color: var(--sbd-cream);
-  --md-primary-bg-color--light: rgba(246, 239, 226, 0.75);
-  --md-accent-fg-color: var(--sbd-amber);
-  --md-accent-fg-color--transparent: rgba(242, 181, 68, 0.12);
+  --md-primary-fg-color: #0f1c33;
+  --md-primary-fg-color--light: #18294a;
+  --md-primary-fg-color--dark: #09121f;
+  --md-primary-bg-color: #e8ebf1;
+  --md-primary-bg-color--light: #e8ebf1b3;
+  --md-accent-fg-color: #f2b544;
+  --md-accent-fg-color--transparent: #f2b5441a;
 
-  --md-default-bg-color: #0E1A2F;
-  --md-default-bg-color--light: rgba(14, 26, 47, 0.54);
-  --md-default-fg-color: rgba(246, 239, 226, 0.92);
-  --md-default-fg-color--light: rgba(246, 239, 226, 0.72);
-  --md-default-fg-color--lighter: rgba(246, 239, 226, 0.4);
-  --md-default-fg-color--lightest: rgba(246, 239, 226, 0.1);
+  --md-default-bg-color: #0f1626;
+  --md-default-fg-color: #e5e8ef;
+  --md-default-fg-color--light: #bcc3d1;
+  --md-default-fg-color--lighter: #98a1b3;
+  --md-default-fg-color--lightest: #e5e8ef17;
+  --md-typeset-color: #e5e8ef;
+  --md-typeset-a-color: #8fb8f0;           /* sky links */
+  --md-code-bg-color: #18213a;
+  --md-code-fg-color: #dfe3ec;
+  --md-footer-bg-color: #09121f;
+  --md-footer-bg-color--dark: #060c16;
 
-  --md-typeset-color: rgba(246, 239, 226, 0.9);
-  --md-typeset-a-color: var(--sbd-amber);
-  --md-code-bg-color: #16253F;
-  --md-code-fg-color: #E6DDCB;
-  --md-typeset-table-color: rgba(246, 239, 226, 0.14);
-  --md-typeset-mark-color: rgba(242, 181, 68, 0.3);
-  --md-footer-bg-color: #0A1426;
-  --md-footer-bg-color--dark: #060D1A;
+  --sbd-surface: #141d30;
+  --sbd-tint: #18223a;
+  --sbd-rule: #2a3550;
+  --sbd-cool-tint: #16223a;
+  --sbd-cool-edge: #6f9fe0;
+  --sbd-warm-tint: #2a2416;
+  --sbd-warm-edge: #e0a73a;
+  --sbd-myth-tint: #2c1d1b;
+  --sbd-myth-edge: #d9776a;
+  --sbd-myth-ink: #f1a79c;
+  --sbd-diagram-bg: #ffffff;               /* matches the drawing */
 
-  --sbd-rule: rgba(246, 239, 226, 0.14);
-  --sbd-card: #13223B;
-  --sbd-callout-bg: #16253F;
-  --sbd-table-head-bg: #1B2D4C;
-  --sbd-table-head-fg: var(--sbd-cream);
-  --sbd-table-stripe: rgba(246, 239, 226, 0.03);
-  --sbd-heading: var(--sbd-cream);
+  --sbd-art-ink: #b4c6e4;
+  --sbd-art-accent: #f08a6c;
+  --sbd-art-wash: #1a2742;
+  --sbd-art-paper: #0f1626;
 }
 
-/* Diagrams are drawn on white, so give them a white card in dark mode. */
-[data-md-color-scheme="slate"] .md-typeset img.sbd-diagram,
-[data-md-color-scheme="slate"] .md-typeset img[src$=".svg"] {
-  background: #FFFFFF;
-  border-radius: 6px;
-  padding: 0.8em;
+/* ------------------------------------------------------------------ */
+/* Header and announce bar                                             */
+/* ------------------------------------------------------------------ */
+
+/* The unofficial notice stays on every page: quieter, but not hidden. */
+.md-banner {
+  background-color: var(--sbd-warm-tint);
+  color: var(--md-default-fg-color);
+  border-bottom: 1px solid var(--sbd-rule);
+}
+.md-banner .md-banner__inner.md-typeset,
+.md-banner__inner {
+  font-size: 0.68rem;
+  margin-top: 0.45rem;
+  margin-bottom: 0.45rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.01em;
+}
+.md-banner__inner::before {
+  content: "";
+  display: inline-block;
+  width: 0.5rem;
+  height: 0.5rem;
+  margin-right: 0.5rem;
+  border-radius: 50%;
+  background: var(--sbd-warm-edge);
+  vertical-align: 0.05rem;
 }
 
-/* ---------- Base type ---------- */
-
-body,
-input {
-  font-family: var(--sbd-sans);
-  font-feature-settings: "kern", "liga";
+.md-header {
+  box-shadow: none;
+  border-bottom: 3px solid #f2b544;
+}
+.md-header--shadow {
+  box-shadow: 0 1px 6px #0000001f;
+}
+.md-header__topic:first-child {
+  font-family: var(--sbd-serif);
+  font-weight: 700;
+  letter-spacing: 0.005em;
 }
 
-code,
-kbd,
-pre {
-  font-family: var(--sbd-mono);
+/* ------------------------------------------------------------------ */
+/* Reading column                                                      */
+/* ------------------------------------------------------------------ */
+
+.md-main {
+  background-color: var(--md-default-bg-color);
 }
 
 .md-typeset {
-  font-size: 0.85rem;
-  line-height: 1.7;
+  font-size: 0.86rem;            /* ~17px: comfortable for long reading */
+  line-height: 1.65;
 }
 
-/* Keep prose to a readable measure on wide screens; tables and pictures
-   may still use the full column. */
-.md-typeset > p,
-.md-typeset > ul,
-.md-typeset > ol,
-.md-typeset > blockquote {
-  max-width: 42em;
+/* Keep lines to a readable length on wide screens. */
+.md-content__inner {
+  max-width: var(--sbd-measure);
+}
+@media screen and (min-width: 76.25em) {
+  .md-content__inner {
+    margin-left: 1.6rem;
+  }
 }
 
+.md-typeset p,
+.md-typeset ul,
+.md-typeset ol {
+  hyphens: manual;
+}
+
+/* Headings: serif, ink, tight; a book rather than a dashboard. */
 .md-typeset h1,
 .md-typeset h2,
-.md-typeset h3 {
+.md-typeset h3,
+.md-typeset h4 {
   font-family: var(--sbd-serif);
-  color: var(--sbd-heading);
-  letter-spacing: -0.005em;
+  color: var(--md-default-fg-color);
+  letter-spacing: 0;
   text-wrap: balance;
 }
-
 .md-typeset h1 {
-  font-size: 2.1em;
+  font-size: 1.85rem;
   font-weight: 700;
   line-height: 1.2;
-  margin: 0.2em 0 1em;
+  margin: 0.4em 0 0.9em;
 }
-
+@media screen and (max-width: 44.9375em) {
+  .md-typeset h1 {
+    font-size: 1.5rem;
+  }
+}
 .md-typeset h2 {
-  font-size: 1.5em;
+  font-size: 1.3rem;
   font-weight: 700;
   line-height: 1.3;
-  margin-top: 2em;
-  padding-top: 0.6em;
+  margin-top: 2.2em;
+  padding-top: 0.9em;
   border-top: 1px solid var(--sbd-rule);
 }
-
-/* A short amber rule above each section heading, as on the cover. */
-.md-typeset h2::before {
-  content: "";
-  display: block;
-  width: 2.2rem;
-  height: 3px;
-  margin: -0.62em 0 0.7em;
-  background: var(--sbd-amber);
-  border-radius: 2px;
-}
-
 .md-typeset h3 {
-  font-size: 1.2em;
+  font-size: 1.05rem;
   font-weight: 700;
   margin-top: 1.8em;
 }
-
 .md-typeset h4 {
+  font-size: 0.92rem;
   font-weight: 700;
-  color: var(--sbd-heading);
 }
 
+.md-typeset strong {
+  font-weight: 650;
+}
+
+/* Links: underlined so they're findable without colour. */
 .md-typeset a {
   text-decoration: underline;
-  text-decoration-color: rgba(242, 181, 68, 0.9);
-  text-decoration-thickness: 2px;
-  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
   transition: color 150ms ease, text-decoration-color 150ms ease;
 }
-
 .md-typeset a:hover {
   color: var(--md-accent-fg-color);
   text-decoration-color: currentColor;
 }
-
-/* Heading permalinks: no underline, quieter. */
 .md-typeset .headerlink {
   text-decoration: none;
 }
 
-.md-typeset strong {
-  color: var(--sbd-heading);
-}
-
 /* Visible keyboard focus everywhere. */
-.md-typeset a:focus-visible,
-.md-nav__link:focus-visible,
-.md-header__button:focus-visible,
-.md-search__input:focus-visible,
-.md-source:focus-visible,
-.md-footer__link:focus-visible {
-  outline: 3px solid var(--sbd-amber);
+:focus-visible {
+  outline: 2px solid var(--md-accent-fg-color);
   outline-offset: 2px;
   border-radius: 2px;
 }
 
-/* ---------- The unofficial banner ---------- */
-
-.md-banner {
-  background: var(--sbd-amber);
-  color: var(--sbd-navy);
+.md-typeset hr {
+  border-bottom-color: var(--sbd-rule);
 }
 
-.md-banner__inner {
-  margin-top: 0.45rem;
-  margin-bottom: 0.45rem;
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  text-align: center;
+.md-typeset code {
+  font-size: 0.88em;
+  border-radius: 3px;
 }
 
-/* ---------- Header and tabs ---------- */
+/* ------------------------------------------------------------------ */
+/* Quote boxes (classes added by hooks/callouts.py)                    */
+/* ------------------------------------------------------------------ */
 
-.md-header {
-  background: var(--sbd-navy);
-  box-shadow: 0 1px 0 rgba(242, 181, 68, 0.35);
-}
-
-.md-header__title {
-  font-family: var(--sbd-serif);
-  font-weight: 700;
-  letter-spacing: 0;
-}
-
-.md-header__button.md-logo img,
-.md-header__button.md-logo svg {
-  height: 1.6rem;
-  width: auto;
-}
-
-.md-search__form {
-  border-radius: 6px;
-}
-
-/* ---------- Navigation ---------- */
-
-.md-nav {
-  font-size: 0.72rem;
-}
-
-.md-nav__title {
-  font-family: var(--sbd-serif);
-  color: var(--sbd-heading);
-}
-
-/* Section labels ("The seven steps", "Appendices"). */
-.md-nav--primary .md-nav__item--section > .md-nav__link {
-  font-size: 0.64rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+/* Anything not recognised: a plain, quiet quote. */
+.md-typeset blockquote {
   color: var(--md-default-fg-color--light);
+  border-left: 3px solid var(--sbd-rule);
+  padding: 0 0 0 1rem;
 }
 
-.md-nav__link--active,
-.md-nav__item .md-nav__link--active {
-  color: var(--md-typeset-a-color);
-  font-weight: 700;
-}
-
-/* Current chapter gets an amber marker in the left nav. */
-@media screen and (min-width: 76.25em) {
-  .md-nav--primary .md-nav__link--active {
-    box-shadow: inset 3px 0 0 var(--sbd-amber);
-    margin-left: -0.6rem;
-    padding-left: 0.6rem;
-  }
-}
-
-/* ---------- Callouts (the "Notional example" and disclaimer notes) ---------- */
-
-/* [dir] matches the theme's own selector, so this wins over it. */
-[dir] .md-typeset blockquote {
-  background: var(--sbd-callout-bg);
-  border-left: 4px solid var(--sbd-amber);
-  border-radius: 0 6px 6px 0;
-  color: var(--md-typeset-color);
-  padding: 0.7em 1.1em;
+/* Shared box shape. */
+.md-typeset blockquote.sbd-notional,
+.md-typeset blockquote.sbd-view,
+.md-typeset blockquote.sbd-myth,
+.md-typeset blockquote.sbd-orient {
+  color: var(--md-default-fg-color);
+  border-radius: 0 var(--sbd-radius) var(--sbd-radius) 0;
+  border-left-width: 4px;
+  padding: 0.7rem 1rem 0.7rem 1rem;
   margin: 1.4em 0;
+  font-size: 0.8rem;
+  line-height: 1.6;
 }
-
-.md-typeset blockquote > :first-child {
+.md-typeset blockquote.sbd-notional > :first-child,
+.md-typeset blockquote.sbd-view > :first-child,
+.md-typeset blockquote.sbd-myth > :first-child,
+.md-typeset blockquote.sbd-orient > :first-child,
+.md-typeset blockquote.sbd-banner > :first-child {
   margin-top: 0;
 }
-
-.md-typeset blockquote > :last-child {
+.md-typeset blockquote.sbd-notional > :last-child,
+.md-typeset blockquote.sbd-view > :last-child,
+.md-typeset blockquote.sbd-myth > :last-child,
+.md-typeset blockquote.sbd-orient > :last-child,
+.md-typeset blockquote.sbd-banner > :last-child {
   margin-bottom: 0;
 }
 
-/* ---------- Tables ---------- */
+/* The per-page "Unofficial" line: a small rubber stamp above the title. */
+.md-typeset blockquote.sbd-banner {
+  display: inline-block;
+  margin: 0 0 0.6rem;
+  padding: 0.25rem 0.65rem;
+  border: 1px solid var(--sbd-rule);
+  border-radius: 1rem;
+  background: var(--sbd-tint);
+  color: var(--md-default-fg-color--light);
+  font-size: 0.66rem;
+  line-height: 1.5;
+}
+.md-typeset blockquote.sbd-banner strong {
+  color: var(--md-default-fg-color);
+  font-weight: 600;
+}
+/* Two stacked boxes (banner then author's view) shouldn't sit side by side. */
+.md-typeset blockquote.sbd-banner + * {
+  clear: both;
+}
+
+/* Notional example: a case-file card, amber edge. */
+.md-typeset blockquote.sbd-notional {
+  background: var(--sbd-warm-tint);
+  border-left-color: var(--sbd-warm-edge);
+}
+
+/* Author's view: blue edge, dashed, to read as opinion not fact. */
+.md-typeset blockquote.sbd-view {
+  background: var(--sbd-cool-tint);
+  border: 1px dashed var(--sbd-cool-edge);
+  border-left: 4px solid var(--sbd-cool-edge);
+}
+
+/* Orientation: "Already in service?" and "For the SRO." */
+.md-typeset blockquote.sbd-orient {
+  background: var(--sbd-cool-tint);
+  border-left-color: var(--sbd-cool-edge);
+}
+
+/* Myth: rust edge, the myth itself in rust ink. */
+.md-typeset blockquote.sbd-myth {
+  background: var(--sbd-myth-tint);
+  border-left-color: var(--sbd-myth-edge);
+}
+.md-typeset blockquote.sbd-myth strong:first-child {
+  display: block;
+  margin-bottom: 0.25rem;
+  color: var(--sbd-myth-ink);
+  font-family: var(--sbd-serif);
+  font-size: 0.92rem;
+}
+
+/* A one-line rule of thumb: set as a pull quote. */
+.md-typeset blockquote.sbd-line {
+  margin: 1.8em 0;
+  padding: 0.2rem 0 0.2rem 1.1rem;
+  border-left: 4px solid var(--md-accent-fg-color);
+  color: var(--md-default-fg-color);
+}
+.md-typeset blockquote.sbd-line p {
+  margin: 0;
+  font-family: var(--sbd-serif);
+  font-size: 1.08rem;
+  line-height: 1.45;
+}
+.md-typeset blockquote.sbd-line strong {
+  font-weight: 700;
+}
+
+/* Material's own admonitions, if any appear, follow the same shape. */
+.md-typeset .admonition,
+.md-typeset details {
+  border-radius: var(--sbd-radius);
+  font-size: 0.8rem;
+}
+
+/* ------------------------------------------------------------------ */
+/* Tables                                                              */
+/* ------------------------------------------------------------------ */
 
 .md-typeset table:not([class]) {
-  font-size: 0.74rem;
+  font-size: 0.74rem;            /* Material's default is smaller */
+  line-height: 1.5;
   border: 1px solid var(--sbd-rule);
-  border-radius: 6px;
+  border-radius: var(--sbd-radius);
+  background: var(--sbd-surface);
   box-shadow: none;
-  overflow: hidden;
 }
-
 .md-typeset table:not([class]) th {
-  background: var(--sbd-table-head-bg);
-  color: var(--sbd-table-head-fg);
-  font-weight: 700;
+  background: var(--sbd-tint);
+  color: var(--md-default-fg-color);
+  font-weight: 650;
+  font-size: 0.7rem;
+  letter-spacing: 0.01em;
+  border-bottom: 2px solid var(--sbd-rule);
   vertical-align: bottom;
 }
-
-.md-typeset table:not([class]) th a {
-  color: inherit;
+.md-typeset table:not([class]) th,
+.md-typeset table:not([class]) td {
+  padding: 0.6em 0.9em;
 }
-
 .md-typeset table:not([class]) td {
   border-top: 1px solid var(--sbd-rule);
   vertical-align: top;
 }
-
-.md-typeset table:not([class]) tbody tr:nth-child(even) {
-  background: var(--sbd-table-stripe);
+.md-typeset table:not([class]) tbody tr:nth-child(even) td {
+  background: color-mix(in srgb, var(--sbd-tint) 55%, transparent);
 }
-
 .md-typeset table:not([class]) tbody tr:hover {
-  background: var(--md-accent-fg-color--transparent);
   box-shadow: none;
 }
-
-/* ---------- Code ---------- */
-
-.md-typeset code {
-  border-radius: 4px;
+.md-typeset table:not([class]) tbody tr:hover td {
+  background: var(--sbd-cool-tint);
+}
+/* First column usually names the thing; give it a little weight. */
+.md-typeset table:not([class]) td:first-child {
+  color: var(--md-default-fg-color);
 }
 
-.md-typeset pre > code {
-  border-left: 3px solid var(--sbd-amber);
+/* Tables fill the column; wide ones still scroll inside their box on
+   small screens (Material's wrapper does the scrolling). */
+.md-typeset__table {
+  width: 100%;
+}
+.md-typeset__table table:not([class]) {
+  display: table;
+  width: 100%;
 }
 
-/* ---------- Pictures ---------- */
+/* ------------------------------------------------------------------ */
+/* Diagrams (pre-drawn SVG, see tools/render-diagrams.mjs)             */
+/* ------------------------------------------------------------------ */
 
+/* Centred, never wider than the text column, on a white card so the
+   picture reads the same in light and dark mode. */
 .md-typeset img.sbd-diagram {
   display: block;
   max-width: 100%;
   height: auto;
   margin: 1.4em auto;
+  padding: 1rem;
+  box-sizing: border-box;
+  background: var(--sbd-diagram-bg);
+  border: 1px solid var(--sbd-rule);
+  border-radius: var(--sbd-radius);
 }
 
-/* ---------- Home page ---------- */
+/* ------------------------------------------------------------------ */
+/* Navigation                                                          */
+/* ------------------------------------------------------------------ */
 
-/* The banner already carries the title, so the page heading is kept for
-   screen readers and search but not shown twice. */
-.md-typeset h1.sbd-visually-hidden {
+.md-nav {
+  font-size: 0.7rem;
+}
+.md-nav__item--section > .md-nav__link {
+  font-family: var(--sbd-serif);
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--sbd-cool-edge);
+}
+.md-nav__link--active,
+.md-nav__item .md-nav__link--active {
+  color: var(--md-typeset-a-color);
+  font-weight: 650;
+}
+.md-nav__link:hover,
+.md-nav__link:focus {
+  color: var(--md-accent-fg-color);
+}
+.md-nav--secondary .md-nav__title {
+  font-family: var(--sbd-serif);
+}
+
+/* Footer previous/next */
+.md-footer__title {
+  font-family: var(--sbd-serif);
+}
+
+/* ------------------------------------------------------------------ */
+/* Opening paragraph                                                   */
+/* ------------------------------------------------------------------ */
+
+/* The paragraph straight after a page title (the opening scene in a
+   chapter, the pitch on the home page) is set a touch larger. */
+.md-typeset h1 + p {
+  font-size: 1.04em;
+  line-height: 1.6;
+  color: var(--md-default-fg-color);
+}
+
+/* ------------------------------------------------------------------ */
+/* Chapter titles (spans added by hooks/chapter_titles.py)             */
+/* ------------------------------------------------------------------ */
+
+/* Hidden from sight, still read aloud and copied. */
+.sbd-sr {
   position: absolute;
   width: 1px;
   height: 1px;
@@ -376,169 +500,289 @@ pre {
   border: 0;
 }
 
-.md-typeset .sbd-hero {
+.md-typeset h1.sbd-title {
+  margin-bottom: 1.1em;
+}
+.md-typeset .sbd-title-label {
   display: block;
-  width: 100%;
-  border-radius: 8px;
-  box-shadow: 0 10px 30px -12px rgba(16, 30, 54, 0.45);
-  margin: 0 0 1.4em;
+  margin-bottom: 0.55rem;
+  font-family: var(--md-text-font-family);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--md-accent-fg-color);
+}
+.md-typeset .sbd-title-main {
+  display: block;
+}
+.md-typeset .sbd-title-sub {
+  display: block;
+  margin-top: 0.45rem;
+  font-size: 0.62em;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.35;
+  color: var(--md-default-fg-color--light);
+}
+/* Short rule under the title block, like a chapter opener. */
+.md-typeset h1.sbd-title::after {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 3px;
+  margin-top: 1.1rem;
+  background: var(--md-accent-fg-color);
+  border-radius: 2px;
 }
 
-.md-typeset .sbd-lede {
-  font-size: 1.12em;
-  line-height: 1.6;
-  max-width: 38em;
+/* ------------------------------------------------------------------ */
+/* Home page (docs/index.md)                                           */
+/* ------------------------------------------------------------------ */
+
+.md-typeset h1#secure-by-design-minus-the-smoke-and-mirrors {
+  font-size: 2.4rem;
+  letter-spacing: -0.005em;
+  margin-bottom: 0.6em;
+}
+.md-typeset h1#secure-by-design-minus-the-smoke-and-mirrors::after {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 3px;
+  margin-top: 1rem;
+  background: var(--md-accent-fg-color);
+  border-radius: 2px;
 }
 
-/* Seven steps and house rules as small card grids. */
-.md-typeset .sbd-steps > ol,
-.md-typeset .sbd-rules > ol {
-  list-style: none;
-  counter-reset: sbd;
+/* "Start here": one card per reader situation. */
+.md-typeset .sbd-routes > ul {
   display: grid;
-  gap: 0.7rem;
-  margin: 1em 0 1.6em;
-  padding: 0;
-  max-width: none;
-}
-
-.md-typeset .sbd-steps > ol {
-  grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr));
-}
-
-.md-typeset .sbd-rules > ol {
   grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: 0.8rem;
+  margin: 1.2em 0 0;
+  padding: 0;
+  list-style: none;
+}
+.md-typeset .sbd-routes > ul > li {
+  margin: 0;
+  padding: 0.85rem 1rem 0.9rem;
+  background: var(--sbd-surface);
+  border: 1px solid var(--sbd-rule);
+  border-top: 3px solid var(--sbd-cool-edge);
+  border-radius: var(--sbd-radius);
+  font-size: 0.78rem;
+  line-height: 1.5;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+.md-typeset .sbd-routes > ul > li:hover,
+.md-typeset .sbd-routes > ul > li:focus-within {
+  border-color: var(--sbd-cool-edge);
+  box-shadow: 0 2px 10px #0000000f;
+}
+.md-typeset .sbd-routes > ul > li > * {
+  margin: 0;
+}
+.md-typeset .sbd-routes > ul > li > p:first-child {
+  margin-bottom: 0.35rem;
+  font-family: var(--sbd-serif);
+  font-size: 0.92rem;
+  line-height: 1.35;
+}
+.md-typeset .sbd-routes > ul > li > p:first-child strong {
+  font-weight: 700;
 }
 
-.md-typeset .sbd-steps > ol > li,
-.md-typeset .sbd-rules > ol > li {
-  counter-increment: sbd;
+/* "The parts": big serif numerals down the margin. */
+.md-typeset .sbd-parts > ol {
+  counter-reset: sbd-part;
+  list-style: none;
+  margin: 1em 0 0;
+  padding: 0;
+}
+.md-typeset .sbd-parts > ol > li {
+  counter-increment: sbd-part;
   position: relative;
   margin: 0;
-  background: var(--sbd-card);
-  border: 1px solid var(--sbd-rule);
-  border-radius: 8px;
-  line-height: 1.45;
+  padding: 0.85rem 0 0.85rem 3.2rem;
+  border-top: 1px solid var(--sbd-rule);
 }
-
-.md-typeset .sbd-steps > ol > li::before,
-.md-typeset .sbd-rules > ol > li::before {
-  content: counter(sbd);
-  font-family: var(--sbd-serif);
-  font-weight: 700;
-  color: var(--sbd-coral-deep);
+.md-typeset .sbd-parts > ol > li:last-child {
+  border-bottom: 1px solid var(--sbd-rule);
 }
-
-[data-md-color-scheme="slate"] .md-typeset .sbd-steps > ol > li::before,
-[data-md-color-scheme="slate"] .md-typeset .sbd-rules > ol > li::before {
-  color: var(--sbd-coral);
-}
-
-/* Step cards: the whole card is the link. */
-.md-typeset .sbd-steps > ol > li {
-  padding: 0;
-  transition: border-color 150ms ease, transform 150ms ease;
-}
-
-.md-typeset .sbd-steps > ol > li::before {
+.md-typeset .sbd-parts > ol > li::before {
+  content: counter(sbd-part);
   position: absolute;
+  left: 0.2rem;
   top: 0.55rem;
-  left: 0.8rem;
-  font-size: 1.5em;
-  pointer-events: none;
-}
-
-.md-typeset .sbd-steps > ol > li > a {
-  display: block;
-  min-height: 100%;
-  padding: 2.4rem 0.8rem 0.75rem;
+  font-family: var(--sbd-serif);
+  font-size: 1.7rem;
   font-weight: 700;
-  color: var(--sbd-heading);
-  text-decoration: none;
+  line-height: 1;
+  color: var(--md-accent-fg-color);
+}
+.md-typeset .sbd-parts > ol > li strong a {
+  font-family: var(--sbd-serif);
+  font-size: 1.05em;
 }
 
-.md-typeset .sbd-steps > ol > li:hover {
-  border-color: var(--sbd-amber);
-  transform: translateY(-2px);
+/* ------------------------------------------------------------------ */
+/* Line drawings                                                       */
+/* ------------------------------------------------------------------ */
+
+/* hooks/artwork.py inlines each drawing, so it picks up the colours above. */
+.md-typeset .sbd-art {
+  display: block;
+}
+.md-typeset .sbd-art svg {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
-.md-typeset .sbd-rules > ol > li {
-  padding: 0.8rem 0.9rem 0.8rem 2.6rem;
-  border-left: 4px solid var(--sbd-amber);
+/* The cover drawing, above the home page title. */
+.md-typeset .sbd-hero {
+  margin: 0.4rem 0 1.2rem;
 }
 
-.md-typeset .sbd-rules > ol > li::before {
-  position: absolute;
-  top: 0.62rem;
-  left: 0.9rem;
-  font-size: 1.15em;
+/* Aces High spot drawings (Dai, the Pony): beside the text on wide
+   screens, on their own line on phones. */
+.md-typeset .sbd-spot {
+  float: right;
+  width: 15rem;
+  margin: 0.3rem 0 0.8rem 1.2rem;
+}
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .sbd-spot {
+    float: none;
+    width: auto;
+    max-width: 17rem;
+    margin: 0.6rem auto 1rem;
+  }
 }
 
-/* ---------- Footer ---------- */
+/* Part opener: the Part's drawing and name, above its first chapter. */
+.md-typeset .sbd-part-opener {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 0.4rem 0 1.6rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid var(--sbd-rule);
+}
+.md-typeset .sbd-part-opener .sbd-art {
+  flex: 0 0 8.5rem;
+}
+.md-typeset .sbd-part-name {
+  margin: 0;
+  font-family: var(--sbd-serif);
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--md-default-fg-color);
+}
+.md-typeset .sbd-part-number {
+  display: block;
+  margin-bottom: 0.2rem;
+  font-family: var(--md-text-font-family);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--md-accent-fg-color);
+}
+@media screen and (max-width: 30em) {
+  .md-typeset .sbd-part-opener .sbd-art {
+    flex-basis: 6rem;
+  }
+  .md-typeset .sbd-part-name {
+    font-size: 1.1rem;
+  }
+}
 
+/* ------------------------------------------------------------------ */
+/* Small things                                                        */
+/* ------------------------------------------------------------------ */
+
+::selection {
+  background: color-mix(in srgb, var(--md-accent-fg-color) 28%, transparent);
+}
+
+/* Bold-led numbered steps ("1. **Do the thing.** Then...") get a little air. */
+.md-typeset ol > li + li,
+.md-typeset ul > li + li {
+  margin-top: 0.35em;
+}
+
+/* Previous / next at the foot of each page. */
+.md-footer__inner {
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
+}
+.md-footer__link:hover .md-footer__title,
+.md-footer__link:focus .md-footer__title {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
 .md-footer-meta {
-  font-size: 0.68rem;
+  font-size: 0.66rem;
 }
 
-.md-footer-meta,
-.md-footer-meta a {
-  color: rgba(246, 239, 226, 0.85);
-}
-
-/* ---------- Motion and print ---------- */
+/* ------------------------------------------------------------------ */
+/* Motion and print                                                    */
+/* ------------------------------------------------------------------ */
 
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
   *::after {
-    transition: none !important;
-    animation: none !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
     scroll-behavior: auto !important;
-  }
-
-  .md-typeset .sbd-steps > ol > li:hover {
-    transform: none;
   }
 }
 
-/* Printing a chapter gives a clean page: the unofficial line stays,
-   the site chrome goes. */
 @media print {
-  .md-banner {
-    display: block !important;
+  .md-typeset blockquote.sbd-notional,
+  .md-typeset blockquote.sbd-view,
+  .md-typeset blockquote.sbd-myth,
+  .md-typeset blockquote.sbd-orient {
     background: none;
-    border-bottom: 2px solid #000;
   }
+  .md-typeset img.sbd-diagram {
+    border: 0;
+    padding: 0;
+  }
+}
 
-  .md-header,
-  .md-sidebar,
-  .md-footer,
-  .md-top,
-  .headerlink {
-    display: none !important;
-  }
+/* The title's own permalink adds an empty line under the subtitle; a
+   chapter title is linked by its page address anyway. */
+.md-typeset h1.sbd-title .headerlink,
+.md-typeset h1#secure-by-design-minus-the-smoke-and-mirrors .headerlink {
+  display: none;
+}
 
-  .md-typeset {
-    font-size: 10.5pt;
-    color: #000;
-  }
+/* ------------------------------------------------------------------ */
+/* This book only                                                      */
+/* ------------------------------------------------------------------ */
 
-  .md-typeset a {
-    color: #000;
-    text-decoration: none;
-  }
+/* Pages with wide reference tables (Appendix A and C, the lens outputs)
+   get the full width; everything else keeps the reading measure. */
+.md-content__inner:has(table th:nth-child(6)) {
+  max-width: none;
+}
 
-  .md-typeset h2::before {
-    background: #000;
-  }
-
-  .md-typeset table:not([class]) th {
-    background: #E6E6E6 !important;
-    color: #000 !important;
-  }
-
-  .md-typeset blockquote {
-    background: none;
-    border-left-color: #000;
-  }
+/* "The rules of the house" on the home page: pull-quote lines. */
+.md-typeset .sbd-rules > ol {
+  list-style: none;
+  margin: 1em 0 0;
+  padding: 0;
+}
+.md-typeset .sbd-rules > ol > li {
+  margin: 0 0 0.9rem;
+  padding: 0.1rem 0 0.1rem 1.1rem;
+  border-left: 4px solid var(--md-accent-fg-color);
+  font-family: var(--sbd-serif);
+  font-size: 1.02rem;
+  line-height: 1.45;
 }

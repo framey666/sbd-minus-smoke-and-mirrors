@@ -1,0 +1,37 @@
+<svg role="img" aria-label="Line drawing of a trebuchet with a solar panel on its counterweight, and a goat looking on." focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" class="sbd-art-svg">
+  <!-- Section drawing: examples. Secure by Design, Minus the Smoke and Mirrors. CC BY 4.0. -->
+  <style>
+    .art-ln{fill:none;stroke:var(--sbd-art-ink,#101e36);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-fn{fill:none;stroke:var(--sbd-art-ink,#101e36);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+    .art-ac{fill:none;stroke:var(--sbd-art-accent,#e8684a);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-wf{fill:var(--sbd-art-wash,#e4e9f1)}
+    .art-pf{fill:var(--sbd-art-paper,#fbf8f1)}
+    .art-af{fill:var(--sbd-art-accent,#e8684a)}
+    .art-if{fill:var(--sbd-art-ink,#101e36)}
+    .art-tx{fill:var(--sbd-art-ink,#101e36);font-family:Georgia,"Iowan Old Style",serif;font-weight:700;font-size:14px;text-anchor:middle}
+  </style>
+
+  <circle class="art-wf" cx="120" cy="84" r="68"/>
+  <circle class="art-pf" cx="64" cy="138" r="7"/><circle class="art-ln" cx="64" cy="138" r="7"/>
+  <circle class="art-pf" cx="132" cy="138" r="7"/><circle class="art-ln" cx="132" cy="138" r="7"/>
+  <path class="art-ln" d="M50 130 H146 M70 130 L98 66 L126 130 M80 108 H116"/>
+  <path class="art-ln" style="stroke-width:3.5" d="M78 84 L172 30"/>
+  <path class="art-ln" d="M78 84 v6"/>
+  <path class="art-pf" d="M66 90 h24 v22 h-24 Z"/>
+  <path class="art-ln" d="M66 90 h24 v22 h-24 Z"/>
+  <path class="art-fn" style="opacity:.8" d="M66 97.3 h24 M66 104.6 h24 M74 90 v22 M82 90 v22"/>
+  <circle class="art-if" cx="98" cy="67" r="3.5"/>
+  <path class="art-fn" d="M172 30 C182 44 182 56 174 64"/>
+  <path class="art-pf" d="M168 64 q6 6 12 0 Z" style="stroke-width:1.8"/>
+  <path class="art-ln" d="M168 64 q6 6 12 0 Z" style="stroke-width:1.8"/>
+  <circle class="art-af" cx="174" cy="62" r="3"/>
+  <path class="art-pf" d="M162 122 c0 -6 6 -8 12 -8 h14 c6 0 9 3 9 8 c0 5 -3 8 -9 8 h-18 c-5 0 -8 -3 -8 -8 Z" style="stroke-width:2"/>
+  <path class="art-ln" d="M162 122 c0 -6 6 -8 12 -8 h14 c6 0 9 3 9 8 c0 5 -3 8 -9 8 h-18 c-5 0 -8 -3 -8 -8 Z" style="stroke-width:2"/>
+  <path class="art-ln" style="stroke-width:2" d="M166 129 v16 M172 130 v16 M186 130 v16 M192 129 v16"/>
+  <path class="art-pf" d="M194 118 l6 -10 c2 -3 7 -3 9 0 l4 8 c1 3 -1 5 -4 5 l-5 0 Z" style="stroke-width:2"/>
+  <path class="art-ln" d="M194 118 l6 -10 c2 -3 7 -3 9 0 l4 8 c1 3 -1 5 -4 5 l-5 0 Z" style="stroke-width:2"/>
+  <path class="art-ln" style="stroke-width:2" d="M202 108 c-2 -6 -8 -8 -12 -6 M205 109 c0 -6 -4 -10 -9 -10"/>
+  <path class="art-fn" style="opacity:.9" d="M209 121 l1 6 l-3 -4 M162 120 l-5 -5"/>
+  <circle class="art-if" cx="206" cy="114" r="1.3"/>
+  <path class="art-ln" d="M28 146 H214"/>
+</svg>

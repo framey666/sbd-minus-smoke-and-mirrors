@@ -1,0 +1,27 @@
+<svg role="img" aria-label="Line drawing of a staircase of seven numbered steps with a flag at the top." focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" class="sbd-art-svg">
+  <!-- Section drawing: steps. Secure by Design, Minus the Smoke and Mirrors. CC BY 4.0. -->
+  <style>
+    .art-ln{fill:none;stroke:var(--sbd-art-ink,#101e36);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-fn{fill:none;stroke:var(--sbd-art-ink,#101e36);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+    .art-ac{fill:none;stroke:var(--sbd-art-accent,#e8684a);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-wf{fill:var(--sbd-art-wash,#e4e9f1)}
+    .art-pf{fill:var(--sbd-art-paper,#fbf8f1)}
+    .art-af{fill:var(--sbd-art-accent,#e8684a)}
+    .art-if{fill:var(--sbd-art-ink,#101e36)}
+    .art-tx{fill:var(--sbd-art-ink,#101e36);font-family:Georgia,"Iowan Old Style",serif;font-weight:700;font-size:14px;text-anchor:middle}
+  </style>
+
+  <circle class="art-wf" cx="120" cy="84" r="68"/>
+  <path class="art-pf" d="M40 140 v-14 h20 v-14 h20 v-14 h20 v-14 h20 v-14 h20 v-14 h20 v-14 h20 V140 Z"/>
+  <path class="art-ln" d="M40 140 v-14 h20 v-14 h20 v-14 h20 v-14 h20 v-14 h20 v-14 h20 v-14 h20 V140 Z"/>
+  <text class="art-tx" style="font-size:10px" x="50" y="137">1</text>
+  <text class="art-tx" style="font-size:10px" x="70" y="123">2</text>
+  <text class="art-tx" style="font-size:10px" x="90" y="109">3</text>
+  <text class="art-tx" style="font-size:10px" x="110" y="95">4</text>
+  <text class="art-tx" style="font-size:10px" x="130" y="81">5</text>
+  <text class="art-tx" style="font-size:10px" x="150" y="67">6</text>
+  <text class="art-tx" style="font-size:10px" x="170" y="53">7</text>
+  <path class="art-ln" d="M180 42 V16"/>
+  <path class="art-af" d="M180 16 L198 21 L180 26 Z"/>
+  <path class="art-ln" d="M28 140 H212"/>
+</svg>

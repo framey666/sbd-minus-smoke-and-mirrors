@@ -15,8 +15,8 @@ theme:
   language: en
   # No web fonts: the site must not call out to Google Fonts (or anyone else).
   font: false
-  logo: assets/images/logo.svg
-  favicon: assets/images/logo.svg
+  logo: assets/art/logo.svg
+  favicon: assets/art/favicon.svg
   icon:
     repo: fontawesome/brands/github
   features:
@@ -25,7 +25,8 @@ theme:
     - navigation.footer
     - search.highlight
     - content.tabs.link
-  # Colours are the cover's (navy, amber, coral, cream), set in site.css.
+  # Colours (navy, coral, amber, paper) are set in site.css, which shares its
+  # design with the sister book, the DCC Field Guide.
   # The toggle switches between a light and a dark reading mode.
   palette:
     - media: "(prefers-color-scheme: light)"
@@ -59,14 +60,22 @@ hooks:
   # Serves the data lists, lens scripts and licences from the site under
   # files/, plus one zip, so they download even where GitHub is blocked.
   - hooks/downloads.py
+  # Book typesetting: a class for each kind of quote box, chapter titles
+  # split into label, title and "or..." line, and the line drawings inlined
+  # (cover drawing on the home page, an opener on the first page of each
+  # part). Callouts must run before artwork, which looks for the banner.
+  - hooks/callouts.py
+  - hooks/chapter_titles.py
+  - hooks/artwork.py
 
 extra_css:
   - assets/css/site.css
 
 nav:
   - Home: index.md
-  - Introduction: manual/00-introduction.md
-  - The seven steps:
+  - "Part 1: Before you start":
+      - Introduction: manual/00-introduction.md
+  - "Part 2: The seven steps":
       - "1. Context": manual/01-context.md
       - "2. Plan": manual/02-plan.md
       - "3. Risk management": manual/03-risk-management.md
@@ -74,19 +83,20 @@ nav:
       - "5. Supply chain": manual/05-supply-chain.md
       - "6. Assure, verify, test": manual/06-assure-verify-test.md
       - "7. Through-life": manual/07-through-life.md
-  - "8. Measuring it": manual/08-measuring-it.md
-  - The artefact map: manual/artefact-map.md
-  - The legacy lane: manual/legacy-lane.md
-  - Worked examples:
+  - "Part 3: Measuring and mapping":
+      - "8. Measuring it": manual/08-measuring-it.md
+      - The artefact map: manual/artefact-map.md
+      - The legacy lane: manual/legacy-lane.md
+  - "Part 4: Worked examples":
       - "1. Threat model: maintenance tracker": manual/worked-example-threat-model.md
       - "2. Lenses: maintenance tracker": manual/worked-example-lenses.md
       - "3. Small system: the goat's gateway": manual/worked-example-small-system.md
       - "4. Remediation loop: maintenance tracker": manual/worked-example-remediation.md
-  - Get the files: get-the-files.md
-  - Appendices:
+  - "Part 5: Reference":
       - "A. Evidence test set": manual/appendix-a-evidence-tests.md
       - "B. Lenses": manual/appendix-b-lenses.md
       - "C. Principles and steps crosswalk": manual/appendix-c-crosswalk.md
       - Glossary: manual/glossary.md
       - References: manual/references.md
+  - Get the files: get-the-files.md
   - About: about.md
