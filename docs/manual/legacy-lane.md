@@ -42,9 +42,9 @@ Legacy onboarding is a survey. The old accreditation is what the seller told you
 | Treatment options | Design it in | Fix, contain, accept until a date, or retire |
 | How much effort | Proportionate to its whole life | Proportionate to the life it has left |
 | Who knows how it works | The current supplier and design team | Possibly nobody, possibly "the last guy" |
-| Where it joins the seven steps | Step 1 | A light Step 1, then straight to Step 3 |
+| Where it joins the seven steps | Step 1 | A light step 1, then straight to step 3 |
 
-That last row matters. A new capability walks the steps in order. A legacy capability already exists, so most of Steps 2, 4 and 5 have already happened, for better or worse. Your effort goes into finding out what's really there (Step 3) and keeping it honest from now on (Step 7).
+That last row matters. A new capability walks the steps in order. A legacy capability already exists, so most of steps 2, 4 and 5 have already happened, for better or worse. Your effort goes into finding out what's really there (step 3) and keeping it honest from now on (step 7).
 
 ```mermaid
 flowchart LR
@@ -151,7 +151,7 @@ Any one of those means the risk decision is reopened, not just the score refresh
 | Triage list | Every legacy system in the command, with harm, exposure, health and OSD, in onboarding order | Planning, funding bids |
 | Recovered context statement | The Chapter 1 statement, written from reality, with OSD and confidence | Everything below |
 | Assumption register | Each inherited assumption, its source, how it was tested and the result | Risk register, ITHC scope |
-| Risk register | Broken and untested assumptions as risks, each with a decision and a date | CAAT, SRO decisions, Step 7 reviews |
+| Risk register | Broken and untested assumptions as risks, each with a decision and a date | CAAT, SRO decisions, step 7 reviews |
 | Dated risk acceptances | What the SRO accepted, until when, and on what condition | Step 7 triggers |
 | Retirement plan, if needed | How the system leaves service securely, including its data | Decommissioning |
 
@@ -174,7 +174,7 @@ The commonest trap is **paper onboarding**. The old accreditation pack is relabe
 
 The test that keeps you off that path is simple: **every onboarding activity must change a decision or a risk.** If an activity only produces a document, and that document doesn't change what anyone knows or does, stop doing it.
 
-The second trap is the opposite: treating a legacy system like a new one, demanding the full set of Step 4 and Step 5 artefacts for a design that's twenty years old and a supplier that no longer exists. That burns effort on paperwork that can't change anything, and leaves no budget for the containment that would.
+The second trap is the opposite: treating a legacy system like a new one, demanding the full set of step 4 and step 5 artefacts for a design that's twenty years old and a supplier that no longer exists. That burns effort on paperwork that can't change anything, and leaves no budget for the containment that would.
 
 ## For suppliers
 

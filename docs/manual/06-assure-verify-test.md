@@ -117,7 +117,7 @@ Who checks the checkers? MOD talks publicly about a second line. The first line 
 | Line | Who | What they do | Where that comes from |
 |---|---|---|---|
 | First | Delivery team and SRO | Do the assurance in this chapter and own the result | ISN 2023/09 makes the delivery team responsible and the SRO accountable |
-| Second | CyDR's Cyber Security Assessors (CySAAS) | Independent assessment of selected projects, at key stages | CyDR lists "Second Line Assessments of selected projects" on GOV.UK. ISN 2023/09 says the Cyber Security Assessor is "responsible for independent assessment" of delivery teams' adherence to SbD |
+| Second | Cyber Security Assessors in CySAAS (Cyber Security Assessment & Advisory Services), part of CyDR, the Directorate of Cyber Defence and Risk | Independent assessment of selected projects, at key stages | CyDR lists "Second Line Assessments of selected projects" on GOV.UK. ISN 2023/09 says the Cyber Security Assessor is "responsible for independent assessment" of delivery teams' adherence to SbD |
 | Third | Independent third party | Deeper independent assessment, for high-threat cases or on request | The author's experience |
 
 Two things follow from the public wording. The second line chooses which projects it looks at, so most capabilities won't see one in a given year. And the Cyber Security Assessor role took over from the old accreditors (ISN 2023/09 says so in a footnote), but the job is now to assess and advise. The SRO accepts the risk.

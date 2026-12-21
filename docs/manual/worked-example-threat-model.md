@@ -16,7 +16,7 @@ This page follows Chapter 3's steps 1 to 4 (categorise, assess the threat, model
 
 That paragraph is the step 1 context statement, shrunk. If you can't write yours this short, the threat model will struggle too.
 
-## Step 1: what matters, and why
+## Part 1: what matters, and why
 
 Before asking how anyone attacks it, decide what you'd be upset to lose. Three levels, one line of reasoning each.
 
@@ -33,7 +33,7 @@ Availability is mostly Medium because the fallback is paper job cards, which eng
 
 Two things to notice. First, the most important property is integrity, which most templates under-weight because they start from confidentiality. Second, the high confidentiality rating comes from *aggregation*, not from any single record. Whether that aggregation changes how the data must be handled is a question for the SRO and the data owner, not the DTSL. It's flagged below.
 
-## Step 2: who might bother
+## Part 2: who might bother
 
 | Actor | Interest in SPANNER | Capability (assumed) | Most likely route |
 |---|---|---|---|
@@ -47,9 +47,9 @@ All of this is assumption, written down so someone can disagree with it. The Cap
 
 The insider row is the one teams leave out, because it feels rude. It shouldn't be left out. In maintenance systems, a well-meaning person under time pressure is a far more likely source of a false record than a foreign intelligence service. Writing it down isn't an accusation. It's how you end up designing a sign-off that makes the honest path the easy path.
 
-## Step 3: the picture
+## Part 3: the picture
 
-Take the boundary diagram from step 1, draw a box round each party's territory, and number every arrow that crosses a box. Those are the flows worth arguing about.
+Take the boundary diagram from the step 1 context statement, draw a box round each party's territory, and number every arrow that crosses a box. Those are the flows worth arguing about.
 
 ```mermaid
 flowchart LR
@@ -95,9 +95,9 @@ How to read it: each box is a trust boundary, where control passes from one part
 
 Flow F8 is drawn dotted on purpose. The audit logs go to the supplier, and MOD can't see them. That's not a risk in its own right. It's a weakness that makes several risks worse, and you'll see it turn up as a *cause* below. Remember Chapter 3: don't write missing controls as risks.
 
-## Step 3, continued: walking the flows
+## Part 3, continued: walking the flows
 
-For each flow, run STRIDE as a prompt list and keep the threats that a real actor from step 2 would plausibly attempt. Don't fill every cell for the sake of it. An empty cell with a reason is better than an invented threat.
+For each flow, run STRIDE as a prompt list and keep the threats that a real actor from Part 2 would plausibly attempt. Don't fill every cell for the sake of it. An empty cell with a reason is better than an invented threat.
 
 | ID | Flow | STRIDE | Threat | Actor |
 |---|---|---|---|---|
@@ -127,7 +127,7 @@ Some deliberate gaps, with reasons, because "every arrow has a risk or a written
 | F7 tampering | The dashboard is read-only and redrawn every hour. A tampered export would be overwritten before anyone acted on it |
 | TH14 cloud outage | Tolerated. Paper fallback exists, and the SRO has accepted up to five working days of outage in writing |
 
-## Step 3, continued: sequencing the routes that matter
+## Part 3, continued: sequencing the routes that matter
 
 Not every threat needs an attack sequence. Pick the two or three routes that would do the most damage, and walk them step by step using MITRE ATT&CK tactics. The point is to see where you'd *notice* and where you'd *stop* it, so the controls go in the right places and the testers get a real scenario.
 
@@ -181,7 +181,7 @@ flowchart LR
 
 For non-adversarial integrity failures, sequence the process instead. The controls are as much about the job design (a countersign, a sensible target) as about technology.
 
-## Step 4: from threats to risks
+## Part 4: from threats to risks
 
 Now turn the routes into risk statements in Chapter 3's format: cause, actor, event, impact. Several threats usually fold into one risk. That's fine, and it's why the threat IDs are carried across: the trace has to survive.
 
@@ -233,7 +233,7 @@ These are the bits most likely to be wrong, and the first things a reviewer shou
 | Doris can't support fine-grained permissions | R3 gets a cheaper control: fix the account, not the architecture |
 | MOD's identity service supports phishing-resistant MFA for engineers on tablets | R2 and TH05 need a different answer for field users |
 | The supplier will agree to just-in-time access and a log feed to MOD | R2 stays High, and step 5 becomes a contract negotiation |
-| No focused threat assessment exists for equipment support systems | If one does, it replaces the step 2 table and may change likelihoods |
+| No focused threat assessment exists for equipment support systems | If one does, it replaces the Part 2 table and may change likelihoods |
 
 ## Good enough check
 
