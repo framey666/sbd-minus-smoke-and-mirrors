@@ -31,6 +31,7 @@ SINGLE_FILES = [
     ("data/def-stan-05-138-csf.csv", "def-stan-05-138-csf.csv"),
     ("lens/output/tests-by-csf-2.0.csv", "lens-output/tests-by-csf-2.0.csv"),
     ("lens/output/tests-by-csf-1.1.csv", "lens-output/tests-by-csf-1.1.csv"),
+    ("lens/output/tests-by-caf-3.1.csv", "lens-output/tests-by-caf-3.1.csv"),
     ("lens/output/05-138-controls-and-tests.csv", "lens-output/05-138-controls-and-tests.csv"),
     ("lens/output/csf-2.0-outcomes-without-a-test.csv", "lens-output/csf-2.0-outcomes-without-a-test.csv"),
     ("lens/output/tests-without-a-05-138-link.csv", "lens-output/tests-without-a-05-138-link.csv"),

@@ -32,6 +32,7 @@ Some mail guards and web proxies take a dim view of zips with scripts inside. If
 | [evidence-tests.csv](files/evidence-tests.csv) | The evidence tests. The master copy, the single version of the truth. | [Appendix A](manual/appendix-a-evidence-tests.md) |
 | [tests-by-csf-2.0.csv](files/lens-output/tests-by-csf-2.0.csv) | Every CSF 2.0 outcome and the tests that evidence it | [Appendix B, Lens 1](manual/appendix-b-lenses.md) |
 | [tests-by-csf-1.1.csv](files/lens-output/tests-by-csf-1.1.csv) | The same for CSF 1.1, for anyone still on the older CAAT question set | [Appendix B, Lens 1](manual/appendix-b-lenses.md) |
+| [tests-by-caf-3.1.csv](files/lens-output/tests-by-caf-3.1.csv) | CAF v3.1 IDs and the tests to start from, worked out through 05-138. IDs only | [Appendix B, Lens 1](manual/appendix-b-lenses.md) |
 | [05-138-controls-and-tests.csv](files/lens-output/05-138-controls-and-tests.csv) | Each Def Stan 05-138 control, its levels, and the tests that line up with it | [Appendix B, Lens 2](manual/appendix-b-lenses.md) |
 | [csf-2.0-outcomes-without-a-test.csv](files/lens-output/csf-2.0-outcomes-without-a-test.csv) | CSF 2.0 outcomes with no test, for you to decide whether that's a gap | [Appendix B, Lens 3](manual/appendix-b-lenses.md) |
 | [tests-without-a-05-138-link.csv](files/lens-output/tests-without-a-05-138-link.csv) | Tests that no 05-138 control maps to | [Appendix B, Lens 3](manual/appendix-b-lenses.md) |
@@ -39,7 +40,7 @@ Some mail guards and web proxies take a dim view of zips with scripts inside. If
 | [spanner-sro-view.csv](files/lens-output/spanner-sro-view.csv), [spanner-caat-view.csv](files/lens-output/spanner-caat-view.csv), [spanner-supplier-view.csv](files/lens-output/spanner-supplier-view.csv) | Lens 4's three views of SPANNER: per risk for the SRO, per CSF outcome for CAAT, per control for the supplier | [Worked example 2](manual/worked-example-lenses.md) |
 | [spanner-golive-controls.csv](files/examples/spanner-golive-controls.csv), [spanner-golive-risks.csv](files/examples/spanner-golive-risks.csv), [spanner-golive-sro-view.csv](files/lens-output/spanner-golive-sro-view.csv), [spanner-golive-caat-view.csv](files/lens-output/spanner-golive-caat-view.csv) | SPANNER at go-live, after the ITHC findings were triaged into the register, with finding IDs in the evidence column, and Lens 4's SRO and CAAT views of it | [Worked example 4](manual/worked-example-remediation.md) |
 | [drone-risks.csv](files/examples/drone-risks.csv), [drone-controls.csv](files/examples/drone-controls.csv), [drone-sro-view.csv](files/lens-output/drone-sro-view.csv), [drone-caat-view.csv](files/lens-output/drone-caat-view.csv), [drone-supplier-view.csv](files/lens-output/drone-supplier-view.csv) | The notional witch-powered drone at go-live: its risks and controls, and Lens 4's three views of them | [Worked example 5](manual/worked-example-medium-system.md) |
-| [def-stan-05-138-csf.csv](files/def-stan-05-138-csf.csv) | 05-138 control IDs, short names, levels and CSF links, from MOD's published Issue 4 mapping. No requirement text. | [Appendix A](manual/appendix-a-evidence-tests.md) |
+| [def-stan-05-138-csf.csv](files/def-stan-05-138-csf.csv) | 05-138 control IDs, short names, levels, CSF links and CAF v3.1 links, from MOD's published Issue 4 mapping. No requirement text. | [Appendix A](manual/appendix-a-evidence-tests.md) |
 
 They're CSV: plain text in columns. Excel, LibreOffice and Notepad all open them. If your browser shows the text instead of downloading it, right-click the link and choose *Save link as*.
 
@@ -51,11 +52,11 @@ You never have to run a script to use this book. Most of them only exist to rebu
 |---|---|
 | [build_all.py](files/lens/build_all.py) | Checks the tests, then rebuilds both appendices and all the lists. The only one you'd normally run. |
 | [build_appendix.py](files/lens/build_appendix.py) | Rebuilds Appendix A on its own |
-| [lens_framework.py](files/lens/lens_framework.py) | Lens 1: tests by CSF outcome |
+| [lens_framework.py](files/lens/lens_framework.py) | Lens 1: tests by CSF outcome, and by CAF v3.1 |
 | [lens_supplier.py](files/lens/lens_supplier.py) | Lens 2: tests by 05-138 control and level |
 | [lens_gaps.py](files/lens/lens_gaps.py) | Lens 3: gaps, both ways |
 | [lens_capability.py](files/lens/lens_capability.py) | Lens 4: one capability's risks and controls, as SRO, CAAT and supplier views |
-| [sbd_data.py](files/lens/sbd_data.py) | Shared helpers: reads the lists, checks CSF IDs |
+| [sbd_data.py](files/lens/sbd_data.py) | Shared helpers: reads the lists, checks CSF and CAF IDs |
 
 The scripts expect the repository's folder layout (`data/`, `lens/`, `docs/manual/`), so the zip is the easier route if you want to run them. From the unzipped folder, type `python lens/build_all.py`.
 
@@ -73,6 +74,6 @@ If you can reach GitHub, the full source lives at [github.com/framey666/sbd-minu
 |---|---|---|
 | The written content and the evidence tests | [CC BY 4.0](files/LICENSE-content-CC-BY-4.0.txt) | Share it, adapt it, use it at work. Say where it came from. |
 | The scripts | [MIT](files/LICENSE-code-MIT.txt) | Do what you like. Keep the copyright notice. No warranty. |
-| The 05-138 IDs, names and CSF links | Crown copyright | From MOD's published mapping, so not covered by CC BY. Included only for cross-reference, and they turn up in the lens lists too. Read the standard itself for the requirements. |
+| The 05-138 IDs, names, and CSF and CAF links | Crown copyright | From MOD's published mapping, so not covered by CC BY. Included only for cross-reference, and they turn up in the lens lists too. Read the standard itself for the requirements. |
 
 None of this makes the book official, endorsed, or a substitute for your SRO, your contract or your security authorities. See [About](about.md).

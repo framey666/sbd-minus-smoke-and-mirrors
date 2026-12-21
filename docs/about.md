@@ -35,7 +35,7 @@ Iain Frame, a security assurance practitioner who has spent more time than is he
 
 The written content is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/): share it, adapt it, use it at work, as long as you say where it came from. The scripts are licensed under the [MIT licence](https://opensource.org/licenses/MIT). See `LICENSE` and `LICENSE-CONTENT.md` in the repository, or download both from [Get the files](get-the-files.md).
 
-The Def Stan 05-138 control IDs, short names and CSF links in `data/def-stan-05-138-csf.csv` come from MOD's published mapping and remain Crown copyright. They're included only so the lenses can cross-reference them. Read the standard itself for the requirements.
+The Def Stan 05-138 control IDs, short names, and CSF and CAF links in `data/def-stan-05-138-csf.csv` come from MOD's published mapping and remain Crown copyright. They're included only so the lenses can cross-reference them. Read the standard itself for the requirements.
 
 ## Corrections and contributions
 

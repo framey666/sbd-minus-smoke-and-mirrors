@@ -40,10 +40,10 @@ def run(tests, controls):
         results.append((c, status, linked))
 
     rows = [[c["control_id"], c["short_name"], c["levels"], "; ".join(split(c["csf_2_0"])),
-             status, "; ".join(linked)] for c, status, linked in results]
+             "; ".join(split(c["caf_3_1"])), status, "; ".join(linked)] for c, status, linked in results]
     files = [write_csv("05-138-controls-and-tests.csv",
                        ["control_id", "short_name", "levels", "csf_2_0",
-                        "status", "linked_tests"], rows)]
+                        "caf_3_1", "status", "linked_tests"], rows)]
 
     md = []
     add = md.append

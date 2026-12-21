@@ -1,149 +1,149 @@
-control_id,short_name,levels,csf_2_0,status,linked_tests
-1,Cyber Essentials,L0 L1 L2 L3,,No CSF link in MOD's mapping,
-2,Cyber Essentials Plus,L2 L3,,No CSF link in MOD's mapping,
-1100,Governance,L1 L2 L3,GV.PO-01; GV.PO-02,Linked,T2.01
-1101,Board direction,L2 L3,GV.RR-01,Linked,T1.03; T3.06; T6.08
-1102,Roles and responsibilities,L1 L2 L3,GV.RR-02,Linked,T2.01; T2.02; T4.01; T7.01
-1103,Decision-making,L2 L3,GV.RR-01,Linked,T1.03; T3.06; T6.08
-1200,Risk management,L1 L2 L3,ID.RA-01; ID.RA-03; ID.RA-04; ID.RA-05; ID.RA-06; ID.RA-07,Linked,T2.06; T3.02; T3.03; T3.04; T3.05; T3.06; T4.01; T6.02; T6.03; T6.08; T7.04; T7.06
-1201,Risk management process,L2 L3,ID.RA-01; ID.RA-03; ID.RA-04; ID.RA-05; ID.RA-06; ID.RA-07,Linked,T2.06; T3.02; T3.03; T3.04; T3.05; T3.06; T4.01; T6.02; T6.03; T6.08; T7.04; T7.06
-1202,Periodically assess risk,L1 L2 L3,GV.OC-01; GV.OC-04; GV.OC-05,Linked,T1.01; T4.02
-1203,Network diagrams,L1 L2 L3,,No CSF link in MOD's mapping,
-1204,Threat intelligence capabilities,L3,ID.RA-02; DE.AE-07,Linked,T2.06
-1205,Assurance,L2 L3,GV.OV-03,Linked,T6.01; T7.07; T7.08; T7.09
-1206,Internal controls assurance,L2 L3,GV.OV-03,Linked,T6.01; T7.07; T7.08; T7.09
-1300,Asset management,L1 L2 L3,ID.AM-01; ID.AM-02; ID.AM-04; ID.AM-07; ID.AM-08,Linked,T1.06; T1.07; T4.10; T7.03; T7.12
-1301,Automated asset inventory management,L2 L3,ID.AM-01; ID.AM-02; ID.AM-04; ID.AM-07; ID.AM-08,Linked,T1.06; T1.07; T4.10; T7.03; T7.12
-1400,Supply chain,L1 L2 L3,GV.SC-01; GV.SC-02; GV.SC-03; GV.SC-04; GV.SC-05; GV.SC-06; GV.SC-07; GV.SC-09; GV.SC-10,Linked,T4.02; T4.10; T5.01; T5.02; T5.03; T5.04; T5.05; T5.08; T5.09; T5.10
-1401,External provider trusted relationships,L1 L2 L3,,No CSF link in MOD's mapping,
-1500,Physical access controls,L1 L2 L3,PR.AA-06; DE.CM-02,Linked,T4.12
-1501,Physical access device management,L1 L2 L3,,No CSF link in MOD's mapping,
-1502,Physical access restrictions,L1 L2 L3,PR.AA-06,Linked,T4.12
-1503,Visitor access management,L1 L2 L3,,No CSF link in MOD's mapping,
-2100,Resilience policy and process development,L1 L2 L3,GV.PO-01; GV.PO-02; PR.IR-03,Linked,T2.01; T4.08
-2101,Policy and process implementation,L2 L3,GV.PO-01; GV.PO-02,Linked,T2.01
-2200,Identity and access control,L1 L2 L3,PR.AA-01; PR.AA-02; PR.AA-04; PR.AA-05,Linked,T4.03
-2201,Access control - multi-factor authentication,L2 L3,,No CSF link in MOD's mapping,
-2202,Device management,L2 L3,PR.AA-03,Linked,T4.03
-2203,Privileged user management,L2 L3,PR.AA-01; PR.AA-02; PR.AA-04; PR.AA-05,Linked,T4.03
-2204,Principle of least functionality,L1 L2 L3,PR.PS-01,Linked,T4.05
-2205,Least privilege,L1 L2 L3,PR.AA-05,Linked,T4.03
-2206,Least privilege - audit system,L1 L2 L3,PR.AA-05,Linked,T4.03
-2207,Separation of duties,L1 L2 L3,PR.AA-05,Linked,T4.03
-2208,Identity and Access Management (IdAM),L2 L3,PR.AA-01; PR.AA-03,Linked,T4.03
-2209,Limit access to authorised entities,L3,PR.AA-01,Linked,T4.03
-2210,Limit to authorised transactions,L1 L2 L3,PR.AA-02,No linked test,
-2211,Secure first-time password management,L1 L2 L3,,No CSF link in MOD's mapping,
-2212,Automated password management,L2 L3,,No CSF link in MOD's mapping,
-2213,Automated password quality check,L1 L2 L3,~PR.AA-02,No linked test,
-2214,Repeated unsuccessful logon handling,L1 L2 L3,,No CSF link in MOD's mapping,
-2215,Replay-resistant authentication,L1 L2 L3,,No CSF link in MOD's mapping,
-2216,Privilege failure handling,L2 L3,PR.AA-05,Linked,T4.03
-2217,Service accounts,L1 L2 L3,PR.AA-01,Linked,T4.03
-2218,System users and processes,L1 L2 L3,PR.AA-01,Linked,T4.03
-2300,Data security,L3,PR.DS-01; PR.DS-02; PR.DS-03,Linked,T4.04
-2301,Understanding data,L2 L3,ID.AM-07,Linked,T1.07
-2302,Data in transit,L2 L3,PR.DS-02,Linked,T4.04
-2303,Management of established network connections,L1 L2 L3,,No CSF link in MOD's mapping,
-2304,Wireless network access control,L1 L2 L3,~PR.AA-03; ~PR.DS-02,Partly linked,T4.03; T4.04
-2305,Remote Access - VPN (Virtual Private Network),L1 L2 L3,~PR.DS-02,Partly linked,T4.04
-2306,Remote access sessions,L1 L2 L3,,No CSF link in MOD's mapping,
-2307,Managed access control points,L1 L2 L3,,No CSF link in MOD's mapping,
-2308,Stored data,L2 L3,PR.DS-01,Linked,T4.04
-2309,Mobile data,L2 L3,PR.DS-01,Linked,T4.04
-2310,Removable media,L1 L2 L3,~ID.AM-01; ~ID.AM-08; ~PR.DS-01,Partly linked,T4.04; T7.03; T7.12
-2311,Authorised working locations,L1 L2 L3,,No CSF link in MOD's mapping,
-2312,Security at alternate working locations,L1 L2 L3,,No CSF link in MOD's mapping,
-2313,Media/equipment sanitisation,L2 L3,,No CSF link in MOD's mapping,
-2314,Ensure UK GDPR compliance,L0 L1 L2 L3,GV.OC-03,Linked,T1.02; T3.07
-2315,Email authentication methods,L1 L2 L3,,No CSF link in MOD's mapping,
-2316,Personal and/or Personally Identifiable Information (PII) processing/transparency - control flow,L1 L2 L3,GV.OC-03; ID.AM-08,Linked,T1.02; T3.07; T7.12
-2317,Endpoint encryption,L1 L2 L3,PR.DS-02,Linked,T4.04
-2318,Approved cryptographic methods,L1 L2 L3,PR.DS-02,Linked,T4.04
-2319,Securely manage cryptographic keys,L1 L2 L3,,No CSF link in MOD's mapping,
-2320,Data Loss Prevention (DLP),L2 L3,~ID.AM-03,Partly linked,T4.11
-2321,Publicly accessible data,L1 L2 L3,,No CSF link in MOD's mapping,
-2322,Mobile devices/Bring Your Own Device (BYOD),L1 L2 L3,~ID.AM-01,Partly linked,T7.03
-2323,Secure destruction,L1 L2 L3,ID.AM-08,Linked,T7.12
-2400,System security,L1 L2 L3,GV.OC-04; ID.AM-05; PR.PS-01; PR.PS-02; PR.PS-03; PR.PS-04; PR.PS-05; PR.PS-06,Linked,T1.01; T3.01; T4.05; T4.07; T4.09; T7.04
-2401,Secure configuration,L1 L2 L3,PR.PS-01; PR.PS-06,Linked,T4.05; T4.09
-2402,Vulnerability management,L1 L2 L3,ID.RA-01; ID.RA-04; ID.RA-05; ID.RA-08,Linked,T3.03; T3.04; T6.02; T7.04; T7.05
-2403,Penetration testing,L1 L2 L3,ID.IM-02,Linked,T2.07; T6.01; T6.02; T6.04; T6.05
-2404,Change management,L1 L2 L3,~ID.RA-07,Partly linked,T7.06
-2405,Patch management,L1 L2 L3,,No CSF link in MOD's mapping,
-2406,Privacy warning notices - prior to access,L2 L3,,No CSF link in MOD's mapping,
-2407,Privacy warning notices - specific handling,L1 L2 L3,,No CSF link in MOD's mapping,
-2408,Screen locking/timeouts,L1 L2 L3,PR.PS-01,Linked,T4.05
-2409,Identify allowed programs,L1 L2 L3,~PR.PS-05,No linked test,
-2410,Review the list of approved software,L1 L2 L3,,No CSF link in MOD's mapping,
-2411,Secured Internet access,L1 L2 L3,~ID.AM-03,Partly linked,T4.11
-2412,Voice over Internet Protocol (VoIP),L1 L2 L3,,No CSF link in MOD's mapping,
-2413,Mobile code management,L1 L2 L3,,No CSF link in MOD's mapping,
-2414,Communication authenticity protection,L1 L2 L3,,No CSF link in MOD's mapping,
-2415,Automatically identify and address misconfigurations and unauthorised components,L3,DE.CM-09,Linked,T4.07; T7.08
-2416,Shared system resources,L2 L3,PR.PS-01,Linked,T4.05
-2417,Authorise remote execution of privileged commands,L1 L2 L3,,No CSF link in MOD's mapping,
-2418,Baseline configurations and inventories,L1 L2 L3,PR.PS-01,Linked,T4.05
-2419,Obscure authentication information,L1 L2 L3,,No CSF link in MOD's mapping,
-2420,Authentication feedback,L1 L2 L3,,No CSF link in MOD's mapping,
-2421,Network Time Protocol (NTP),L1 L2 L3,,No CSF link in MOD's mapping,
-2422,Physical and logical access restrictions,L1 L2 L3,PR.AA-05; PR.AA-06,Linked,T4.03; T4.12
-2423,Trusted source repository,L1 L2 L3,ID.AM-01,Linked,T7.03
-2424,Implement audit for stored credentials outside policy,L2 L3,,No CSF link in MOD's mapping,
-2425,Use integrity verification tools,L3,DE.CM-01,Linked,T4.07
-2426,Anti-malware capabilities,L1 L2 L3,PR.PS-02,Linked,T7.04
-2427,Monitor/protect communications at boundaries,L1 L2 L3,~ID.AM-03,Partly linked,T4.11
-2428,Verify/limit access to external system connections,L1 L2 L3,~ID.AM-03,Partly linked,T4.11
-2429,Verify/limit access from external system connections,L1 L2 L3,~ID.AM-03,Partly linked,T4.11
-2430,External system connection review,L2 L3,~ID.AM-03,Partly linked,T4.11
-2500,Resilient networks and systems,L0 L1 L2 L3,PR.IR-03,Linked,T4.08
-2501,Design for resilience,L1 L2 L3,PR.IR-03,Linked,T4.08
-2502,Resilience preparation,L1,PR.IR-03,Linked,T4.08
-2503,Resilience preparation with testing,L2 L3,PR.IR-03; ID.IM-02; ID.IM-03; ID.IM-04,Linked,T2.07; T4.08; T6.01; T6.02; T6.04; T6.05; T6.07; T6.10; T7.07; T7.10
-2504,Backups,L1,PR.DS-11,Linked,T4.08; T6.06
-2505,Resilient backups,L2 L3,PR.DS-11; ID.IM-01; ID.IM-02; ID.IM-03,Linked,T2.07; T4.08; T6.01; T6.02; T6.04; T6.05; T6.06; T6.11; T7.07; T7.10
-2506,Physical transport of backups,L2 L3,~PR.DS-01; ~PR.DS-11,Partly linked,T4.04; T4.08; T6.06
-2507,Deny traffic by default at interfaces,L1 L2 L3,~ID.AM-03,Partly linked,T4.11
-2508,Separate public and internal subnetworks,L1 L2 L3,,No CSF link in MOD's mapping,
-2509,Managed email filtering,L1 L2 L3,,No CSF link in MOD's mapping,
-2510,Diagnostic programmes,L1 L2 L3,,No CSF link in MOD's mapping,
-2511,Maintenance activities,L1 L2 L3,,No CSF link in MOD's mapping,
-2512,MFA for remote maintenance activities,L1 L2 L3,,No CSF link in MOD's mapping,
-2513,Maintenance personnel supervision,L1 L2 L3,,No CSF link in MOD's mapping,
-2600,Staff awareness and training,L1 L2 L3,PR.AT-01; PR.AT-02,Linked,T2.05; T7.11
-2601,Cyber security culture,L2 L3,GV.RR-01,Linked,T1.03; T3.06; T6.08
-2602,Cyber security training,L2 L3,PR.AT-01; PR.AT-02,Linked,T2.05; T7.11
-2603,Staff risk awareness,L1 L2 L3,PR.AT-02,Linked,T2.05
-2604,Acceptable Use Policy,L1 L2 L3,,No CSF link in MOD's mapping,
-2605,Annual threat focused training feedback,L2 L3,PR.AT-02,Linked,T2.05
-2700,Personnel pre-employment checks,L1 L2 L3,GV.RR-04,Linked,T7.11
-2701,Personnel security vetting*,L1 L2 L3,GV.RR-04,Linked,T7.11
-2702,"Joiners, movers and leavers",L1 L2 L3,PR.AA-01,Linked,T4.03
-2703,Whistleblowing,L1 L2 L3,,No CSF link in MOD's mapping,
-2704,Environmental controls,L1 L2 L3,PR.IR-02; PR.IR-03,Linked,T4.08
-3100,Security monitoring,L1 L2 L3,ID.IM-01; ID.IM-03; DE.CM-01; DE.CM-04; DE.CM-06,Linked,T4.07; T6.11; T7.07; T7.10
-3101,Monitor security controls,L1 L2,DE.CM-01; DE.CM-04; DE.CM-06; DE.CM-09,Linked,T4.07; T7.08
-3102,Continuously monitor security controls,L3,DE.CM-01; DE.CM-04; DE.CM-06; DE.CM-09,Linked,T4.07; T7.08
-3103,Securing logs,L2 L3,,No CSF link in MOD's mapping,
-3104,Security event triage,L2 L3,DE.AE-02; DE.AE-03; DE.AE-04; DE.AE-06,Linked,T6.05; T7.02
-3105,Identifying security incidents,L2 L3,DE.AE-03; DE.AE-07,No linked test,
-3106,Monitoring tools and skills,L2 L3,GV.RR-03; PR.AT-02,Linked,T2.02; T2.04; T2.05
-3107,"Create, retain and correlate audit logs",L1 L2 L3,~PR.PS-04,Partly linked,T4.07
-3108,Audit reduction and report generation,L1 L2 L3,,No CSF link in MOD's mapping,
-3109,Integration of records with incident management,L1 L2 L3,DE.AE-02; DE.AE-08,Linked,T6.05
-3110,Monitor alerts/advisories and take action,L2 L3,RS.MA-01,Linked,T6.05
-3200,Proactive security event discovery,L1 L2 L3,DE.AE-01,No CSF link in MOD's mapping,
-3201,System abnormalities for attack detection,L1 L2 L3,,No CSF link in MOD's mapping,
-3202,Proactive attack discovery,L2 L3,DE.CM-01,Linked,T4.07
-3203,Use indicators of compromise from alerts,L1 L2 L3,DE.AE-08,No linked test,
-3204,Presence of unauthorised system components,L1 L2 L3,DE.CM-01,Linked,T4.07
-4100,Response and recovery planning,L1 L2 L3,GV.PO-01; GV.PO-02; ID.IM-04,Linked,T2.01; T6.07; T6.10
-4101,Response plan,L2 L3,GV.PO-01; GV.PO-02,Linked,T2.01
-4102,Response and recovery capability,L2 L3,DE.AE-08,No linked test,
-4103,Testing and exercising,L2 L3,ID.IM-01; ID.IM-02; ID.IM-03; ID.IM-04,Linked,T2.07; T6.01; T6.02; T6.04; T6.05; T6.07; T6.10; T6.11; T7.07; T7.10
-4104,Incident handling capability,L1 L2 L3,GV.RR-02; GV.RR-03,Linked,T2.01; T2.02; T2.04; T4.01; T7.01
-4105,Exfiltration tests,L2 L3,ID.IM-01; ID.IM-02; ID.IM-03,Linked,T2.07; T6.01; T6.02; T6.04; T6.05; T6.11; T7.07; T7.10
-4106,Attempted unauthorised connections from staff,L1 L2 L3,DE.CM-03,No linked test,
-4200,Lessons learned,L1 L2 L3,ID.IM-01; ID.IM-03; ID.IM-04,Linked,T6.07; T6.10; T6.11; T7.07; T7.10
-4201,Business Continuity Risk Assessments,L2 L3,~GV.OV-03,Partly linked,T6.01; T7.07; T7.08; T7.09
-4202,Operation resilience for equipment,L3,PR.IR-02; PR.IR-03; PR.IR-04,Linked,T4.08
+control_id,short_name,levels,csf_2_0,caf_3_1,status,linked_tests
+1,Cyber Essentials,L0 L1 L2 L3,,,No CSF link in MOD's mapping,
+2,Cyber Essentials Plus,L2 L3,,,No CSF link in MOD's mapping,
+1100,Governance,L1 L2 L3,GV.PO-01; GV.PO-02,A1,Linked,T2.01
+1101,Board direction,L2 L3,GV.RR-01,A1.a,Linked,T1.03; T3.06; T6.08
+1102,Roles and responsibilities,L1 L2 L3,GV.RR-02,A1.b,Linked,T2.01; T2.02; T4.01; T7.01
+1103,Decision-making,L2 L3,GV.RR-01,A1.c,Linked,T1.03; T3.06; T6.08
+1200,Risk management,L1 L2 L3,ID.RA-01; ID.RA-03; ID.RA-04; ID.RA-05; ID.RA-06; ID.RA-07,A2,Linked,T2.06; T3.02; T3.03; T3.04; T3.05; T3.06; T4.01; T6.02; T6.03; T6.08; T7.04; T7.06
+1201,Risk management process,L2 L3,ID.RA-01; ID.RA-03; ID.RA-04; ID.RA-05; ID.RA-06; ID.RA-07,A2.a,Linked,T2.06; T3.02; T3.03; T3.04; T3.05; T3.06; T4.01; T6.02; T6.03; T6.08; T7.04; T7.06
+1202,Periodically assess risk,L1 L2 L3,GV.OC-01; GV.OC-04; GV.OC-05,,Linked,T1.01; T4.02
+1203,Network diagrams,L1 L2 L3,,,No CSF link in MOD's mapping,
+1204,Threat intelligence capabilities,L3,ID.RA-02; DE.AE-07,,Linked,T2.06
+1205,Assurance,L2 L3,GV.OV-03,A2.b,Linked,T6.01; T7.07; T7.08; T7.09
+1206,Internal controls assurance,L2 L3,GV.OV-03,,Linked,T6.01; T7.07; T7.08; T7.09
+1300,Asset management,L1 L2 L3,ID.AM-01; ID.AM-02; ID.AM-04; ID.AM-07; ID.AM-08,A3.a,Linked,T1.06; T1.07; T4.10; T7.03; T7.12
+1301,Automated asset inventory management,L2 L3,ID.AM-01; ID.AM-02; ID.AM-04; ID.AM-07; ID.AM-08,,Linked,T1.06; T1.07; T4.10; T7.03; T7.12
+1400,Supply chain,L1 L2 L3,GV.SC-01; GV.SC-02; GV.SC-03; GV.SC-04; GV.SC-05; GV.SC-06; GV.SC-07; GV.SC-09; GV.SC-10,A4.a,Linked,T4.02; T4.10; T5.01; T5.02; T5.03; T5.04; T5.05; T5.08; T5.09; T5.10
+1401,External provider trusted relationships,L1 L2 L3,,,No CSF link in MOD's mapping,
+1500,Physical access controls,L1 L2 L3,PR.AA-06; DE.CM-02,,Linked,T4.12
+1501,Physical access device management,L1 L2 L3,,,No CSF link in MOD's mapping,
+1502,Physical access restrictions,L1 L2 L3,PR.AA-06,,Linked,T4.12
+1503,Visitor access management,L1 L2 L3,,,No CSF link in MOD's mapping,
+2100,Resilience policy and process development,L1 L2 L3,GV.PO-01; GV.PO-02; PR.IR-03,B1.a,Linked,T2.01; T4.08
+2101,Policy and process implementation,L2 L3,GV.PO-01; GV.PO-02,B1.b,Linked,T2.01
+2200,Identity and access control,L1 L2 L3,PR.AA-01; PR.AA-02; PR.AA-04; PR.AA-05,B2,Linked,T4.03
+2201,Access control - multi-factor authentication,L2 L3,,,No CSF link in MOD's mapping,
+2202,Device management,L2 L3,PR.AA-03,B2.b,Linked,T4.03
+2203,Privileged user management,L2 L3,PR.AA-01; PR.AA-02; PR.AA-04; PR.AA-05,B2.c,Linked,T4.03
+2204,Principle of least functionality,L1 L2 L3,PR.PS-01,,Linked,T4.05
+2205,Least privilege,L1 L2 L3,PR.AA-05,,Linked,T4.03
+2206,Least privilege - audit system,L1 L2 L3,PR.AA-05,,Linked,T4.03
+2207,Separation of duties,L1 L2 L3,PR.AA-05,,Linked,T4.03
+2208,Identity and Access Management (IdAM),L2 L3,PR.AA-01; PR.AA-03,B2.d,Linked,T4.03
+2209,Limit access to authorised entities,L3,PR.AA-01,,Linked,T4.03
+2210,Limit to authorised transactions,L1 L2 L3,PR.AA-02,,No linked test,
+2211,Secure first-time password management,L1 L2 L3,,,No CSF link in MOD's mapping,
+2212,Automated password management,L2 L3,,,No CSF link in MOD's mapping,
+2213,Automated password quality check,L1 L2 L3,~PR.AA-02,,No linked test,
+2214,Repeated unsuccessful logon handling,L1 L2 L3,,,No CSF link in MOD's mapping,
+2215,Replay-resistant authentication,L1 L2 L3,,,No CSF link in MOD's mapping,
+2216,Privilege failure handling,L2 L3,PR.AA-05,,Linked,T4.03
+2217,Service accounts,L1 L2 L3,PR.AA-01,,Linked,T4.03
+2218,System users and processes,L1 L2 L3,PR.AA-01,,Linked,T4.03
+2300,Data security,L3,PR.DS-01; PR.DS-02; PR.DS-03,B3,Linked,T4.04
+2301,Understanding data,L2 L3,ID.AM-07,B3.a,Linked,T1.07
+2302,Data in transit,L2 L3,PR.DS-02,B3.b,Linked,T4.04
+2303,Management of established network connections,L1 L2 L3,,,No CSF link in MOD's mapping,
+2304,Wireless network access control,L1 L2 L3,~PR.AA-03; ~PR.DS-02,,Partly linked,T4.03; T4.04
+2305,Remote Access - VPN (Virtual Private Network),L1 L2 L3,~PR.DS-02,,Partly linked,T4.04
+2306,Remote access sessions,L1 L2 L3,,,No CSF link in MOD's mapping,
+2307,Managed access control points,L1 L2 L3,,,No CSF link in MOD's mapping,
+2308,Stored data,L2 L3,PR.DS-01,B3.c,Linked,T4.04
+2309,Mobile data,L2 L3,PR.DS-01,B3.d,Linked,T4.04
+2310,Removable media,L1 L2 L3,~ID.AM-01; ~ID.AM-08; ~PR.DS-01,,Partly linked,T4.04; T7.03; T7.12
+2311,Authorised working locations,L1 L2 L3,,,No CSF link in MOD's mapping,
+2312,Security at alternate working locations,L1 L2 L3,,,No CSF link in MOD's mapping,
+2313,Media/equipment sanitisation,L2 L3,,B3.e,No CSF link in MOD's mapping,
+2314,Ensure UK GDPR compliance,L0 L1 L2 L3,GV.OC-03,,Linked,T1.02; T3.07
+2315,Email authentication methods,L1 L2 L3,,,No CSF link in MOD's mapping,
+2316,Personal and/or Personally Identifiable Information (PII) processing/transparency - control flow,L1 L2 L3,GV.OC-03; ID.AM-08,,Linked,T1.02; T3.07; T7.12
+2317,Endpoint encryption,L1 L2 L3,PR.DS-02,,Linked,T4.04
+2318,Approved cryptographic methods,L1 L2 L3,PR.DS-02,,Linked,T4.04
+2319,Securely manage cryptographic keys,L1 L2 L3,,,No CSF link in MOD's mapping,
+2320,Data Loss Prevention (DLP),L2 L3,~ID.AM-03,,Partly linked,T4.11
+2321,Publicly accessible data,L1 L2 L3,,,No CSF link in MOD's mapping,
+2322,Mobile devices/Bring Your Own Device (BYOD),L1 L2 L3,~ID.AM-01,,Partly linked,T7.03
+2323,Secure destruction,L1 L2 L3,ID.AM-08,,Linked,T7.12
+2400,System security,L1 L2 L3,GV.OC-04; ID.AM-05; PR.PS-01; PR.PS-02; PR.PS-03; PR.PS-04; PR.PS-05; PR.PS-06,B4,Linked,T1.01; T3.01; T4.05; T4.07; T4.09; T7.04
+2401,Secure configuration,L1 L2 L3,PR.PS-01; PR.PS-06,B4.b,Linked,T4.05; T4.09
+2402,Vulnerability management,L1 L2 L3,ID.RA-01; ID.RA-04; ID.RA-05; ID.RA-08,,Linked,T3.03; T3.04; T6.02; T7.04; T7.05
+2403,Penetration testing,L1 L2 L3,ID.IM-02,,Linked,T2.07; T6.01; T6.02; T6.04; T6.05
+2404,Change management,L1 L2 L3,~ID.RA-07,,Partly linked,T7.06
+2405,Patch management,L1 L2 L3,,,No CSF link in MOD's mapping,
+2406,Privacy warning notices - prior to access,L2 L3,,,No CSF link in MOD's mapping,
+2407,Privacy warning notices - specific handling,L1 L2 L3,,,No CSF link in MOD's mapping,
+2408,Screen locking/timeouts,L1 L2 L3,PR.PS-01,,Linked,T4.05
+2409,Identify allowed programs,L1 L2 L3,~PR.PS-05,,No linked test,
+2410,Review the list of approved software,L1 L2 L3,,,No CSF link in MOD's mapping,
+2411,Secured Internet access,L1 L2 L3,~ID.AM-03,,Partly linked,T4.11
+2412,Voice over Internet Protocol (VoIP),L1 L2 L3,,,No CSF link in MOD's mapping,
+2413,Mobile code management,L1 L2 L3,,,No CSF link in MOD's mapping,
+2414,Communication authenticity protection,L1 L2 L3,,,No CSF link in MOD's mapping,
+2415,Automatically identify and address misconfigurations and unauthorised components,L3,DE.CM-09,,Linked,T4.07; T7.08
+2416,Shared system resources,L2 L3,PR.PS-01,,Linked,T4.05
+2417,Authorise remote execution of privileged commands,L1 L2 L3,,,No CSF link in MOD's mapping,
+2418,Baseline configurations and inventories,L1 L2 L3,PR.PS-01,,Linked,T4.05
+2419,Obscure authentication information,L1 L2 L3,,,No CSF link in MOD's mapping,
+2420,Authentication feedback,L1 L2 L3,,,No CSF link in MOD's mapping,
+2421,Network Time Protocol (NTP),L1 L2 L3,,,No CSF link in MOD's mapping,
+2422,Physical and logical access restrictions,L1 L2 L3,PR.AA-05; PR.AA-06,,Linked,T4.03; T4.12
+2423,Trusted source repository,L1 L2 L3,ID.AM-01,,Linked,T7.03
+2424,Implement audit for stored credentials outside policy,L2 L3,,,No CSF link in MOD's mapping,
+2425,Use integrity verification tools,L3,DE.CM-01,,Linked,T4.07
+2426,Anti-malware capabilities,L1 L2 L3,PR.PS-02,,Linked,T7.04
+2427,Monitor/protect communications at boundaries,L1 L2 L3,~ID.AM-03,,Partly linked,T4.11
+2428,Verify/limit access to external system connections,L1 L2 L3,~ID.AM-03,,Partly linked,T4.11
+2429,Verify/limit access from external system connections,L1 L2 L3,~ID.AM-03,,Partly linked,T4.11
+2430,External system connection review,L2 L3,~ID.AM-03,,Partly linked,T4.11
+2500,Resilient networks and systems,L0 L1 L2 L3,PR.IR-03,B5,Linked,T4.08
+2501,Design for resilience,L1 L2 L3,PR.IR-03,B5.b,Linked,T4.08
+2502,Resilience preparation,L1,PR.IR-03,B5.a,Linked,T4.08
+2503,Resilience preparation with testing,L2 L3,PR.IR-03; ID.IM-02; ID.IM-03; ID.IM-04,B5.a,Linked,T2.07; T4.08; T6.01; T6.02; T6.04; T6.05; T6.07; T6.10; T7.07; T7.10
+2504,Backups,L1,PR.DS-11,B5.c,Linked,T4.08; T6.06
+2505,Resilient backups,L2 L3,PR.DS-11; ID.IM-01; ID.IM-02; ID.IM-03,B5.c,Linked,T2.07; T4.08; T6.01; T6.02; T6.04; T6.05; T6.06; T6.11; T7.07; T7.10
+2506,Physical transport of backups,L2 L3,~PR.DS-01; ~PR.DS-11,,Partly linked,T4.04; T4.08; T6.06
+2507,Deny traffic by default at interfaces,L1 L2 L3,~ID.AM-03,,Partly linked,T4.11
+2508,Separate public and internal subnetworks,L1 L2 L3,,,No CSF link in MOD's mapping,
+2509,Managed email filtering,L1 L2 L3,,,No CSF link in MOD's mapping,
+2510,Diagnostic programmes,L1 L2 L3,,,No CSF link in MOD's mapping,
+2511,Maintenance activities,L1 L2 L3,,,No CSF link in MOD's mapping,
+2512,MFA for remote maintenance activities,L1 L2 L3,,,No CSF link in MOD's mapping,
+2513,Maintenance personnel supervision,L1 L2 L3,,,No CSF link in MOD's mapping,
+2600,Staff awareness and training,L1 L2 L3,PR.AT-01; PR.AT-02,B6,Linked,T2.05; T7.11
+2601,Cyber security culture,L2 L3,GV.RR-01,B6.a,Linked,T1.03; T3.06; T6.08
+2602,Cyber security training,L2 L3,PR.AT-01; PR.AT-02,B6.b,Linked,T2.05; T7.11
+2603,Staff risk awareness,L1 L2 L3,PR.AT-02,,Linked,T2.05
+2604,Acceptable Use Policy,L1 L2 L3,,,No CSF link in MOD's mapping,
+2605,Annual threat focused training feedback,L2 L3,PR.AT-02,,Linked,T2.05
+2700,Personnel pre-employment checks,L1 L2 L3,GV.RR-04,,Linked,T7.11
+2701,Personnel security vetting*,L1 L2 L3,GV.RR-04,,Linked,T7.11
+2702,"Joiners, movers and leavers",L1 L2 L3,PR.AA-01,,Linked,T4.03
+2703,Whistleblowing,L1 L2 L3,,B6.a,No CSF link in MOD's mapping,
+2704,Environmental controls,L1 L2 L3,PR.IR-02; PR.IR-03,,Linked,T4.08
+3100,Security monitoring,L1 L2 L3,ID.IM-01; ID.IM-03; DE.CM-01; DE.CM-04; DE.CM-06,C1,Linked,T4.07; T6.11; T7.07; T7.10
+3101,Monitor security controls,L1 L2,DE.CM-01; DE.CM-04; DE.CM-06; DE.CM-09,,Linked,T4.07; T7.08
+3102,Continuously monitor security controls,L3,DE.CM-01; DE.CM-04; DE.CM-06; DE.CM-09,,Linked,T4.07; T7.08
+3103,Securing logs,L2 L3,,C1.b,No CSF link in MOD's mapping,
+3104,Security event triage,L2 L3,DE.AE-02; DE.AE-03; DE.AE-04; DE.AE-06,C1.c,Linked,T6.05; T7.02
+3105,Identifying security incidents,L2 L3,DE.AE-03; DE.AE-07,C1.d,No linked test,
+3106,Monitoring tools and skills,L2 L3,GV.RR-03; PR.AT-02,C1.e,Linked,T2.02; T2.04; T2.05
+3107,"Create, retain and correlate audit logs",L1 L2 L3,~PR.PS-04,,Partly linked,T4.07
+3108,Audit reduction and report generation,L1 L2 L3,,,No CSF link in MOD's mapping,
+3109,Integration of records with incident management,L1 L2 L3,DE.AE-02; DE.AE-08,,Linked,T6.05
+3110,Monitor alerts/advisories and take action,L2 L3,RS.MA-01,,Linked,T6.05
+3200,Proactive security event discovery,L1 L2 L3,DE.AE-01,C2,No CSF link in MOD's mapping,
+3201,System abnormalities for attack detection,L1 L2 L3,,C2.a,No CSF link in MOD's mapping,
+3202,Proactive attack discovery,L2 L3,DE.CM-01,C2.b,Linked,T4.07
+3203,Use indicators of compromise from alerts,L1 L2 L3,DE.AE-08,,No linked test,
+3204,Presence of unauthorised system components,L1 L2 L3,DE.CM-01,,Linked,T4.07
+4100,Response and recovery planning,L1 L2 L3,GV.PO-01; GV.PO-02; ID.IM-04,D1,Linked,T2.01; T6.07; T6.10
+4101,Response plan,L2 L3,GV.PO-01; GV.PO-02,D1.a,Linked,T2.01
+4102,Response and recovery capability,L2 L3,DE.AE-08,D1.b,No linked test,
+4103,Testing and exercising,L2 L3,ID.IM-01; ID.IM-02; ID.IM-03; ID.IM-04,D1.c,Linked,T2.07; T6.01; T6.02; T6.04; T6.05; T6.07; T6.10; T6.11; T7.07; T7.10
+4104,Incident handling capability,L1 L2 L3,GV.RR-02; GV.RR-03,,Linked,T2.01; T2.02; T2.04; T4.01; T7.01
+4105,Exfiltration tests,L2 L3,ID.IM-01; ID.IM-02; ID.IM-03,,Linked,T2.07; T6.01; T6.02; T6.04; T6.05; T6.11; T7.07; T7.10
+4106,Attempted unauthorised connections from staff,L1 L2 L3,DE.CM-03,,No linked test,
+4200,Lessons learned,L1 L2 L3,ID.IM-01; ID.IM-03; ID.IM-04,D2,Linked,T6.07; T6.10; T6.11; T7.07; T7.10
+4201,Business Continuity Risk Assessments,L2 L3,~GV.OV-03,,Partly linked,T6.01; T7.07; T7.08; T7.09
+4202,Operation resilience for equipment,L3,PR.IR-02; PR.IR-03; PR.IR-04,,Linked,T4.08

@@ -1,149 +1,149 @@
-control_id,short_name,levels,csf_2_0,csf_1_1
-1,Cyber Essentials,L0 L1 L2 L3,,
-2,Cyber Essentials Plus,L2 L3,,
-1100,Governance,L1 L2 L3,GV.PO-01;GV.PO-02,ID.GV-01
-1101,Board direction,L2 L3,GV.RR-01,
-1102,Roles and responsibilities,L1 L2 L3,GV.RR-02,ID.AM-06
-1103,Decision-making,L2 L3,GV.RR-01,
-1200,Risk management,L1 L2 L3,ID.RA-01;ID.RA-03;ID.RA-04;ID.RA-05;ID.RA-06;ID.RA-07,ID.RA-01;PR.IP-12;DE.CM-08;ID.RA-03;ID.RA-04;ID.RA-05;ID.RA-06;RS.MI-03;PR.IP-03
-1201,Risk management process,L2 L3,ID.RA-01;ID.RA-03;ID.RA-04;ID.RA-05;ID.RA-06;ID.RA-07,ID.RA-01;PR.IP-12;DE.CM-08;ID.RA-03;ID.RA-04;ID.RA-05;ID.RA-06;RS.MI-03;PR.IP-03
-1202,Periodically assess risk,L1 L2 L3,GV.OC-01;GV.OC-04;GV.OC-05,ID.BE-02;ID.BE-03;ID.BE-04;ID.BE-05;ID.BE-01
-1203,Network diagrams,L1 L2 L3,,
-1204,Threat intelligence capabilities,L3,ID.RA-02;DE.AE-07,ID.RA-02;DE.AE-03
-1205,Assurance,L2 L3,GV.OV-03,ID.GV-03
-1206,Internal controls assurance,L2 L3,GV.OV-03,ID.GV-03
-1300,Asset management,L1 L2 L3,ID.AM-01;ID.AM-02;ID.AM-04;ID.AM-07;ID.AM-08,ID.AM-01;ID.AM-02;ID.AM-04;PR.DS-03;PR.IP-02;PR.MA-01;PR.MA-02;PR.IP-06;PR.DS
-1301,Automated asset inventory management,L2 L3,ID.AM-01;ID.AM-02;ID.AM-04;ID.AM-07;ID.AM-08,ID.AM-01;ID.AM-02;ID.AM-04;PR.DS-03;PR.IP-02;PR.MA-01;PR.MA-02;PR.IP-06;PR.DS
-1400,Supply chain,L1 L2 L3,GV.SC-01;GV.SC-02;GV.SC-03;GV.SC-04;GV.SC-05;GV.SC-06;GV.SC-07;GV.SC-09;GV.SC-10,ID.SC-01;ID.AM-06;ID.SC-02;ID.SC-03;ID.SC-04
-1401,External provider trusted relationships,L1 L2 L3,,
-1500,Physical access controls,L1 L2 L3,PR.AA-06;DE.CM-02,PR.AC-02;PR.AT-04;DE.CM-02
-1501,Physical access device management,L1 L2 L3,,
-1502,Physical access restrictions,L1 L2 L3,PR.AA-06,PR.AC-02;PR.PT-04
-1503,Visitor access management,L1 L2 L3,,
-2100,Resilience policy and process development,L1 L2 L3,GV.PO-01;GV.PO-02;PR.IR-03,ID.GV-01;PR.PT-05
-2101,Policy and process implementation,L2 L3,GV.PO-01;GV.PO-02,ID.GV-01
-2200,Identity and access control,L1 L2 L3,PR.AA-01;PR.AA-02;PR.AA-04;PR.AA-05,PR.AC-01;PR.AC-06;PR.AC-07;PR.AC-04
-2201,Access control - multi-factor authentication,L2 L3,,
-2202,Device management,L2 L3,PR.AA-03,PR.AC-03;PR.AC-07
-2203,Privileged user management,L2 L3,PR.AA-01;PR.AA-02;PR.AA-04;PR.AA-05,PR.AC-01;PR.AC-06;PR.AC-07;PR.AC-04
-2204,Principle of least functionality,L1 L2 L3,PR.PS-01,PR.IP-03;PR.PT-02;PR.PT-03
-2205,Least privilege,L1 L2 L3,PR.AA-05,PR.AC-01;PR.AC-03;PR.AC-04
-2206,Least privilege - audit system,L1 L2 L3,PR.AA-05,PR.AC-01;PR.AC-03;PR.AC-04
-2207,Separation of duties,L1 L2 L3,PR.AA-05,PR.AC-01;PR.AC-03;PR.AC-04
-2208,Identity and Access Management (IdAM),L2 L3,PR.AA-01;PR.AA-03,PR.AC-01;PR.AC-03;PR.AC-07
-2209,Limit access to authorised entities,L3,PR.AA-01,PR.AC-01
-2210,Limit to authorised transactions,L1 L2 L3,PR.AA-02,PR.AC-06
-2211,Secure first-time password management,L1 L2 L3,,
-2212,Automated password management,L2 L3,,
-2213,Automated password quality check,L1 L2 L3,~PR.AA-02,PR.AC-06
-2214,Repeated unsuccessful logon handling,L1 L2 L3,,
-2215,Replay-resistant authentication,L1 L2 L3,,
-2216,Privilege failure handling,L2 L3,PR.AA-05,PR.AC-01;PR.AC-03;PR.AC-04
-2217,Service accounts,L1 L2 L3,PR.AA-01,PR.AC-01
-2218,System users and processes,L1 L2 L3,PR.AA-01,PR.AC-01
-2300,Data security,L3,PR.DS-01;PR.DS-02;PR.DS-03,PR.DS-01;PR.DS-05;PR.DS-06;PR.PT-02;PR.DS-02
-2301,Understanding data,L2 L3,ID.AM-07,
-2302,Data in transit,L2 L3,PR.DS-02,PR.DS-02;PR.DS-05
-2303,Management of established network connections,L1 L2 L3,,
-2304,Wireless network access control,L1 L2 L3,~PR.AA-03;~PR.DS-02,PR.AC-03;PR.AC-07
-2305,Remote Access - VPN (Virtual Private Network),L1 L2 L3,~PR.DS-02,PR.AC-06
-2306,Remote access sessions,L1 L2 L3,,
-2307,Managed access control points,L1 L2 L3,,
-2308,Stored data,L2 L3,PR.DS-01,PR.DS-01;PR.DS-05;PR.DS-06;PR.PT-02
-2309,Mobile data,L2 L3,PR.DS-01,PR.DS-01;PR.DS-05;PR.DS-06;PR.PT-02
-2310,Removable media,L1 L2 L3,~ID.AM-01;~ID.AM-08;~PR.DS-01,ID.AM-01;PR.DS-03;PR.IP-02;PR.MA-01;PR.MA-02;PR.IP-06;PR.DS;PR.DS-01;PR.DS-05;PR.DS-06;PR.PT-02
-2311,Authorised working locations,L1 L2 L3,,
-2312,Security at alternate working locations,L1 L2 L3,,
-2313,Media/equipment sanitisation,L2 L3,,
-2314,Ensure UK GDPR compliance,L0 L1 L2 L3,GV.OC-03,ID.GV-03
-2315,Email authentication methods,L1 L2 L3,,
-2316,Personal and/or Personally Identifiable Information (PII) processing/transparency - control flow,L1 L2 L3,GV.OC-03;ID.AM-08,ID.GV-03;PR.DS-03;PR.IP-02;PR.MA-01;PR.MA-02;PR.IP-06;PR.DS
-2317,Endpoint encryption,L1 L2 L3,PR.DS-02,PR.DS-02;PR.DS-05
-2318,Approved cryptographic methods,L1 L2 L3,PR.DS-02,PR.DS-02;PR.DS-05
-2319,Securely manage cryptographic keys,L1 L2 L3,,
-2320,Data Loss Prevention (DLP),L2 L3,~ID.AM-03,ID.AM-03;DE.AE-01
-2321,Publicly accessible data,L1 L2 L3,,
-2322,Mobile devices/Bring Your Own Device (BYOD),L1 L2 L3,~ID.AM-01,ID.AM-01
-2323,Secure destruction,L1 L2 L3,ID.AM-08,PR.DS-03;PR.IP-02;PR.MA-01;PR.MA-02;PR.IP-06;PR.DS
-2400,System security,L1 L2 L3,GV.OC-04;ID.AM-05;PR.PS-01;PR.PS-02;PR.PS-03;PR.PS-04;PR.PS-05;PR.PS-06,ID.BE-04;ID.BE-05;ID.AM-05;PR.IP-01;PR.IP-03;PR.PT-02;PR.PT-03;PR.IP-12;PR.MA-01;PR.MA-02;PR.DS-03;PR.PT-01;PR.IP-02
-2401,Secure configuration,L1 L2 L3,PR.PS-01;PR.PS-06,PR.IP-01;PR.IP-03;PR.PT-02;PR.PT-03;PR.IP-02
-2402,Vulnerability management,L1 L2 L3,ID.RA-01;ID.RA-04;ID.RA-05;ID.RA-08,ID.RA-01;PR.IP-12;DE.CM-08;ID.RA-04;ID.RA-05;RS.AN-05
-2403,Penetration testing,L1 L2 L3,ID.IM-02,ID.SC-05;PR.IP-10;DE.DP-03
-2404,Change management,L1 L2 L3,~ID.RA-07,PR.IP-03
-2405,Patch management,L1 L2 L3,,
-2406,Privacy warning notices - prior to access,L2 L3,,
-2407,Privacy warning notices - specific handling,L1 L2 L3,,
-2408,Screen locking/timeouts,L1 L2 L3,PR.PS-01,PR.IP-01;PR.IP-03;PR.PT-02;PR.PT-03
-2409,Identify allowed programs,L1 L2 L3,~PR.PS-05,
-2410,Review the list of approved software,L1 L2 L3,,
-2411,Secured Internet access,L1 L2 L3,~ID.AM-03,ID.AM-03;DE.AE-01
-2412,Voice over Internet Protocol (VoIP),L1 L2 L3,,
-2413,Mobile code management,L1 L2 L3,,
-2414,Communication authenticity protection,L1 L2 L3,,
-2415,Automatically identify and address misconfigurations and unauthorised components,L3,DE.CM-09,PR.DS-06;PR.DS-08;DE.CM-04;DE.CM-05;DE.CM-07
-2416,Shared system resources,L2 L3,PR.PS-01,PR.IP-01;PR.IP-03;PR.PT-02;PR.PT-03
-2417,Authorise remote execution of privileged commands,L1 L2 L3,,
-2418,Baseline configurations and inventories,L1 L2 L3,PR.PS-01,PR.IP-01;PR.IP-03;PR.PT-02;PR.PT-03
-2419,Obscure authentication information,L1 L2 L3,,
-2420,Authentication feedback,L1 L2 L3,,
-2421,Network Time Protocol (NTP),L1 L2 L3,,
-2422,Physical and logical access restrictions,L1 L2 L3,PR.AA-05;PR.AA-06,PR.AC-01;PR.AC-03;PR.AC-04;PR.AC-03;PR.PT-04
-2423,Trusted source repository,L1 L2 L3,ID.AM-01,ID.AM-01
-2424,Implement audit for stored credentials outside policy,L2 L3,,
-2425,Use integrity verification tools,L3,DE.CM-01,DE.CM-01;DE.CM-04;DE.CM-05;DE.CM-07
-2426,Anti-malware capabilities,L1 L2 L3,PR.PS-02,
-2427,Monitor/protect communications at boundaries,L1 L2 L3,~ID.AM-03,ID.AM-03;DE.SE-01
-2428,Verify/limit access to external system connections,L1 L2 L3,~ID.AM-03,ID.AM-03;DE.SE-01
-2429,Verify/limit access from external system connections,L1 L2 L3,~ID.AM-03,ID.AM-03;DE.SE-01
-2430,External system connection review,L2 L3,~ID.AM-03,ID.AM-03;DE.SE-01
-2500,Resilient networks and systems,L0 L1 L2 L3,PR.IR-03,PR.PT-05
-2501,Design for resilience,L1 L2 L3,PR.IR-03,PR.PT-05
-2502,Resilience preparation,L1,PR.IR-03,PR.PT-05
-2503,Resilience preparation with testing,L2 L3,PR.IR-03;ID.IM-02;ID.IM-03;ID.IM-04,PR.PT-05;ID.SC-05;PR.IP-10;DE.DP-03;PR.IP-10;DE.DP-03;PR.IP-07;PR.IP-08;RS.IM-01;RS.IM-02;RC.IM-01;RC.IM-02;PR.IP-09
-2504,Backups,L1,PR.DS-11,PR.IP-04
-2505,Resilient backups,L2 L3,PR.DS-11;ID.IM-01;ID.IM-02;ID.IM-03,PR.IP-04;ID.SC-05;PR.IP-10;DE.DP-03;PR.IP-07;PR.IP-08;DE.DP-05;RS.IM-01;RS.IM-02;RC.IM-01;RC.IM-02
-2506,Physical transport of backups,L2 L3,~PR.DS-01;~PR.DS-11,PR.DS-01;PR.DS-05;PR.DS-06;PR.PT-02;PR.IP-04
-2507,Deny traffic by default at interfaces,L1 L2 L3,~ID.AM-03,ID.AM-03;DE.SE-01
-2508,Separate public and internal subnetworks,L1 L2 L3,,
-2509,Managed email filtering,L1 L2 L3,,
-2510,Diagnostic programmes,L1 L2 L3,,
-2511,Maintenance activities,L1 L2 L3,,
-2512,MFA for remote maintenance activities,L1 L2 L3,,
-2513,Maintenance personnel supervision,L1 L2 L3,,
-2600,Staff awareness and training,L1 L2 L3,PR.AT-01;PR.AT-02,PR.AT-01;PR.AT-03;RS.CO-01;PR.AT-02;PR.AT-03;PR.AT-04;PR.AT-05
-2601,Cyber security culture,L2 L3,GV.RR-01,
-2602,Cyber security training,L2 L3,PR.AT-01;PR.AT-02,PR.AT-01;PR.AT-03;RS.CO-01;PR.AT-02;PR.AT-03;PR.AT-04;PR.AT-05
-2603,Staff risk awareness,L1 L2 L3,PR.AT-02,PR.AT-02;PR.AT-03;PR.AT-04;PR.AT-05
-2604,Acceptable Use Policy,L1 L2 L3,,
-2605,Annual threat focused training feedback,L2 L3,PR.AT-02,PR.AT-02;PR.AT-03;PR.AT-04;PR.AT-05
-2700,Personnel pre-employment checks,L1 L2 L3,GV.RR-04,PR.IP-11
-2701,Personnel security vetting*,L1 L2 L3,GV.RR-04,PR.IP-11
-2702,"Joiners, movers and leavers",L1 L2 L3,PR.AA-01,PR.AC-01
-2703,Whistleblowing,L1 L2 L3,,
-2704,Environmental controls,L1 L2 L3,PR.IR-02;PR.IR-03,PR.IR-02;PR.IR-03
-3100,Security monitoring,L1 L2 L3,ID.IM-01;ID.IM-03;DE.CM-01;DE.CM-04;DE.CM-06,PR.IP-07;PR.IP-08;DE.DP-05;RS.IM-01;RS.IM-02;RC.IM-01;RC.IM-02;DE.CM-01;DE.CM-04;DE.CM-05;DE.CM-07;DE.CM-06
-3101,Monitor security controls,L1 L2,DE.CM-01;DE.CM-04;DE.CM-06;DE.CM-09,DE.CM-01;DE.CM-04;DE.CM-05;DE.CM-07;DE.CM-06;PR.DS-06;PR.DS-08;DE.CM-04;DE.CM-05;DE.CM-07
-3102,Continuously monitor security controls,L3,DE.CM-01;DE.CM-04;DE.CM-06;DE.CM-09,DE.CM-01;DE.CM-04;DE.CM-05;DE.CM-07;DE.CM-06;PR.DS-06;PR.DS-08;DE.CM-04;DE.CM-05;DE.CM-07
-3103,Securing logs,L2 L3,,
-3104,Security event triage,L2 L3,DE.AE-02;DE.AE-03;DE.AE-04;DE.AE-06,DE.AE-02;DE.AE-03;DE.AE-04;DE.DP-04
-3105,Identifying security incidents,L2 L3,DE.AE-03;DE.AE-07,DE.AE-03
-3106,Monitoring tools and skills,L2 L3,GV.RR-03;PR.AT-02,ID.RM-01;PR.AT-01;PR.AT-03;RS.CO-01
-3107,"Create, retain and correlate audit logs",L1 L2 L3,~PR.PS-04,PR.PT-01
-3108,Audit reduction and report generation,L1 L2 L3,,
-3109,Integration of records with incident management,L1 L2 L3,DE.AE-02;DE.AE-08,DE.AE-02;DE.AE-05
-3110,Monitor alerts/advisories and take action,L2 L3,RS.MA-01,RS.RP-01;RS.CO-04
-3200,Proactive security event discovery,L1 L2 L3,DE.AE-01,DE.AE;DE.DP-02
-3201,System abnormalities for attack detection,L1 L2 L3,,
-3202,Proactive attack discovery,L2 L3,DE.CM-01,DE.CM-01;DE.CM-04;DE.CM-05;DE.CM-07
-3203,Use indicators of compromise from alerts,L1 L2 L3,DE.AE-08,DE.AE-05
-3204,Presence of unauthorised system components,L1 L2 L3,DE.CM-01,DE.CM-01;DE.CM-04;DE.CM-05;DE.CM-07
-4100,Response and recovery planning,L1 L2 L3,GV.PO-01;GV.PO-02;ID.IM-04,ID.GV-01;PR.IP-09;RS.IM-01;RC.IM-01;PR.IP-10
-4101,Response plan,L2 L3,GV.PO-01;GV.PO-02,ID.GV-01
-4102,Response and recovery capability,L2 L3,DE.AE-08,DE.AE-05
-4103,Testing and exercising,L2 L3,ID.IM-01;ID.IM-02;ID.IM-03;ID.IM-04,ID.SC-05;PR.IP-10;DE.DP-03;PR.IP-07;PR.IP-08;DE.DP-05;RS.IM-01;RS.IM-02;RC.IM-01;RC.IM-02;PR.IP-09;RS.IM-01;PR.IP-10
-4104,Incident handling capability,L1 L2 L3,GV.RR-02;GV.RR-03,DE.DP-01;ID.RM-01
-4105,Exfiltration tests,L2 L3,ID.IM-01;ID.IM-02;ID.IM-03,ID.AM-01;ID.AM-02;ID.AM-03;DE.AE-01
-4106,Attempted unauthorised connections from staff,L1 L2 L3,DE.CM-03,DE.CM-03;DE.CM-07
-4200,Lessons learned,L1 L2 L3,ID.IM-01;ID.IM-03;ID.IM-04,ID.AM-01;ID.AM-02;ID.AM-03;DE.AE-01
-4201,Business Continuity Risk Assessments,L2 L3,~GV.OV-03,ID.GV-03
-4202,Operation resilience for equipment,L3,PR.IR-02;PR.IR-03;PR.IR-04,PR.IP-05;PR.DS-04
+control_id,short_name,levels,csf_2_0,csf_1_1,caf_3_1
+1,Cyber Essentials,L0 L1 L2 L3,,,
+2,Cyber Essentials Plus,L2 L3,,,
+1100,Governance,L1 L2 L3,GV.PO-01;GV.PO-02,ID.GV-01,A1
+1101,Board direction,L2 L3,GV.RR-01,,A1.a
+1102,Roles and responsibilities,L1 L2 L3,GV.RR-02,ID.AM-06,A1.b
+1103,Decision-making,L2 L3,GV.RR-01,,A1.c
+1200,Risk management,L1 L2 L3,ID.RA-01;ID.RA-03;ID.RA-04;ID.RA-05;ID.RA-06;ID.RA-07,ID.RA-01;PR.IP-12;DE.CM-08;ID.RA-03;ID.RA-04;ID.RA-05;ID.RA-06;RS.MI-03;PR.IP-03,A2
+1201,Risk management process,L2 L3,ID.RA-01;ID.RA-03;ID.RA-04;ID.RA-05;ID.RA-06;ID.RA-07,ID.RA-01;PR.IP-12;DE.CM-08;ID.RA-03;ID.RA-04;ID.RA-05;ID.RA-06;RS.MI-03;PR.IP-03,A2.a
+1202,Periodically assess risk,L1 L2 L3,GV.OC-01;GV.OC-04;GV.OC-05,ID.BE-02;ID.BE-03;ID.BE-04;ID.BE-05;ID.BE-01,
+1203,Network diagrams,L1 L2 L3,,,
+1204,Threat intelligence capabilities,L3,ID.RA-02;DE.AE-07,ID.RA-02;DE.AE-03,
+1205,Assurance,L2 L3,GV.OV-03,ID.GV-03,A2.b
+1206,Internal controls assurance,L2 L3,GV.OV-03,ID.GV-03,
+1300,Asset management,L1 L2 L3,ID.AM-01;ID.AM-02;ID.AM-04;ID.AM-07;ID.AM-08,ID.AM-01;ID.AM-02;ID.AM-04;PR.DS-03;PR.IP-02;PR.MA-01;PR.MA-02;PR.IP-06;PR.DS,A3.a
+1301,Automated asset inventory management,L2 L3,ID.AM-01;ID.AM-02;ID.AM-04;ID.AM-07;ID.AM-08,ID.AM-01;ID.AM-02;ID.AM-04;PR.DS-03;PR.IP-02;PR.MA-01;PR.MA-02;PR.IP-06;PR.DS,
+1400,Supply chain,L1 L2 L3,GV.SC-01;GV.SC-02;GV.SC-03;GV.SC-04;GV.SC-05;GV.SC-06;GV.SC-07;GV.SC-09;GV.SC-10,ID.SC-01;ID.AM-06;ID.SC-02;ID.SC-03;ID.SC-04,A4.a
+1401,External provider trusted relationships,L1 L2 L3,,,
+1500,Physical access controls,L1 L2 L3,PR.AA-06;DE.CM-02,PR.AC-02;PR.AT-04;DE.CM-02,
+1501,Physical access device management,L1 L2 L3,,,
+1502,Physical access restrictions,L1 L2 L3,PR.AA-06,PR.AC-02;PR.PT-04,
+1503,Visitor access management,L1 L2 L3,,,
+2100,Resilience policy and process development,L1 L2 L3,GV.PO-01;GV.PO-02;PR.IR-03,ID.GV-01;PR.PT-05,B1.a
+2101,Policy and process implementation,L2 L3,GV.PO-01;GV.PO-02,ID.GV-01,B1.b
+2200,Identity and access control,L1 L2 L3,PR.AA-01;PR.AA-02;PR.AA-04;PR.AA-05,PR.AC-01;PR.AC-06;PR.AC-07;PR.AC-04,B2
+2201,Access control - multi-factor authentication,L2 L3,,,
+2202,Device management,L2 L3,PR.AA-03,PR.AC-03;PR.AC-07,B2.b
+2203,Privileged user management,L2 L3,PR.AA-01;PR.AA-02;PR.AA-04;PR.AA-05,PR.AC-01;PR.AC-06;PR.AC-07;PR.AC-04,B2.c
+2204,Principle of least functionality,L1 L2 L3,PR.PS-01,PR.IP-03;PR.PT-02;PR.PT-03,
+2205,Least privilege,L1 L2 L3,PR.AA-05,PR.AC-01;PR.AC-03;PR.AC-04,
+2206,Least privilege - audit system,L1 L2 L3,PR.AA-05,PR.AC-01;PR.AC-03;PR.AC-04,
+2207,Separation of duties,L1 L2 L3,PR.AA-05,PR.AC-01;PR.AC-03;PR.AC-04,
+2208,Identity and Access Management (IdAM),L2 L3,PR.AA-01;PR.AA-03,PR.AC-01;PR.AC-03;PR.AC-07,B2.d
+2209,Limit access to authorised entities,L3,PR.AA-01,PR.AC-01,
+2210,Limit to authorised transactions,L1 L2 L3,PR.AA-02,PR.AC-06,
+2211,Secure first-time password management,L1 L2 L3,,,
+2212,Automated password management,L2 L3,,,
+2213,Automated password quality check,L1 L2 L3,~PR.AA-02,PR.AC-06,
+2214,Repeated unsuccessful logon handling,L1 L2 L3,,,
+2215,Replay-resistant authentication,L1 L2 L3,,,
+2216,Privilege failure handling,L2 L3,PR.AA-05,PR.AC-01;PR.AC-03;PR.AC-04,
+2217,Service accounts,L1 L2 L3,PR.AA-01,PR.AC-01,
+2218,System users and processes,L1 L2 L3,PR.AA-01,PR.AC-01,
+2300,Data security,L3,PR.DS-01;PR.DS-02;PR.DS-03,PR.DS-01;PR.DS-05;PR.DS-06;PR.PT-02;PR.DS-02,B3
+2301,Understanding data,L2 L3,ID.AM-07,,B3.a
+2302,Data in transit,L2 L3,PR.DS-02,PR.DS-02;PR.DS-05,B3.b
+2303,Management of established network connections,L1 L2 L3,,,
+2304,Wireless network access control,L1 L2 L3,~PR.AA-03;~PR.DS-02,PR.AC-03;PR.AC-07,
+2305,Remote Access - VPN (Virtual Private Network),L1 L2 L3,~PR.DS-02,PR.AC-06,
+2306,Remote access sessions,L1 L2 L3,,,
+2307,Managed access control points,L1 L2 L3,,,
+2308,Stored data,L2 L3,PR.DS-01,PR.DS-01;PR.DS-05;PR.DS-06;PR.PT-02,B3.c
+2309,Mobile data,L2 L3,PR.DS-01,PR.DS-01;PR.DS-05;PR.DS-06;PR.PT-02,B3.d
+2310,Removable media,L1 L2 L3,~ID.AM-01;~ID.AM-08;~PR.DS-01,ID.AM-01;PR.DS-03;PR.IP-02;PR.MA-01;PR.MA-02;PR.IP-06;PR.DS;PR.DS-01;PR.DS-05;PR.DS-06;PR.PT-02,
+2311,Authorised working locations,L1 L2 L3,,,
+2312,Security at alternate working locations,L1 L2 L3,,,
+2313,Media/equipment sanitisation,L2 L3,,,B3.e
+2314,Ensure UK GDPR compliance,L0 L1 L2 L3,GV.OC-03,ID.GV-03,
+2315,Email authentication methods,L1 L2 L3,,,
+2316,Personal and/or Personally Identifiable Information (PII) processing/transparency - control flow,L1 L2 L3,GV.OC-03;ID.AM-08,ID.GV-03;PR.DS-03;PR.IP-02;PR.MA-01;PR.MA-02;PR.IP-06;PR.DS,
+2317,Endpoint encryption,L1 L2 L3,PR.DS-02,PR.DS-02;PR.DS-05,
+2318,Approved cryptographic methods,L1 L2 L3,PR.DS-02,PR.DS-02;PR.DS-05,
+2319,Securely manage cryptographic keys,L1 L2 L3,,,
+2320,Data Loss Prevention (DLP),L2 L3,~ID.AM-03,ID.AM-03;DE.AE-01,
+2321,Publicly accessible data,L1 L2 L3,,,
+2322,Mobile devices/Bring Your Own Device (BYOD),L1 L2 L3,~ID.AM-01,ID.AM-01,
+2323,Secure destruction,L1 L2 L3,ID.AM-08,PR.DS-03;PR.IP-02;PR.MA-01;PR.MA-02;PR.IP-06;PR.DS,
+2400,System security,L1 L2 L3,GV.OC-04;ID.AM-05;PR.PS-01;PR.PS-02;PR.PS-03;PR.PS-04;PR.PS-05;PR.PS-06,ID.BE-04;ID.BE-05;ID.AM-05;PR.IP-01;PR.IP-03;PR.PT-02;PR.PT-03;PR.IP-12;PR.MA-01;PR.MA-02;PR.DS-03;PR.PT-01;PR.IP-02,B4
+2401,Secure configuration,L1 L2 L3,PR.PS-01;PR.PS-06,PR.IP-01;PR.IP-03;PR.PT-02;PR.PT-03;PR.IP-02,B4.b
+2402,Vulnerability management,L1 L2 L3,ID.RA-01;ID.RA-04;ID.RA-05;ID.RA-08,ID.RA-01;PR.IP-12;DE.CM-08;ID.RA-04;ID.RA-05;RS.AN-05,
+2403,Penetration testing,L1 L2 L3,ID.IM-02,ID.SC-05;PR.IP-10;DE.DP-03,
+2404,Change management,L1 L2 L3,~ID.RA-07,PR.IP-03,
+2405,Patch management,L1 L2 L3,,,
+2406,Privacy warning notices - prior to access,L2 L3,,,
+2407,Privacy warning notices - specific handling,L1 L2 L3,,,
+2408,Screen locking/timeouts,L1 L2 L3,PR.PS-01,PR.IP-01;PR.IP-03;PR.PT-02;PR.PT-03,
+2409,Identify allowed programs,L1 L2 L3,~PR.PS-05,,
+2410,Review the list of approved software,L1 L2 L3,,,
+2411,Secured Internet access,L1 L2 L3,~ID.AM-03,ID.AM-03;DE.AE-01,
+2412,Voice over Internet Protocol (VoIP),L1 L2 L3,,,
+2413,Mobile code management,L1 L2 L3,,,
+2414,Communication authenticity protection,L1 L2 L3,,,
+2415,Automatically identify and address misconfigurations and unauthorised components,L3,DE.CM-09,PR.DS-06;PR.DS-08;DE.CM-04;DE.CM-05;DE.CM-07,
+2416,Shared system resources,L2 L3,PR.PS-01,PR.IP-01;PR.IP-03;PR.PT-02;PR.PT-03,
+2417,Authorise remote execution of privileged commands,L1 L2 L3,,,
+2418,Baseline configurations and inventories,L1 L2 L3,PR.PS-01,PR.IP-01;PR.IP-03;PR.PT-02;PR.PT-03,
+2419,Obscure authentication information,L1 L2 L3,,,
+2420,Authentication feedback,L1 L2 L3,,,
+2421,Network Time Protocol (NTP),L1 L2 L3,,,
+2422,Physical and logical access restrictions,L1 L2 L3,PR.AA-05;PR.AA-06,PR.AC-01;PR.AC-03;PR.AC-04;PR.AC-03;PR.PT-04,
+2423,Trusted source repository,L1 L2 L3,ID.AM-01,ID.AM-01,
+2424,Implement audit for stored credentials outside policy,L2 L3,,,
+2425,Use integrity verification tools,L3,DE.CM-01,DE.CM-01;DE.CM-04;DE.CM-05;DE.CM-07,
+2426,Anti-malware capabilities,L1 L2 L3,PR.PS-02,,
+2427,Monitor/protect communications at boundaries,L1 L2 L3,~ID.AM-03,ID.AM-03;DE.SE-01,
+2428,Verify/limit access to external system connections,L1 L2 L3,~ID.AM-03,ID.AM-03;DE.SE-01,
+2429,Verify/limit access from external system connections,L1 L2 L3,~ID.AM-03,ID.AM-03;DE.SE-01,
+2430,External system connection review,L2 L3,~ID.AM-03,ID.AM-03;DE.SE-01,
+2500,Resilient networks and systems,L0 L1 L2 L3,PR.IR-03,PR.PT-05,B5
+2501,Design for resilience,L1 L2 L3,PR.IR-03,PR.PT-05,B5.b
+2502,Resilience preparation,L1,PR.IR-03,PR.PT-05,B5.a
+2503,Resilience preparation with testing,L2 L3,PR.IR-03;ID.IM-02;ID.IM-03;ID.IM-04,PR.PT-05;ID.SC-05;PR.IP-10;DE.DP-03;PR.IP-10;DE.DP-03;PR.IP-07;PR.IP-08;RS.IM-01;RS.IM-02;RC.IM-01;RC.IM-02;PR.IP-09,B5.a
+2504,Backups,L1,PR.DS-11,PR.IP-04,B5.c
+2505,Resilient backups,L2 L3,PR.DS-11;ID.IM-01;ID.IM-02;ID.IM-03,PR.IP-04;ID.SC-05;PR.IP-10;DE.DP-03;PR.IP-07;PR.IP-08;DE.DP-05;RS.IM-01;RS.IM-02;RC.IM-01;RC.IM-02,B5.c
+2506,Physical transport of backups,L2 L3,~PR.DS-01;~PR.DS-11,PR.DS-01;PR.DS-05;PR.DS-06;PR.PT-02;PR.IP-04,
+2507,Deny traffic by default at interfaces,L1 L2 L3,~ID.AM-03,ID.AM-03;DE.SE-01,
+2508,Separate public and internal subnetworks,L1 L2 L3,,,
+2509,Managed email filtering,L1 L2 L3,,,
+2510,Diagnostic programmes,L1 L2 L3,,,
+2511,Maintenance activities,L1 L2 L3,,,
+2512,MFA for remote maintenance activities,L1 L2 L3,,,
+2513,Maintenance personnel supervision,L1 L2 L3,,,
+2600,Staff awareness and training,L1 L2 L3,PR.AT-01;PR.AT-02,PR.AT-01;PR.AT-03;RS.CO-01;PR.AT-02;PR.AT-03;PR.AT-04;PR.AT-05,B6
+2601,Cyber security culture,L2 L3,GV.RR-01,,B6.a
+2602,Cyber security training,L2 L3,PR.AT-01;PR.AT-02,PR.AT-01;PR.AT-03;RS.CO-01;PR.AT-02;PR.AT-03;PR.AT-04;PR.AT-05,B6.b
+2603,Staff risk awareness,L1 L2 L3,PR.AT-02,PR.AT-02;PR.AT-03;PR.AT-04;PR.AT-05,
+2604,Acceptable Use Policy,L1 L2 L3,,,
+2605,Annual threat focused training feedback,L2 L3,PR.AT-02,PR.AT-02;PR.AT-03;PR.AT-04;PR.AT-05,
+2700,Personnel pre-employment checks,L1 L2 L3,GV.RR-04,PR.IP-11,
+2701,Personnel security vetting*,L1 L2 L3,GV.RR-04,PR.IP-11,
+2702,"Joiners, movers and leavers",L1 L2 L3,PR.AA-01,PR.AC-01,
+2703,Whistleblowing,L1 L2 L3,,,B6.a
+2704,Environmental controls,L1 L2 L3,PR.IR-02;PR.IR-03,PR.IR-02;PR.IR-03,
+3100,Security monitoring,L1 L2 L3,ID.IM-01;ID.IM-03;DE.CM-01;DE.CM-04;DE.CM-06,PR.IP-07;PR.IP-08;DE.DP-05;RS.IM-01;RS.IM-02;RC.IM-01;RC.IM-02;DE.CM-01;DE.CM-04;DE.CM-05;DE.CM-07;DE.CM-06,C1
+3101,Monitor security controls,L1 L2,DE.CM-01;DE.CM-04;DE.CM-06;DE.CM-09,DE.CM-01;DE.CM-04;DE.CM-05;DE.CM-07;DE.CM-06;PR.DS-06;PR.DS-08;DE.CM-04;DE.CM-05;DE.CM-07,
+3102,Continuously monitor security controls,L3,DE.CM-01;DE.CM-04;DE.CM-06;DE.CM-09,DE.CM-01;DE.CM-04;DE.CM-05;DE.CM-07;DE.CM-06;PR.DS-06;PR.DS-08;DE.CM-04;DE.CM-05;DE.CM-07,
+3103,Securing logs,L2 L3,,,C1.b
+3104,Security event triage,L2 L3,DE.AE-02;DE.AE-03;DE.AE-04;DE.AE-06,DE.AE-02;DE.AE-03;DE.AE-04;DE.DP-04,C1.c
+3105,Identifying security incidents,L2 L3,DE.AE-03;DE.AE-07,DE.AE-03,C1.d
+3106,Monitoring tools and skills,L2 L3,GV.RR-03;PR.AT-02,ID.RM-01;PR.AT-01;PR.AT-03;RS.CO-01,C1.e
+3107,"Create, retain and correlate audit logs",L1 L2 L3,~PR.PS-04,PR.PT-01,
+3108,Audit reduction and report generation,L1 L2 L3,,,
+3109,Integration of records with incident management,L1 L2 L3,DE.AE-02;DE.AE-08,DE.AE-02;DE.AE-05,
+3110,Monitor alerts/advisories and take action,L2 L3,RS.MA-01,RS.RP-01;RS.CO-04,
+3200,Proactive security event discovery,L1 L2 L3,DE.AE-01,DE.AE;DE.DP-02,C2
+3201,System abnormalities for attack detection,L1 L2 L3,,,C2.a
+3202,Proactive attack discovery,L2 L3,DE.CM-01,DE.CM-01;DE.CM-04;DE.CM-05;DE.CM-07,C2.b
+3203,Use indicators of compromise from alerts,L1 L2 L3,DE.AE-08,DE.AE-05,
+3204,Presence of unauthorised system components,L1 L2 L3,DE.CM-01,DE.CM-01;DE.CM-04;DE.CM-05;DE.CM-07,
+4100,Response and recovery planning,L1 L2 L3,GV.PO-01;GV.PO-02;ID.IM-04,ID.GV-01;PR.IP-09;RS.IM-01;RC.IM-01;PR.IP-10,D1
+4101,Response plan,L2 L3,GV.PO-01;GV.PO-02,ID.GV-01,D1.a
+4102,Response and recovery capability,L2 L3,DE.AE-08,DE.AE-05,D1.b
+4103,Testing and exercising,L2 L3,ID.IM-01;ID.IM-02;ID.IM-03;ID.IM-04,ID.SC-05;PR.IP-10;DE.DP-03;PR.IP-07;PR.IP-08;DE.DP-05;RS.IM-01;RS.IM-02;RC.IM-01;RC.IM-02;PR.IP-09;RS.IM-01;PR.IP-10,D1.c
+4104,Incident handling capability,L1 L2 L3,GV.RR-02;GV.RR-03,DE.DP-01;ID.RM-01,
+4105,Exfiltration tests,L2 L3,ID.IM-01;ID.IM-02;ID.IM-03,ID.AM-01;ID.AM-02;ID.AM-03;DE.AE-01,
+4106,Attempted unauthorised connections from staff,L1 L2 L3,DE.CM-03,DE.CM-03;DE.CM-07,
+4200,Lessons learned,L1 L2 L3,ID.IM-01;ID.IM-03;ID.IM-04,ID.AM-01;ID.AM-02;ID.AM-03;DE.AE-01,D2
+4201,Business Continuity Risk Assessments,L2 L3,~GV.OV-03,ID.GV-03,
+4202,Operation resilience for equipment,L3,PR.IR-02;PR.IR-03;PR.IR-04,PR.IP-05;PR.DS-04,

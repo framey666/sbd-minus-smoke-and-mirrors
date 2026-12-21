@@ -16,7 +16,7 @@ Defence runs on acronyms, and security runs on more of them. Here's every one th
 | BC/DR | Business continuity and disaster recovery: how the capability keeps going, or gets going again, after something bad happens | Chapters 4, 6 |
 | CADMID/T | The MOD equipment lifecycle: Concept, Assessment, Demonstration, Manufacture, In-service, Disposal (T for Termination, in the IT variant) | Introduction, Chapter 7 |
 | CAAT | Cyber Activity and Assurance Tracker: MOD's tool for recording Secure by Design activity and maturity scores. It records what you say; it doesn't check it | Chapters 1, 6, 7, 8 |
-| CAF | NCSC's Cyber Assessment Framework: outcomes judged achieved, partially achieved or not achieved | Chapters 7, 8 |
+| CAF | NCSC's Cyber Assessment Framework: outcomes judged achieved, partially achieved or not achieved | Chapters 7, 8, Appendix B |
 | Capability | The thing being delivered: a system, a service, a piece of equipment, or all three | Throughout |
 | CESG | The information assurance arm of GCHQ, which wrote IS1 and IS2. Became part of NCSC in October 2016 | Introduction |
 | CHECK | NCSC's scheme for approved penetration testing companies. MOD ITHCs use CHECK providers or specialist military units | Chapter 6 |

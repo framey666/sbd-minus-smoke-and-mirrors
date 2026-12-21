@@ -6,11 +6,11 @@ One list of tests, looked at three ways. That's what *map once, comply many* mea
 
 Each lens below also comes as a plain list you can open in Excel, in the `lens/output` folder. Filter it, sort it, paste it into your own tracker. You don't need to run anything to use them.
 
-**Download the lists:** [tests-by-csf-2.0.csv](../files/lens-output/tests-by-csf-2.0.csv), [tests-by-csf-1.1.csv](../files/lens-output/tests-by-csf-1.1.csv), [05-138-controls-and-tests.csv](../files/lens-output/05-138-controls-and-tests.csv), [csf-2.0-outcomes-without-a-test.csv](../files/lens-output/csf-2.0-outcomes-without-a-test.csv), [tests-without-a-05-138-link.csv](../files/lens-output/tests-without-a-05-138-link.csv). Or [everything in one zip](../files/sbd-minus-smoke-and-mirrors-files.zip). More on what's what in [Get the files](../get-the-files.md).
+**Download the lists:** [tests-by-csf-2.0.csv](../files/lens-output/tests-by-csf-2.0.csv), [tests-by-csf-1.1.csv](../files/lens-output/tests-by-csf-1.1.csv), [tests-by-caf-3.1.csv](../files/lens-output/tests-by-caf-3.1.csv), [05-138-controls-and-tests.csv](../files/lens-output/05-138-controls-and-tests.csv), [csf-2.0-outcomes-without-a-test.csv](../files/lens-output/csf-2.0-outcomes-without-a-test.csv), [tests-without-a-05-138-link.csv](../files/lens-output/tests-without-a-05-138-link.csv). Or [everything in one zip](../files/sbd-minus-smoke-and-mirrors-files.zip). More on what's what in [Get the files](../get-the-files.md).
 
 | Lens | Question it answers | Most useful for |
 |---|---|---|
-| 1. CSF outcomes | Which tests tell me what evidence to look for when scoring CAAT? | DTSLs |
+| 1. CSF outcomes | Which tests tell me what evidence to look for when scoring CAAT? And if I report against CAF, where do I start? | DTSLs |
 | 2. 05-138 levels | Which of my contracted controls line up with the tests? | Suppliers |
 | 3. Gaps | What isn't covered, and is that on purpose? | Everyone |
 | 4. One capability | For my risks and controls: what's my CAAT target, what can my supplier reuse, and what does my SRO need to decide? | Everyone; see [worked example 2](worked-example-lenses.md) |
@@ -111,6 +111,66 @@ Not every outcome needs a capability-level test. Some are organisational and inh
 
 The CSF 1.1 version is in `lens/output/tests-by-csf-1.1.csv`.
 
+### CAF v3.1, by way of 05-138
+
+Use this if your organisation also reports against NCSC's Cyber Assessment Framework. IDs only; read the CAF itself for what each one asks.
+
+These links are looser than the CSF ones, so handle with care. The book's tests aren't mapped to CAF directly. MOD's published mapping ties 05-138 controls to both CAF and CSF, so the lens follows the chain: CAF ID, to 05-138 control, to CSF 2.0 outcome, to test. Every link in a chain adds slack. Treat a row as "start looking here", never as "CAF outcome achieved".
+
+| CAF v3.1 | 05-138 controls | Tests to start from |
+|---|---|---|
+| A1 | 1100 | T2.01 |
+| A1.a | 1101 | T1.03, T3.06, T6.08 |
+| A1.b | 1102 | T2.01, T2.02, T4.01, T7.01 |
+| A1.c | 1103 | T1.03, T3.06, T6.08 |
+| A2 | 1200 | T2.06, T3.02, T3.03, T3.04, T3.05, T3.06, T4.01, T6.02, T6.03, T6.08, T7.04, T7.06 |
+| A2.a | 1201 | T2.06, T3.02, T3.03, T3.04, T3.05, T3.06, T4.01, T6.02, T6.03, T6.08, T7.04, T7.06 |
+| A2.b | 1205 | T6.01, T7.07, T7.08, T7.09 |
+| A3.a | 1300 | T1.06, T1.07, T4.10, T7.03, T7.12 |
+| A4.a | 1400 | T4.02, T4.10, T5.01, T5.02, T5.03, T5.04, T5.05, T5.08, T5.09, T5.10 |
+| B1.a | 2100 | T2.01, T4.08 |
+| B1.b | 2101 | T2.01 |
+| B2 | 2200 | T4.03 |
+| B2.b | 2202 | T4.03 |
+| B2.c | 2203 | T4.03 |
+| B2.d | 2208 | T4.03 |
+| B3 | 2300 | T4.04 |
+| B3.a | 2301 | T1.07 |
+| B3.b | 2302 | T4.04 |
+| B3.c | 2308 | T4.04 |
+| B3.d | 2309 | T4.04 |
+| B3.e | 2313 | None |
+| B4 | 2400 | T1.01, T3.01, T4.05, T4.07, T4.09, T7.04 |
+| B4.b | 2401 | T4.05, T4.09 |
+| B5 | 2500 | T4.08 |
+| B5.a | 2502, 2503 | T2.07, T4.08, T6.01, T6.02, T6.04, T6.05, T6.07, T6.10, T7.07, T7.10 |
+| B5.b | 2501 | T4.08 |
+| B5.c | 2504, 2505 | T2.07, T4.08, T6.01, T6.02, T6.04, T6.05, T6.06, T6.11, T7.07, T7.10 |
+| B6 | 2600 | T2.05, T7.11 |
+| B6.a | 2601, 2703 | T1.03, T3.06, T6.08 |
+| B6.b | 2602 | T2.05, T7.11 |
+| C1 | 3100 | T4.07, T6.11, T7.07, T7.10 |
+| C1.b | 3103 | None |
+| C1.c | 3104 | T6.05, T7.02 |
+| C1.d | 3105 | None |
+| C1.e | 3106 | T2.02, T2.04, T2.05 |
+| C2 | 3200 | None |
+| C2.a | 3201 | None |
+| C2.b | 3202 | T4.07 |
+| D1 | 4100 | T2.01, T6.07, T6.10 |
+| D1.a | 4101 | T2.01 |
+| D1.b | 4102 | None |
+| D1.c | 4103 | T2.07, T6.01, T6.02, T6.04, T6.05, T6.07, T6.10, T6.11, T7.07, T7.10 |
+| D2 | 4200 | T6.07, T6.10, T6.11, T7.07, T7.10 |
+
+Three things to know before you rely on it:
+
+- **It's CAF v3.1, not the current v4.0.** That's the version MOD mapped. NCSC added and moved outcomes in v4.0 (August 2025), and some IDs now mean something else: v3.1's A2.b is v4.0's A2.c, and C2.a was replaced. Don't paste these IDs into a v4.0 return without checking each one.
+- **MOD's caveat applies.** 05-138 is about a supplier's whole organisation, and MOD says not to assume that meeting a mapped standard fully satisfies a 05-138 control. The same caution applies in the other direction.
+- **It has holes.** A row without a letter (B4, say) is one MOD mapped to the whole principle. 7 of the 39 outcomes have no 05-138 control of their own: B2.a, B4.a, B4.c, B4.d, C1.a, D2.a, D2.b. Look at the principle's row for those. Where the last column says None, the chain breaks in one of two places: MOD's mapping gives the control no valid CSF 2.0 outcome (B3.e, C1.b, C2, C2.a), or it does but the book has no test for that outcome (C1.d, D1.b).
+
+The full list, with the CSF outcomes in the middle of each chain, is in `lens/output/tests-by-caf-3.1.csv`.
+
 ## Lens 2: Def Stan 05-138, level by level
 
 Use this if you're a supplier. Find your contracted level, and see how far the book's tests line up with the controls you're already working to. Where they line up, the same evidence can serve both your 05-138 obligations and your customer's Secure by Design questions. Answer once, reuse often.
@@ -210,6 +270,6 @@ These tests point at CSF outcomes that MOD's 05-138 mapping doesn't reach. A sup
 
 ## Where these come from
 
-Everything on this page is produced from two plain lists in the `data` folder: the book's tests and the 05-138 control IDs from MOD's published Issue 4 mapping. If you change the tests, the lenses can be rebuilt to match. How to do that, and why you probably don't need to, is in the book's README.
+Everything on this page is produced from two plain lists in the `data` folder: the book's tests, and the 05-138 control IDs with their CSF and CAF links from MOD's published Issue 4 mapping. If you change the tests, the lenses can be rebuilt to match. How to do that, and why you probably don't need to, is in the book's README.
 
-Lists written: `lens/output/tests-by-csf-2.0.csv`, `lens/output/tests-by-csf-1.1.csv`, `lens/output/05-138-controls-and-tests.csv`, `lens/output/csf-2.0-outcomes-without-a-test.csv`, `lens/output/tests-without-a-05-138-link.csv`.
+Lists written: `lens/output/tests-by-csf-2.0.csv`, `lens/output/tests-by-csf-1.1.csv`, `lens/output/tests-by-caf-3.1.csv`, `lens/output/05-138-controls-and-tests.csv`, `lens/output/csf-2.0-outcomes-without-a-test.csv`, `lens/output/tests-without-a-05-138-link.csv`.

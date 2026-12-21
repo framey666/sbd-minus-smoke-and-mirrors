@@ -786,3 +786,9 @@
   font-size: 1.02rem;
   line-height: 1.45;
 }
+
+/* Tables with eight or more columns (Lens 4's CAAT view): drop the theme's
+   minimum column width, so the last column isn't pushed off a laptop screen. */
+.md-typeset table:not([class]):has(th:nth-child(8)) th { min-width: 0; }
+.md-typeset table:not([class]):has(th:nth-child(8)) :is(th, td) { padding-left: .5rem; padding-right: .5rem; }
+.md-typeset table:not([class]):has(th:nth-child(8)) td:first-child { white-space: nowrap; }
