@@ -2,7 +2,7 @@
 
 # Worked example 1: threat modelling a maintenance tracker
 
-> **Notional example.** SPANNER, its supplier, its users, its threat actors and its risks are all invented. The system is deliberately ordinary, so the method shows through, but no real MOD system, supplier or threat assessment sits behind it. The technique IDs come from the public MITRE ATT&CK knowledge base. **Draft for author review.**
+> **Notional example.** SPANNER, its supplier, its users, its threat actors and its risks are all invented. The system is deliberately ordinary, so the method shows through, but no real MOD system, supplier or threat assessment sits behind it. The technique IDs come from the public MITRE ATT&CK knowledge base.
 
 The trebuchet, the drone and the goat are good for making a point. They're less good for showing a full threat model end to end, because nobody has ever had to secure a telepathic witch.
 

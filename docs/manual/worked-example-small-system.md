@@ -2,7 +2,7 @@
 
 # Worked example 3: a small system, all seven steps
 
-> **Notional example.** The regiment, the goat, the gateway, the streaming service, the satellite provider, every risk and every score on this page are invented. No real regiment, mascot or supplier sits behind any of it. The control mechanics are real; the brass band is optional. **Draft for author review.**
+> **Notional example.** The regiment, the goat, the gateway, the streaming service, the satellite provider, every risk and every score on this page are invented. No real regiment, mascot or supplier sits behind any of it. The control mechanics are real; the brass band is optional.
 
 Most of this book follows a trebuchet, because big programmes show every moving part. The trouble is that big programmes also teach small teams the wrong lesson. Somebody with a single gateway, a two-person team and a Thursday afternoon reads about the trebuchet's forty-row control set, and concludes either that they need forty rows too, or that Secure by Design isn't for the likes of them.
 
