@@ -59,6 +59,7 @@ nav:
       - "6. Assure, verify, test": manual/06-assure-verify-test.md
       - "7. Through-life": manual/07-through-life.md
   - "8. Measuring it": manual/08-measuring-it.md
+  - The artefact map: manual/artefact-map.md
   - The legacy lane: manual/legacy-lane.md
   - Worked examples:
       - "1. Threat model: maintenance tracker": manual/worked-example-threat-model.md

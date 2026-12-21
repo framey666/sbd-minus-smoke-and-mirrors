@@ -124,6 +124,31 @@ Two things follow from the public wording. The second line chooses which project
 
 The practical point is the same whichever line you're in: the first line's evidence has to be good enough that a spot check finds it in order. If the second line has to redo the assessment, the first line didn't do it.
 
+## Ask for the attack question
+
+When assurance arrives as a checklist, people answer the checklist. That's not cynicism, it's sensible behaviour under a deadline: if the measure of success is a list of questions with yes or no answers, the efficient thing is to find the smallest set of yeses that clears it. The question everyone ends up quietly asking is "what's the least that will satisfy the assessor?", and the answer is usually a document.
+
+Turn it round. For each top risk, agree an *attack question* with whoever will assess you, and do it early, at step 2 when the assurance and test plan is written, not at the gate. An attack question names the bad outcome and asks what stops it. You can't answer it with a policy, only with evidence.
+
+| Checklist question | Attack question |
+|---|---|
+| Are messages on the radio link authenticated? | Can someone get a firing solution accepted that the battery commander didn't send? |
+| Is multi-factor authentication enabled for administrators? | Someone has one administrator's password and phone. What can they do next, and who notices? |
+| Is there a patching policy? | A serious flaw is published today in a component you use. When do you know you're exposed, and when is it fixed? |
+| Is logging enabled? | Someone tried to tamper with the firmware last Tuesday. Show me how you know. |
+| Are backups taken? | The update service is gone tomorrow. How long until the batteries can fire, and when did you last prove that? |
+
+The trebuchet shows why it matters. The checklist question in the first row got a yes at integration, with a passing test. The attack question is what the ITHC scope asked, which is how the replay attack ([F1, in Trebuchet corner below](#trebuchet-corner)) was found. Authentication without freshness answers the checklist and loses to the attacker.
+
+The attack question helps every party:
+
+- **The delivery team** knows what evidence is wanted before building it, so nothing is written twice.
+- **The supplier** gets a definition of done that can be shown, not argued about.
+- **The assessor** spends their time on the routes that matter, and can say "this route is closed" with a straight face.
+- **The SRO** gets an answer in their own terms: can the bad thing happen, and how sure are we?
+
+If an assessor only has a checklist, ask them what would convince them each top risk is under control, and offer the attack question as the format. Most assessors would much rather assess the real thing. They're often handed the checklist for the same reason you are: it's what the process had to hand.
+
 ## CAAT scores come from evidence
 
 Step 6 is where CAAT scores should change, because this is where evidence appears. Score each control from what the tests showed, not from what the design intended. A control with no evidence can't sensibly score above 1, however good the design. Chapter 8 sets out a full scoring rubric. For now, the rule is simple: if you couldn't show the tester's report or the test record to a stranger, don't claim the score.
@@ -248,6 +273,7 @@ Eavesdropping couldn't be tested convincingly with the people available. That re
 
 - Was each control verified in the design before it was built?
 - Does every control have a pass or fail test result against its statement?
+- Does each top risk have an attack question, agreed with the assessor before the evidence was gathered?
 - Was the ITHC scoped from the threat model, with objectives traced to named risks?
 - Is every finding in the risk register, with an owner and a decision, and no separate remediation spreadsheet?
 - Is every fix that matters retested, with evidence?
