@@ -16,7 +16,7 @@ ISO/IEC standards are referred to by clause or control ID only. Their text is co
 | MOD, *JSP 440*, Leaflet 5C (Secure by Design), via digital.mod.uk | The policy that mandates Secure by Design in MOD |
 | MOD, *Secure by Design* guidance pages, digital.mod.uk: *What is Secure by Design*, *Who needs to do this*, *Capability registration*, *Assess your risk*, *CAAT maturity assessments* | Registration, CAAT, assessment frequency, evidence and the SRO's statement of assurance |
 | MOD, *Def Stan 05-138 Cyber Security for Defence Suppliers*, Issue 4, May 2024 | Supplier control levels 0 to 3 |
-| MOD, *Def Stan 05-138 Issue 4 Mapping v1*, GOV.UK | The CSF links behind the 05-138 column in Appendix A and Lens 2 in Appendix B |
+| MOD, *Def Stan 05-138 Issue 4 Mapping v1*, GOV.UK | The CSF links behind the 05-138 column in Appendix A and Lens 2 in Appendix B, and the CAF v3.1 links in Lenses 1 and 4 |
 | MOD, *MOD works with industry to ensure supply chain is cyber secure*, press release, 9 December 2026, GOV.UK | Defence Cyber Certification, Chapter 5 |
 | MOD, *CyDR Defence Industry Cyber Security Assurance and Risk Balance Case processes*, GOV.UK, updated June 2024 | SbD launch date (28 July 2023), the end of accreditation, CyDR's second line assessments, the CySAAS name, Chapter 6 |
 | Defence Digital, *Secure by Design: a new way to manage cyber risk in capabilities*, blog, 30 May 2023 | The end of accreditation and the new second line assurance function, Introduction and Chapter 6 |
@@ -39,7 +39,7 @@ ISO/IEC standards are referred to by clause or control ID only. Their text is co
 |---|---|
 | NCSC, *Cloud Security Principles*, ncsc.gov.uk | The 14-principle shared responsibility table, Chapters 1, 2, 4 and 5 |
 | NCSC, *Supply chain security guidance* (12 principles), ncsc.gov.uk | Supplier assurance, Chapter 5 |
-| NCSC, *Cyber Assessment Framework*, ncsc.gov.uk | Achieved / partly achieved / not achieved, and objectives C and D, Chapters 7 and 8 |
+| NCSC, *Cyber Assessment Framework*, ncsc.gov.uk | Achieved / partly achieved / not achieved, and objectives C and D, Chapters 7 and 8. The lenses use v3.1 IDs (April 2022), because MOD's mapping does; the current version is v4.0 (August 2025) |
 | NCSC, *CHECK* penetration testing scheme, ncsc.gov.uk | ITHC providers, Chapter 6 |
 | NCSC, *Cyber Essentials*, ncsc.gov.uk (delivered by IASME) | The supplier baseline, Chapter 5 |
 | NCSC, *Risk management: component-driven risk management methods*, ncsc.gov.uk | IS1 and IS2 formally deprecated, Introduction |

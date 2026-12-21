@@ -61,6 +61,18 @@ CSF_1_1 = set(
     + _ids("RC.RP", [1]) + _ids("RC.IM", _span(1, 2)) + _ids("RC.CO", _span(1, 3))
 )
 
+# Every contributing outcome ID in NCSC CAF v3.1 (39 of them), by principle.
+# v3.1 because that's the version MOD's 05-138 mapping uses. Don't read these
+# as v4.0 IDs: v4.0 moved some of them (v3.1's A2.b is v4.0's A2.c).
+CAF_3_1 = {
+    "A1": "abc", "A2": "ab", "A3": "a", "A4": "a",
+    "B1": "ab", "B2": "abcd", "B3": "abcde", "B4": "abcd", "B5": "abc", "B6": "ab",
+    "C1": "abcde", "C2": "ab",
+    "D1": "abc", "D2": "ab",
+}
+CAF_3_1_OUTCOMES = ["%s.%s" % (p, x) for p in CAF_3_1 for x in CAF_3_1[p]]
+CAF_3_1_IDS = set(CAF_3_1) | set(CAF_3_1_OUTCOMES)
+
 FUNCTIONS = {
     "GV": "Govern", "ID": "Identify", "PR": "Protect",
     "DE": "Detect", "RS": "Respond", "RC": "Recover",
@@ -132,6 +144,21 @@ def control_links(control):
         if i in CSF_2_0:
             (partial if raw.startswith("~") else full).add(i)
     return full, partial
+
+
+def caf_by_outcome(controls):
+    """Map each CSF 2.0 ID to the CAF v3.1 IDs that share a 05-138 control.
+
+    Nobody publishes this link directly. It's worked out: MOD maps a 05-138
+    control to a CSF outcome and to a CAF ID, so the two are related. Only
+    MOD's full CSF links are followed, not the partial ones.
+    """
+    index = {}
+    for c in controls:
+        full, _ = control_links(c)
+        for i in full:
+            index.setdefault(i, set()).update(split(c["caf_3_1"]))
+    return {i: sorted(ids) for i, ids in index.items() if ids}
 
 
 def tests_by_outcome(tests):

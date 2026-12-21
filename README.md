@@ -10,7 +10,7 @@ A no-nonsense field manual for UK Secure by Design, written for Delivery Team Se
 
 - A plain-English walk through the MOD SbD lifecycle, mapped to CADMID/T and the Cabinet Office principles
 - Worked, clearly fictional example artefacts, starting with threat assessments and risk registers
-- Simple Python "lenses" that pivot one canonical control set across NCSC CAF, NIST CSF, SP 800-53, 800-171 and more
+- Simple Python "lenses" that look at one set of evidence tests through NIST CSF, Def Stan 05-138 and NCSC CAF
 
 ## The rules of the house
 

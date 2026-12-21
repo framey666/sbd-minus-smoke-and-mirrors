@@ -6,7 +6,8 @@ files. It answers three questions:
 
     CAAT view      For each CSF outcome I'll score: what's the target, set
                    from risk? What does the weakest control score? Which
-                   book tests say what evidence to look for?
+                   book tests say what evidence to look for? Which CAF
+                   v3.1 IDs are related, by way of 05-138?
     Supplier view  For each control the supplier delivers: which Def Stan
                    05-138 controls at their contracted level point at the
                    same outcome, so their existing evidence can be reused?
@@ -36,8 +37,8 @@ else. To use it on your own capability, copy those two files, rename them
 import os
 import sys
 
-from sbd_data import (CSF_2_0, DATA, LEVELS, by_id, control_links, load,
-                      read_csv, split, tests_by_outcome, write_csv)
+from sbd_data import (CSF_2_0, DATA, LEVELS, by_id, caf_by_outcome,
+                      control_links, load, read_csv, split, tests_by_outcome, write_csv)
 
 EXAMPLES = os.path.join(DATA, "examples")
 WHO = ("MOD", "Supplier", "Shared")
@@ -118,9 +119,10 @@ def status(score, due_now, target):
     return "Short now"
 
 
-def caat_view(controls, tests):
+def caat_view(controls, tests, ds138):
     """One row per CSF outcome: target from risk, weakest-link score, tests."""
     index = tests_by_outcome(tests)
+    caf = caf_by_outcome(ds138)
     outcomes = {}
     for c in controls:
         for o in split(c["csf_2_0"]):
@@ -143,6 +145,7 @@ def caat_view(controls, tests):
             "risks": risks,
             "controls": [c["control"] for c in mine],
             "tests": index.get(o, []),
+            "caf": caf.get(o, []),
         })
     return rows
 
@@ -200,7 +203,7 @@ def run(name, level, tests, ds138):
     if problems:
         return None, problems
     _targets(risks, controls)
-    caat = caat_view(controls, tests)
+    caat = caat_view(controls, tests, ds138)
     supp = supplier_view(controls, ds138, level)
     sro = sro_view(risks, controls)
 
@@ -208,10 +211,10 @@ def run(name, level, tests, ds138):
         write_csv(name + "-caat-view.csv",
                   ["outcome", "target", "target_set_by", "due_by_service",
                    "score_weakest_link", "weakest_control", "status", "risks",
-                   "controls", "book_tests"],
+                   "controls", "book_tests", "related_caf_3_1"],
                   [[x["outcome"], x["target"], x["set_by"], x["due_now"], x["score"],
                     x["weakest"], x["status"], "; ".join(x["risks"]), "; ".join(x["controls"]),
-                    "; ".join(x["tests"])] for x in caat]),
+                    "; ".join(x["tests"]), "; ".join(x["caf"])] for x in caat]),
         write_csv(name + "-supplier-view.csv",
                   ["control", "delivered_by", "control_text", "csf_2_0", "level",
                    "status", "linked_05_138", "partly_linked_05_138"],
@@ -231,13 +234,13 @@ def run(name, level, tests, ds138):
     md = {}
 
     lines = ["| Outcome | Target (set by) | Due by service | Score (weakest control) "
-             "| Status | Risks | Book tests |",
-             "|---|---|---|---|---|---|---|"]
+             "| Status | Risks | Book tests | Related CAF v3.1 |",
+             "|---|---|---|---|---|---|---|---|"]
     for x in caat:
-        lines.append("| %s | %d (%s) | %d | %d (%s) | %s | %s | %s |" % (
+        lines.append("| %s | %d (%s) | %d | %d (%s) | %s | %s | %s | %s |" % (
             x["outcome"], x["target"], x["set_by"], x["due_now"], x["score"],
             x["weakest"], x["status"], ", ".join(x["risks"]),
-            ", ".join(x["tests"]) or "**none**"))
+            ", ".join(x["tests"]) or "**none**", ", ".join(x["caf"]) or "-"))
     lines.append("")
     short = [x for x in caat if x["status"] == "Short now"]
     track = [x for x in caat if x["status"] == "On track"]

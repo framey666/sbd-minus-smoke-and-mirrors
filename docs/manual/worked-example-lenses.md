@@ -2,7 +2,7 @@
 
 # Worked example 2: running the lenses over SPANNER
 
-> **Notional example.** SPANNER, Sprocket & Daughters Ltd, the scores, the evidence and every decision below are invented. The 05-138 control numbers and names come from MOD's published Issue 4 mapping, and the CSF IDs from NIST's public framework.
+> **Notional example.** SPANNER, Sprocket & Daughters Ltd, the scores, the evidence and every decision below are invented. The 05-138 control numbers and names come from MOD's published Issue 4 mapping, the CSF IDs from NIST's public framework, and the CAF v3.1 IDs from the same MOD mapping.
 
 [Worked example 1](worked-example-threat-model.md) ended with six risks, R1 to R6, and a list of candidate controls with CSF 2.0 IDs next to them. Good. Now three people want three different things from that list, all by Thursday:
 
@@ -119,26 +119,26 @@ What the SRO didn't get: a spider diagram, or an average. The average control sc
 CAAT asks for scores against CSF outcomes, not against your controls. Several SPANNER controls point at the same outcome, so the lens rolls them up: the target is the highest target among them, and the score is the *lowest* score among them. Weakest link, not average (Chapter 8, rule 3).
 
 <!-- begin: caat -->
-| Outcome | Target (set by) | Due by service | Score (weakest control) | Status | Risks | Book tests |
-|---|---|---|---|---|---|---|
-| DE.CM-01 | 4 (R3) | 2 | 1 (C15) | Short now | R3 | T4.07 |
-| DE.CM-03 | 3 (R1) | 2 | 0 (C05) | Short now | R1 | **none** |
-| DE.CM-06 | 3 (R2) | 2 | 0 (C10) | Short now | R2 | **none** |
-| DE.CM-09 | 4 (R3) | 2 | 0 (C19) | Short now | R3, R4 | T4.07, T7.08 |
-| GV.SC-05 | 3 (R2) | 2 | 2 (C06) | On track | R2, R5 | T5.02 |
-| GV.SC-07 | 3 (R5) | 2 | 2 (C22) | On track | R5 | T4.02, T4.10, T5.04, T5.05 |
-| ID.AM-07 | 2 (R4) | 2 | 1 (C16) | Short now | R4 | T1.07 |
-| PR.AA-01 | 4 (R3) | 2 | 2 (C01) | On track | R1, R3 | T4.03 |
-| PR.AA-03 | 3 (R1) | 2 | 2 (C01) | On track | R1, R2 | T4.03 |
-| PR.AA-05 | 4 (R3) | 2 | 1 (C02) | Short now | R1, R2, R3, R4 | T4.03 |
-| PR.DS-01 | 3 (R1) | 2 | 1 (C04) | Short now | R1, R4, R6 | T4.04 |
-| PR.DS-11 | 3 (R2) | 2 | 2 (C09) | On track | R2 | T4.08, T6.06 |
-| PR.IR-01 | 4 (R3) | 2 | 1 (C11) | Short now | R3 | T4.06 |
-| PR.PS-01 | 2 (R6) | 2 | 3 (C23) | At target | R6 | T4.05 |
-| PR.PS-02 | 3 (R5) | 2 | 2 (C21) | On track | R5 | T7.04 |
-| PR.PS-04 | 3 (R1) | 2 | 0 (C10) | Short now | R1, R2 | T4.07 |
-| PR.PS-06 | 3 (R5) | 2 | 2 (C20) | On track | R5 | T4.09 |
-| RC.RP-03 | 3 (R2) | 2 | 2 (C09) | On track | R2 | T6.06 |
+| Outcome | Target (set by) | Due by service | Score (weakest control) | Status | Risks | Book tests | Related CAF v3.1 |
+|---|---|---|---|---|---|---|---|
+| DE.CM-01 | 4 (R3) | 2 | 1 (C15) | Short now | R3 | T4.07 | C1, C2.b |
+| DE.CM-03 | 3 (R1) | 2 | 0 (C05) | Short now | R1 | **none** | - |
+| DE.CM-06 | 3 (R2) | 2 | 0 (C10) | Short now | R2 | **none** | C1 |
+| DE.CM-09 | 4 (R3) | 2 | 0 (C19) | Short now | R3, R4 | T4.07, T7.08 | - |
+| GV.SC-05 | 3 (R2) | 2 | 2 (C06) | On track | R2, R5 | T5.02 | A4.a |
+| GV.SC-07 | 3 (R5) | 2 | 2 (C22) | On track | R5 | T4.02, T4.10, T5.04, T5.05 | A4.a |
+| ID.AM-07 | 2 (R4) | 2 | 1 (C16) | Short now | R4 | T1.07 | A3.a, B3.a |
+| PR.AA-01 | 4 (R3) | 2 | 2 (C01) | On track | R1, R3 | T4.03 | B2, B2.c, B2.d |
+| PR.AA-03 | 3 (R1) | 2 | 2 (C01) | On track | R1, R2 | T4.03 | B2.b, B2.d |
+| PR.AA-05 | 4 (R3) | 2 | 1 (C02) | Short now | R1, R2, R3, R4 | T4.03 | B2, B2.c |
+| PR.DS-01 | 3 (R1) | 2 | 1 (C04) | Short now | R1, R4, R6 | T4.04 | B3, B3.c, B3.d |
+| PR.DS-11 | 3 (R2) | 2 | 2 (C09) | On track | R2 | T4.08, T6.06 | B5.c |
+| PR.IR-01 | 4 (R3) | 2 | 1 (C11) | Short now | R3 | T4.06 | - |
+| PR.PS-01 | 2 (R6) | 2 | 3 (C23) | At target | R6 | T4.05 | B4, B4.b |
+| PR.PS-02 | 3 (R5) | 2 | 2 (C21) | On track | R5 | T7.04 | B4 |
+| PR.PS-04 | 3 (R1) | 2 | 0 (C10) | Short now | R1, R2 | T4.07 | B4 |
+| PR.PS-06 | 3 (R5) | 2 | 2 (C20) | On track | R5 | T4.09 | B4, B4.b |
+| RC.RP-03 | 3 (R2) | 2 | 2 (C09) | On track | R2 | T6.06 | - |
 
 18 outcomes to score: 9 short now, 8 on track, 1 at target. 2 have no book test: DE.CM-03, DE.CM-06.
 <!-- end: caat -->
@@ -204,7 +204,11 @@ Roughly: where the SPANNER control is a general good practice (C07, C09, C13), t
 
 ## What about CAF and 800-53?
 
-You'll notice the lens speaks CSF 2.0 and 05-138, and that's all. Those are what the book's data files carry today. CAF and NIST SP 800-53 aren't in them yet, so this page doesn't pretend otherwise. A made-up mapping is worse than none, because someone will eventually rely on it.
+**CAF is in.** The last column of the CAAT view shows the NCSC CAF v3.1 IDs related to each outcome, so if your organisation also reports against CAF, you know which conversation the evidence belongs in. The link is borrowed, not invented: MOD's published mapping ties 05-138 controls to both CSF and CAF, and the lens joins the two. That makes it a signpost. It says "this evidence is relevant to B3.c", not "B3.c is achieved", and a dash means only that MOD's mapping offers no route.
+
+Mind the version. MOD mapped CAF v3.1, and NCSC has since moved to v4.0, where some IDs changed meaning. [Appendix B](appendix-b-lenses.md#caf-v31-by-way-of-05-138) has the warnings and the full list.
+
+**NIST SP 800-53 isn't in**, so this page doesn't pretend otherwise. A made-up mapping is worse than none, because someone will eventually rely on it.
 
 Adding another framework is one more column in the data, not another spreadsheet. The lens doesn't care which framework a column belongs to. If you're on an older CAAT question set keyed to CSF 1.1, the book's tests already carry CSF 1.1 IDs: Lens 1 in [Appendix B](appendix-b-lenses.md) gives you that view.
 

@@ -45,6 +45,7 @@ WORKED_EXAMPLES = [
 DOWNLOADS = [
     "tests-by-csf-2.0.csv",
     "tests-by-csf-1.1.csv",
+    "tests-by-caf-3.1.csv",
     "05-138-controls-and-tests.csv",
     "csf-2.0-outcomes-without-a-test.csv",
     "tests-without-a-05-138-link.csv",
@@ -81,7 +82,8 @@ def main():
         "",
         "| Lens | Question it answers | Most useful for |",
         "|---|---|---|",
-        "| 1. CSF outcomes | Which tests tell me what evidence to look for when scoring CAAT? | DTSLs |",
+        "| 1. CSF outcomes | Which tests tell me what evidence to look for when scoring CAAT? "
+        "And if I report against CAF, where do I start? | DTSLs |",
         "| 2. 05-138 levels | Which of my contracted controls line up with the tests? | Suppliers |",
         "| 3. Gaps | What isn't covered, and is that on purpose? | Everyone |",
         "| 4. One capability | For my risks and controls: what's my CAAT target, what can "
@@ -93,8 +95,8 @@ def main():
         "## Where these come from",
         "",
         "Everything on this page is produced from two plain lists in the `data` folder: "
-        "the book's tests and the 05-138 control IDs from MOD's published Issue 4 "
-        "mapping. If you change the tests, the lenses can be rebuilt to match. How to do "
+        "the book's tests, and the 05-138 control IDs with their CSF and CAF links from "
+        "MOD's published Issue 4 mapping. If you change the tests, the lenses can be rebuilt to match. How to do "
         "that, and why you probably don't need to, is in the book's README.",
         "",
         "Lists written: " + ", ".join("`%s`" % f for f in files) + ".",

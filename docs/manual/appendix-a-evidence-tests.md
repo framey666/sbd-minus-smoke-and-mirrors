@@ -128,7 +128,7 @@ The CSF 1.1 column is the nearest equivalent, not an exact match: some 2.0 outco
 
 ## A note on the 05-138 mapping data
 
-`data/def-stan-05-138-csf.csv` holds each 05-138 control's ID, short name, profile levels and CSF IDs, taken from MOD's published Issue 4 mapping. It doesn't reproduce the requirement text: read that in the standard itself. A few IDs in the published mapping have obvious typing errors (for example `ID..AM-08`, `PA.AA-05`, `PT.AC-02`); those were corrected in the data file. The ones that couldn't be corrected with confidence are left as published and listed below, so nobody has to take our word for it.
+`data/def-stan-05-138-csf.csv` holds each 05-138 control's ID, short name, profile levels, CSF IDs and CAF v3.1 IDs, taken from MOD's published Issue 4 mapping. It doesn't reproduce the requirement text: read that in the standard itself. A few IDs in the published mapping have obvious typing errors (for example `ID..AM-08`, `PA.AA-05`, `PT.AC-02`); those were corrected in the data file. The ones that couldn't be corrected with confidence are left as published and listed below, so nobody has to take our word for it.
 
 - `1300 (1.1): PR.DS`
 - `1301 (1.1): PR.DS`
@@ -154,3 +154,4 @@ The CSF 1.1 column is the nearest equivalent, not an exact match: some 2.0 outco
 - NIST, *The NIST Cybersecurity Framework (CSF) 2.0*, CSWP 29, February 2024
 - NIST, *Framework for Improving Critical Infrastructure Cybersecurity*, v1.1, April 2018
 - MOD, *Def Stan 05-138 Issue 4 Mapping v1*, GOV.UK
+- NCSC, *Cyber Assessment Framework*, v3.1, April 2022 (IDs only)
