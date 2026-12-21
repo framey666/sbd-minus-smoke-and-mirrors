@@ -6,7 +6,8 @@
   "type": "module",
   "scripts": {
     "diagrams": "node tools/render-diagrams.mjs",
-    "pdf": "node tools/pdf/build-pdf.mjs"
+    "pdf": "node tools/pdf/build-pdf.mjs",
+    "art": "node tools/art/build-art.mjs"
   },
   "devDependencies": {
     "@mermaid-js/mermaid-cli": "12.2.0",

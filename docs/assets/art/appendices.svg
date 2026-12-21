@@ -1,0 +1,31 @@
+<svg role="img" aria-label="Line drawing of an open toolbox holding a spanner and two index cards." focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" class="sbd-art-svg">
+  <!-- Section drawing: appendices. Secure by Design, Minus the Smoke and Mirrors. CC BY 4.0. -->
+  <style>
+    .art-ln{fill:none;stroke:var(--sbd-art-ink,#101e36);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-fn{fill:none;stroke:var(--sbd-art-ink,#101e36);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+    .art-ac{fill:none;stroke:var(--sbd-art-accent,#e8684a);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-wf{fill:var(--sbd-art-wash,#e4e9f1)}
+    .art-pf{fill:var(--sbd-art-paper,#fbf8f1)}
+    .art-af{fill:var(--sbd-art-accent,#e8684a)}
+    .art-if{fill:var(--sbd-art-ink,#101e36)}
+    .art-tx{fill:var(--sbd-art-ink,#101e36);font-family:Georgia,"Iowan Old Style",serif;font-weight:700;font-size:14px;text-anchor:middle}
+  </style>
+
+  <circle class="art-wf" cx="120" cy="84" r="68"/>
+  <path class="art-pf" d="M78 70 h50 v30 h-50 Z" style="stroke-width:2"/>
+  <path class="art-ln" d="M78 70 h50 v30 h-50 Z" style="stroke-width:2"/>
+  <path class="art-fn" style="opacity:.8" d="M86 80 h34 M86 88 h24"/>
+  <path class="art-pf" d="M96 60 h50 v30 h-50 Z" style="stroke-width:2"/>
+  <path class="art-ln" d="M96 60 h50 v30 h-50 Z" style="stroke-width:2"/>
+  <path class="art-fn" style="opacity:.8" d="M104 70 h34 M104 78 h24"/>
+  <path class="art-ln" style="stroke-width:8" d="M130 90 L170 60"/>
+  <path class="art-pf" style="stroke:var(--sbd-art-paper,#fbf8f1);stroke-width:3;stroke-linecap:round" d="M133 88 L168 62"/>
+  <circle class="art-pf" cx="178" cy="54" r="12"/><circle class="art-ln" cx="178" cy="54" r="12"/>
+  <path class="art-ln" style="stroke-width:2" d="M178 48 l5 3 v6 l-5 3 l-5 -3 v-6 Z"/>
+  <path class="art-pf" d="M44 100 H196 L188 142 H52 Z"/>
+  <path class="art-ln" d="M44 100 H196 L188 142 H52 Z"/>
+  <path class="art-ln" d="M40 100 H200"/>
+  <path class="art-pf" d="M100 100 v-10 h40 v10" style="stroke-width:2"/>
+  <path class="art-ln" d="M100 100 v-10 h40 v10" style="stroke-width:2"/>
+  <path class="art-ac" style="stroke-width:3" d="M108 118 h24"/>
+</svg>

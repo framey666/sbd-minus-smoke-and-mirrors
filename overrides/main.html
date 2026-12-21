@@ -3,3 +3,21 @@
 {% block announce %}
 Unofficial. Not MOD or NCSC endorsed. All examples are notional.
 {% endblock %}
+
+{#- Link previews and home-screen icon. Local files only: nothing fetched. -#}
+{% block extrahead %}
+  {%- set card = config.site_url ~ "assets/art/social-card.png" %}
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ config.site_name }}">
+  <meta property="og:title" content="{% if page and page.title and not page.is_homepage %}{{ page.title | striptags }} - {% endif %}{{ config.site_name }}">
+  <meta property="og:description" content="{{ config.site_description }}">
+  {%- if page and page.canonical_url %}
+  <meta property="og:url" content="{{ page.canonical_url }}">
+  {%- endif %}
+  <meta property="og:image" content="{{ card }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Secure by Design, Minus the Smoke and Mirrors: a plain-English field manual for UK Secure by Design. Unofficial. A line drawing of a path with seven waymarks climbing a hill to a tower.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="apple-touch-icon" href="{{ 'assets/art/apple-touch-icon.png' | url }}">
+{% endblock %}

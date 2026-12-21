@@ -1,139 +1,113 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2400" width="1600" height="2400" role="img" aria-labelledby="t d">
-  <title id="t">Secure by Design, Minus the Smoke and Mirrors: front cover</title>
-  <desc id="d">A solar-powered trebuchet flings a spreadsheet off the page while smoke clears from a mirror that shows a plain chain: threat, risk, control, evidence. Unofficial, not MOD or NCSC endorsed.</desc>
-  <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#101E36"/>
-      <stop offset="1" stop-color="#1C3357"/>
-    </linearGradient>
-    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#EAF1F6"/>
-      <stop offset="1" stop-color="#B9CAD8"/>
-    </linearGradient>
-    <radialGradient id="puff" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#F6EFE2" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#F6EFE2" stop-opacity="0"/>
-    </radialGradient>
-    <style>
-      .serif { font-family: Georgia, 'Bitstream Charter', 'DejaVu Serif', serif; }
-      .sans  { font-family: Inter, 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif; }
-      .ink   { stroke: #F6EFE2; stroke-linecap: round; stroke-linejoin: round; fill: none; }
-    </style>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2400" width="1600" height="2400" role="img" aria-label="Front cover: Secure by Design, Minus the Smoke and Mirrors. A plain-English field manual for UK Secure by Design, by Iain Frame. Unofficial, not MOD or NCSC endorsed.">
+  <!-- Built by tools/art/build-art.mjs. CC BY 4.0. -->
+  <rect width="1600" height="2400" fill="#fbf9f4"/>
+  <rect width="1600" height="90" fill="#f2b544"/>
+  <text x="800" y="55.8" text-anchor="middle" font-family="system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-weight="700" font-size="30" letter-spacing="5.3999999999999995" fill="#101e36">UNOFFICIAL · NOT MOD OR NCSC ENDORSED</text>
+  <text x="130" y="430" font-family="'Iowan Old Style', Charter, 'Bitstream Charter', Georgia, 'DejaVu Serif', serif" font-weight="700" font-size="150" fill="#101e36">Secure by</text>
+  <text x="130" y="600" font-family="'Iowan Old Style', Charter, 'Bitstream Charter', Georgia, 'DejaVu Serif', serif" font-weight="700" font-size="190" fill="#101e36">Design</text>
+  <text x="134" y="740" font-family="'Iowan Old Style', Charter, 'Bitstream Charter', Georgia, 'DejaVu Serif', serif" font-style="italic" font-size="96" fill="#a63f26">minus the</text>
+  <text x="130" y="880" font-family="'Iowan Old Style', Charter, 'Bitstream Charter', Georgia, 'DejaVu Serif', serif" font-weight="700" font-size="124" fill="#101e36">Smoke and Mirrors</text>
+  <rect x="134" y="940" width="140" height="10" rx="4" fill="#a63f26"/>
+  <text x="134" y="1030" font-family="system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="50" fill="#444d5e">A plain-English field manual</text>
+  <text x="134" y="1096" font-family="system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="50" fill="#444d5e">for UK Secure by Design</text>
+  <svg x="40" y="1360" width="1520" height="469.0285714285714" viewBox="0 0 700 216">
+  <!-- Home page cover drawing. Secure by Design, Minus the Smoke and Mirrors. CC BY 4.0. -->
+  <style>
+    .art-ln{fill:none;stroke:var(--sbd-art-ink,#101e36);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-fn{fill:none;stroke:var(--sbd-art-ink,#101e36);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+    .art-ac{fill:none;stroke:var(--sbd-art-accent,#e8684a);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-wf{fill:var(--sbd-art-wash,#e4e9f1)}
+    .art-pf{fill:var(--sbd-art-paper,#fbf8f1)}
+    .art-af{fill:var(--sbd-art-accent,#e8684a)}
+    .art-if{fill:var(--sbd-art-ink,#101e36)}
+    .art-tx{fill:var(--sbd-art-ink,#101e36);font-family:Georgia,"Iowan Old Style",serif;font-weight:700;font-size:14px;text-anchor:middle}
+  </style>
 
-  <!-- Background -->
-  <rect width="1600" height="2400" fill="url(#sky)"/>
-  <!-- Faint ghost spreadsheet grid, fading out -->
-  <g stroke="#F6EFE2" stroke-opacity="0.05" stroke-width="2">
-    <path d="M0 160H1600M0 230H1600M0 300H1600M0 370H1600M0 440H1600M0 510H1600M0 580H1600M0 650H1600M0 720H1600M0 790H1600M0 860H1600"/>
-    <path d="M140 90V900M380 90V900M620 90V900M860 90V900M1100 90V900M1340 90V900"/>
-  </g>
-
-  <!-- Unofficial banner -->
-  <rect width="1600" height="90" fill="#F2B544"/>
-  <text x="800" y="58" text-anchor="middle" class="sans" font-size="34" font-weight="700" letter-spacing="5" fill="#101E36">UNOFFICIAL · NOT MOD OR NCSC ENDORSED</text>
-
-  <!-- Title -->
-  <text x="120" y="330" class="serif" font-size="150" fill="#F6EFE2">Secure by</text>
-  <text x="112" y="545" class="serif" font-size="250" font-weight="700" fill="#F6EFE2">Design</text>
-  <text x="124" y="650" class="serif" font-size="78" font-style="italic" fill="#E8684A">minus the</text>
-  <text x="118" y="805" class="serif" font-size="126" font-style="italic" fill="#E8684A">Smoke and Mirrors</text>
-
-  <!-- Ground -->
-  <path d="M0 1955 Q400 1925 800 1950 T1600 1945 V2400 H0 Z" fill="#0C172B"/>
-
-  <!-- Trajectory of the departing spreadsheet -->
-  <path d="M615 1418 Q960 640 1350 985" fill="none" stroke="#F2B544" stroke-width="6" stroke-dasharray="4 22" stroke-linecap="round"/>
-
-  <!-- Spreadsheet in flight -->
-  <g transform="translate(1385 985) rotate(24)">
-    <rect x="-120" y="-85" width="240" height="170" rx="8" fill="#F6EFE2"/>
-    <rect x="-120" y="-85" width="240" height="36" rx="8" fill="#3E8E5E"/>
-    <rect x="-120" y="-60" width="240" height="11" fill="#3E8E5E"/>
-    <g stroke="#9BA9B8" stroke-width="2">
-      <path d="M-120 -15H120M-120 18H120M-120 51H120"/>
-      <path d="M-60 -49V85M0 -49V85M60 -49V85"/>
-    </g>
-    <text x="0" y="-59" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#F6EFE2">v47_FINAL_final(2).xlsx</text>
-    <text x="0" y="112" text-anchor="middle" class="sans" font-size="20" fill="#F6EFE2" fill-opacity="0.8">4,000 rows</text>
-  </g>
-  <g class="ink" stroke-width="5" stroke-opacity="0.6">
-    <path d="M1225 900 l-55 -18M1215 945 l-60 -6M1235 860 l-45 -28"/>
-  </g>
-
-  <!-- Trebuchet (solar-powered, nanocarbon, obviously) -->
-  <g>
-    <circle cx="215" cy="1932" r="24" fill="#0C172B" stroke="#F2B544" stroke-width="8"/>
-    <circle cx="515" cy="1932" r="24" fill="#0C172B" stroke="#F2B544" stroke-width="8"/>
-    <rect x="165" y="1893" width="400" height="26" rx="6" fill="#2B2B2B" stroke="#F6EFE2" stroke-width="5"/>
-    <path class="ink" stroke-width="12" d="M235 1893 L365 1690 L495 1893"/>
-    <path class="ink" stroke-width="6" d="M290 1800 H440"/>
-    <!-- arm after release -->
-    <path stroke="#F6EFE2" stroke-width="14" stroke-linecap="round" d="M295 1772 L568 1452"/>
-    <circle cx="365" cy="1690" r="14" fill="#F2B544"/>
-    <!-- counterweight -->
-    <path class="ink" stroke-width="5" d="M295 1772 V1790"/>
-    <rect x="258" y="1790" width="74" height="62" rx="6" fill="#E8684A" stroke="#F6EFE2" stroke-width="5"/>
-    <!-- sling -->
-    <path class="ink" stroke-width="4" d="M568 1452 Q600 1420 615 1418"/>
-    <!-- solar panel -->
-    <path class="ink" stroke-width="5" d="M530 1893 V1835"/>
-    <g transform="translate(530 1828) rotate(-28)">
-      <rect x="-50" y="-22" width="100" height="44" rx="4" fill="#2F5DA8" stroke="#F6EFE2" stroke-width="4"/>
-      <path stroke="#F6EFE2" stroke-opacity="0.6" stroke-width="2" d="M-17 -22V22M17 -22V22M-50 0H50"/>
-    </g>
-    <!-- sun, doing its bit -->
-    <g transform="translate(250 1060)" stroke="#F2B544" stroke-width="6" stroke-linecap="round">
-      <circle r="34" fill="#F2B544" stroke="none"/>
-      <path d="M0 -52V-66M0 52V66M-52 0H-66M52 0H66M37 -37L47 -47M-37 37L-47 47M37 37L47 47M-37 -37L-47 -47"/>
-    </g>
-  </g>
-
-  <!-- Cheval mirror -->
-  <g>
-    <path class="ink" stroke-width="12" d="M820 1400 V1945 M1220 1400 V1945 M770 1945 H870 M1170 1945 H1270"/>
-    <circle cx="820" cy="1400" r="12" fill="#F2B544"/>
-    <circle cx="1220" cy="1400" r="12" fill="#F2B544"/>
-    <ellipse cx="1020" cy="1400" rx="200" ry="285" fill="url(#glass)" stroke="#F2B544" stroke-width="26"/>
-    <path d="M905 1230 Q940 1180 990 1160" fill="none" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="10" stroke-linecap="round"/>
-    <!-- What you see once the smoke clears -->
-    <g class="sans" font-size="38" font-weight="700" text-anchor="middle" fill="#F6EFE2">
-      <rect x="900" y="1185" width="240" height="66" rx="12" fill="#101E36"/>
-      <text x="1020" y="1231">Threat</text>
-      <rect x="900" y="1301" width="240" height="66" rx="12" fill="#101E36"/>
-      <text x="1020" y="1347">Risk</text>
-      <rect x="900" y="1417" width="240" height="66" rx="12" fill="#E8684A"/>
-      <text x="1020" y="1463">Control</text>
-      <rect x="900" y="1533" width="240" height="66" rx="12" fill="#101E36"/>
-      <text x="1020" y="1579">Evidence</text>
-    </g>
-    <g stroke="#101E36" stroke-width="5" stroke-linecap="round" fill="none">
-      <path d="M1020 1255 V1293 M1008 1281 L1020 1294 L1032 1281"/>
-      <path d="M1020 1371 V1409 M1008 1397 L1020 1410 L1032 1397"/>
-      <path d="M1020 1487 V1525 M1008 1513 L1020 1526 L1032 1513"/>
-    </g>
-  </g>
-
-  <!-- Smoke, clearing off stage right -->
-  <g>
-    <circle cx="1230" cy="1760" r="120" fill="url(#puff)"/>
-    <circle cx="1330" cy="1680" r="140" fill="url(#puff)"/>
-    <circle cx="1440" cy="1590" r="120" fill="url(#puff)"/>
-    <circle cx="1530" cy="1490" r="95" fill="url(#puff)" opacity="0.7"/>
-    <circle cx="1585" cy="1400" r="70" fill="url(#puff)" opacity="0.45"/>
-    <circle cx="1120" cy="1850" r="110" fill="url(#puff)"/>
-    <circle cx="900" cy="1880" r="90" fill="url(#puff)" opacity="0.7"/>
-  </g>
-  <g class="ink" stroke-width="5" stroke-opacity="0.35">
-    <path d="M1260 1830 q60 -40 120 -10 t120 -30"/>
-    <path d="M1350 1760 q50 -50 110 -30 t100 -60"/>
-  </g>
-
-  <!-- Strapline -->
-  <text x="120" y="2055" class="sans" font-size="46" font-weight="600" fill="#F6EFE2">A plain-English field manual for UK Secure by Design</text>
-  <text x="120" y="2115" class="sans" font-size="36" fill="#F6EFE2" fill-opacity="0.8">For Delivery Team Security Leads, supplier assurance managers,</text>
-  <text x="120" y="2160" class="sans" font-size="36" fill="#F6EFE2" fill-opacity="0.8">and anyone handed a 4,000-row spreadsheet and told “it’s all in there”.</text>
-  <rect x="120" y="2210" width="1360" height="3" fill="#F2B544" fill-opacity="0.5"/>
-  <text x="120" y="2300" class="serif" font-size="64" fill="#F6EFE2">Iain Frame</text>
-  <text x="120" y="2362" class="sans" font-size="26" fill="#F2B544">All examples notional. No real trebuchets were harmed in the making of this book.</text>
+  <path class="art-fn" d="M8 150 C90 132 170 128 250 138 C320 146 380 120 440 108 C520 92 600 96 692 92"/>
+  <circle class="art-ac" cx="556" cy="36" r="16"/>
+  <path class="art-fn" d="M470 40 q5 -5 10 0 q5 -5 10 0 M500 28 q4 -4 8 0 q4 -4 8 0"/>
+  <path class="art-wf" d="M296 206 C322 196 334 178 345 170 C400 160 440 142 490 118 C540 94 575 78 612 70 L656 70 C662 110 660 160 668 206 Z"/>
+  <path class="art-ln" d="M296 206 C322 196 334 178 345 170 C400 160 440 142 490 118 C540 94 575 78 612 70 L656 70 C662 110 660 160 668 206"/>
+  <path class="art-fn" d="M420 196 C470 170 520 140 560 120 M500 200 C540 176 590 150 630 132 M600 204 C620 190 640 180 652 172"/>
+  <path class="art-pf" d="M620 70 V36 h5 v-6 h6 v6 h6 v-6 h6 v6 h5 V70 Z"/>
+  <path class="art-ln" d="M620 70 V36 h5 v-6 h6 v6 h6 v-6 h6 v6 h5 V70 Z"/>
+  <path class="art-ln" d="M629 70 v-10 a4 4 0 0 1 8 0 v10"/>
+  <path class="art-ln" d="M633 30 V8"/>
+  <path class="art-af" d="M633 8 L651 13 L633 18 Z"/>
+  <path class="art-fn" d="M626 48 h4 M638 48 h4"/>
+  <path class="art-ln" d="M8 206 C200 203 480 203 692 206"/>
+  <path class="art-fn" d="M20 206 l-2 -7 M25 206 l1 -8 M30 206 l3 -6 M262 206 l-2 -6 M266 206 l2 -7 M676 206 l-2 -7 M681 206 l2 -6"/>
+  <path class="art-ac" style="stroke-width:1.6" stroke-dasharray="2 5" d="M196 192 C250 189 300 184 345 176 C400 166 440 148 490 124 C540 100 575 86 612 78"/>
+  <path class="art-ln" style="stroke-width:1.8" d="M209 188 v-12"/>
+  <path class="art-pf" d="M203 176 h12 v-12 h-12 Z" style="stroke-width:1.6"/>
+  <path class="art-ln" d="M203 176 h12 v-12 h-12 Z" style="stroke-width:1.6"/>
+  <text class="art-tx" style="font-size:9px" x="209" y="173.5">1</text>
+  <path class="art-ln" style="stroke-width:1.8" d="M276 183 v-12"/>
+  <path class="art-pf" d="M270 171 h12 v-12 h-12 Z" style="stroke-width:1.6"/>
+  <path class="art-ln" d="M270 171 h12 v-12 h-12 Z" style="stroke-width:1.6"/>
+  <text class="art-tx" style="font-size:9px" x="276" y="168.5">2</text>
+  <path class="art-ln" style="stroke-width:1.8" d="M343 173 v-12"/>
+  <path class="art-pf" d="M337 161 h12 v-12 h-12 Z" style="stroke-width:1.6"/>
+  <path class="art-ln" d="M337 161 h12 v-12 h-12 Z" style="stroke-width:1.6"/>
+  <text class="art-tx" style="font-size:9px" x="343" y="158.5">3</text>
+  <path class="art-ln" style="stroke-width:1.8" d="M408 156 v-12"/>
+  <path class="art-pf" d="M402 144 h12 v-12 h-12 Z" style="stroke-width:1.6"/>
+  <path class="art-ln" d="M402 144 h12 v-12 h-12 Z" style="stroke-width:1.6"/>
+  <text class="art-tx" style="font-size:9px" x="408" y="141.5">4</text>
+  <path class="art-ln" style="stroke-width:1.8" d="M470 130 v-12"/>
+  <path class="art-pf" d="M464 118 h12 v-12 h-12 Z" style="stroke-width:1.6"/>
+  <path class="art-ln" d="M464 118 h12 v-12 h-12 Z" style="stroke-width:1.6"/>
+  <text class="art-tx" style="font-size:9px" x="470" y="115.5">5</text>
+  <path class="art-ln" style="stroke-width:1.8" d="M531 102 v-12"/>
+  <path class="art-pf" d="M525 90 h12 v-12 h-12 Z" style="stroke-width:1.6"/>
+  <path class="art-ln" d="M525 90 h12 v-12 h-12 Z" style="stroke-width:1.6"/>
+  <text class="art-tx" style="font-size:9px" x="531" y="87.5">6</text>
+  <path class="art-ln" style="stroke-width:1.8" d="M595 79 v-12"/>
+  <path class="art-pf" d="M589 67 h12 v-12 h-12 Z" style="stroke-width:1.6"/>
+  <path class="art-ln" d="M589 67 h12 v-12 h-12 Z" style="stroke-width:1.6"/>
+  <text class="art-tx" style="font-size:9px" x="595" y="64.5">7</text>
+  <circle class="art-pf" cx="52" cy="198" r="7"/><circle class="art-ln" cx="52" cy="198" r="7"/>
+  <circle class="art-pf" cx="124" cy="198" r="7"/><circle class="art-ln" cx="124" cy="198" r="7"/>
+  <path class="art-ln" d="M38 190 H138 M60 190 L88 128 L116 190 M70 168 H106"/>
+  <path class="art-ln" style="stroke-width:3.5" d="M70 144 L156 74"/>
+  <path class="art-ln" d="M70 144 v6"/>
+  <path class="art-pf" d="M58 150 h24 v22 h-24 Z"/>
+  <path class="art-ln" d="M58 150 h24 v22 h-24 Z"/>
+  <path class="art-fn" style="opacity:.8" d="M58 157.3 h24 M58 164.6 h24 M66 150 v22 M74 150 v22"/>
+  <circle class="art-if" cx="88" cy="129" r="3.5"/>
+  <path class="art-fn" d="M156 74 C166 90 166 104 156 114"/>
+  <path class="art-pf" d="M150 114 q6 6 12 0 Z" style="stroke-width:1.8"/>
+  <path class="art-ln" d="M150 114 q6 6 12 0 Z" style="stroke-width:1.8"/>
+  <circle class="art-af" cx="156" cy="112" r="3"/>
+  <path class="art-fn" d="M176 170 C168 156 180 148 172 136 C166 126 176 116 168 104 M168 104 C162 94 150 96 146 88 M172 136 C180 130 186 126 184 116"/>
+  <path class="art-fn" style="opacity:.3" d="M160 84 q-6 -6 0 -12 M150 76 q-4 -4 2 -8"/>
+  <path class="art-pf" d="M165 204 L167 178 H187 L189 204 Z"/>
+  <path class="art-ln" d="M165 204 L167 178 H187 L189 204 Z"/>
+  <path class="art-ac" style="stroke-width:3" d="M166.5 196 H187.5"/>
+  <path class="art-ln" d="M159 205 Q177 209 195 205"/>
+  <path class="art-pf" d="M144 205 L152 188" style="stroke-width:3"/>
+  <path class="art-ln" d="M144 205 L152 188" style="stroke-width:3"/>
+  <ellipse class="art-pf" cx="156" cy="178" rx="7" ry="10" transform="rotate(22 156 178)"/>
+  <ellipse class="art-ln" cx="156" cy="178" rx="7" ry="10" transform="rotate(22 156 178)"/>
+  <path class="art-fn" d="M152 174 l5 -4 M152 181 l7 -7"/>
+  <path class="art-pf" d="M266 180 c0 -6 6 -8 12 -8 h14 c6 0 9 3 9 8 c0 5 -3 8 -9 8 h-18 c-5 0 -8 -3 -8 -8 Z" style="stroke-width:2"/>
+  <path class="art-ln" d="M266 180 c0 -6 6 -8 12 -8 h14 c6 0 9 3 9 8 c0 5 -3 8 -9 8 h-18 c-5 0 -8 -3 -8 -8 Z" style="stroke-width:2"/>
+  <path class="art-ln" style="stroke-width:2" d="M270 187 v16 M276 188 v16 M290 188 v16 M296 187 v16"/>
+  <path class="art-pf" d="M298 176 l6 -10 c2 -3 7 -3 9 0 l4 8 c1 3 -1 5 -4 5 l-5 0 Z" style="stroke-width:2"/>
+  <path class="art-ln" d="M298 176 l6 -10 c2 -3 7 -3 9 0 l4 8 c1 3 -1 5 -4 5 l-5 0 Z" style="stroke-width:2"/>
+  <path class="art-ln" style="stroke-width:2" d="M306 166 c-2 -6 -8 -8 -12 -6 M309 167 c0 -6 -4 -10 -9 -10"/>
+  <path class="art-fn" style="opacity:.9" d="M313 179 l1 6 l-3 -4 M266 178 l-5 -5"/>
+  <circle class="art-if" cx="310" cy="172" r="1.3"/>
+  <path class="art-ln" style="stroke-width:2" d="M374 58 H410 M374 58 v-5 M410 58 v-5"/>
+  <path class="art-fn" style="opacity:.9" d="M366 53 h16 M402 53 h16"/>
+  <path class="art-pf" d="M384 64 h16 v-8 h-16 Z" style="stroke-width:2"/>
+  <path class="art-ln" d="M384 64 h16 v-8 h-16 Z" style="stroke-width:2"/>
+  <path class="art-pf" d="M385 56 C389 48 391 40 396 36 C398 39 401 40 405 38 C400 44 397 50 399 56 Z" style="stroke-width:2"/>
+  <path class="art-ln" d="M385 56 C389 48 391 40 396 36 C398 39 401 40 405 38 C400 44 397 50 399 56 Z" style="stroke-width:2"/>
+  <path class="art-ln" style="stroke-width:2" d="M378 56 H406"/>
+  <path class="art-fn" stroke-dasharray="1 4" d="M362 68 q-20 6 -36 0"/>
+</svg>
+  <rect y="2140" width="1600" height="260" fill="#101e36"/>
+  <text x="134" y="2288" font-family="'Iowan Old Style', Charter, 'Bitstream Charter', Georgia, 'DejaVu Serif', serif" font-weight="700" font-size="72" fill="#fbf9f4">Iain Frame</text>
+  <text x="1466" y="2284" text-anchor="end" font-family="system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'DejaVu Sans', sans-serif" font-size="34" fill="#f2b544">Unofficial edition</text>
 </svg>

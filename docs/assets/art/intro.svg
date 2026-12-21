@@ -1,0 +1,26 @@
+<svg role="img" aria-label="Line drawing of an empty top hat with a magic wand beside it and a wisp of smoke drifting away." focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" class="sbd-art-svg">
+  <!-- Section drawing: intro. Secure by Design, Minus the Smoke and Mirrors. CC BY 4.0. -->
+  <style>
+    .art-ln{fill:none;stroke:var(--sbd-art-ink,#101e36);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-fn{fill:none;stroke:var(--sbd-art-ink,#101e36);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+    .art-ac{fill:none;stroke:var(--sbd-art-accent,#e8684a);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-wf{fill:var(--sbd-art-wash,#e4e9f1)}
+    .art-pf{fill:var(--sbd-art-paper,#fbf8f1)}
+    .art-af{fill:var(--sbd-art-accent,#e8684a)}
+    .art-if{fill:var(--sbd-art-ink,#101e36)}
+    .art-tx{fill:var(--sbd-art-ink,#101e36);font-family:Georgia,"Iowan Old Style",serif;font-weight:700;font-size:14px;text-anchor:middle}
+  </style>
+
+  <circle class="art-wf" cx="120" cy="84" r="68"/>
+  <path class="art-fn" d="M118 70 C108 56 124 48 114 34 C108 24 118 16 112 8 M114 34 C124 30 132 26 130 16"/>
+  <path class="art-pf" d="M90 132 L86 74 H154 L150 132 Z"/>
+  <path class="art-ln" d="M90 132 L86 74 H154 L150 132 Z"/>
+  <path class="art-ac" style="stroke-width:5" d="M89 116 H151"/>
+  <path class="art-pf" d="M60 134 C60 126 180 126 180 134 C180 142 60 142 60 134 Z"/>
+  <path class="art-ln" d="M60 134 C60 126 180 126 180 134 C180 142 60 142 60 134 Z"/>
+  <path class="art-pf" d="M86 74 C86 68 154 68 154 74 C154 80 86 80 86 74 Z"/>
+  <path class="art-ln" d="M86 74 C86 68 154 68 154 74 C154 80 86 80 86 74 Z"/>
+  <path class="art-ln" style="stroke-width:4" d="M150 148 L206 116"/>
+  <path class="art-pf" d="M197 121 L206 116" style="stroke:var(--sbd-art-paper,#fbf8f1);stroke-width:4;stroke-linecap:round"/>
+  <path class="art-fn" d="M192 98 l4 -6 M204 100 l6 -2 M184 104 l-2 -6"/>
+</svg>

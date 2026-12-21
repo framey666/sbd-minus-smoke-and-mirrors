@@ -1,7 +1,8 @@
 /*
-  Print styling for the PDF edition. Same colours as the website and cover:
-  navy #101E36, amber #F2B544, coral #E8684A, cream #F6EFE2. System fonts
-  only, so nothing is fetched. Read by tools/pdf/build-pdf.mjs.
+  Print styling for the PDF edition. Same design as the website (and its
+  sister book, the DCC Field Guide): navy ink, one coral accent, amber for
+  the unofficial notice, pale slate tints. System fonts only, so nothing is
+  fetched. Read by tools/pdf/build-pdf.mjs.
 */
 
 :root {
@@ -9,8 +10,21 @@
   --navy-2: #1D3A66;
   --amber: #F2B544;
   --coral-deep: #A63F26;
-  --cream: #F6EFE2;
-  --rule: rgba(16, 30, 54, 0.18);
+  --cream: #FCF3E2;
+  --tint: #EEF1F6;
+  --cool-tint: #E9EFF8;
+  --cool-edge: #2F5F9E;
+  --warm-tint: #FCF3E2;
+  --warm-edge: #C98A14;
+  --myth-tint: #F9EEEC;
+  --myth-edge: #A23B2C;
+  --myth-ink: #8A2E21;
+  --rule: #D8DDE6;
+  /* Line drawings, inlined by hooks/artwork.py. */
+  --sbd-art-ink: #101E36;
+  --sbd-art-accent: #E8684A;
+  --sbd-art-wash: #E4E9F1;
+  --sbd-art-paper: #FFFFFF;
   --ink: #18233A;
   --serif: "Iowan Old Style", Charter, "Bitstream Charter", Georgia, Cambria,
     "DejaVu Serif", "Times New Roman", serif;
@@ -69,7 +83,7 @@ body { margin: 0; }
   page: cover;
   height: 297mm;
   width: 210mm;
-  background: var(--navy);
+  background: #FBF9F4;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -86,7 +100,7 @@ body { margin: 0; }
 
 .notice-banner {
   display: inline-block;
-  background: var(--cream);
+  background: var(--warm-tint);
   border-left: 4px solid var(--amber);
   padding: 0.4em 0.9em;
   font-weight: 700;
@@ -134,20 +148,62 @@ h1, h2, h3, h4 {
 
 h1 { font-size: 22pt; margin: 0.2em 0 0.8em; }
 
-/* A short amber rule above each section heading, as on the cover. */
 h2 {
   font-size: 15pt;
   margin: 1.6em 0 0.5em;
   padding-top: 0.5em;
   border-top: 1px solid var(--rule);
 }
-h2::before {
+
+/* Chapter titles (hooks/chapter_titles.py): label, title, "or..." line. */
+.sbd-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.headerlink { display: none; }
+.sbd-title-label {
+  display: block;
+  margin-bottom: 0.4em;
+  font: 700 8pt var(--sans);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--coral-deep);
+}
+.sbd-title-main { display: block; }
+.sbd-title-sub {
+  display: block;
+  margin-top: 0.3em;
+  font-size: 0.62em;
+  font-style: italic;
+  font-weight: 400;
+  color: #444D5E;
+}
+h1.sbd-title::after {
   content: "";
   display: block;
-  width: 2.2em;
+  width: 2.4em;
   height: 3px;
-  margin: -0.55em 0 0.55em;
-  background: var(--amber);
+  margin-top: 0.6em;
+  background: var(--coral-deep);
+}
+
+/* Part openers (hooks/artwork.py): drawing and part name. */
+.sbd-part-opener {
+  display: flex;
+  align-items: center;
+  gap: 1.2em;
+  margin: 0 0 1.4em;
+  padding-bottom: 0.8em;
+  border-bottom: 1px solid var(--rule);
+  break-inside: avoid;
+}
+.sbd-part-opener .sbd-art { flex: 0 0 40mm; }
+.sbd-art svg { display: block; width: 100%; height: auto; }
+.sbd-part-name { margin: 0; font: 700 16pt/1.2 var(--serif); color: var(--navy); }
+.sbd-part-number {
+  display: block;
+  margin-bottom: 0.2em;
+  font: 700 7.5pt var(--sans);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--coral-deep);
 }
 
 h3 { font-size: 12pt; margin: 1.4em 0 0.4em; }
@@ -156,27 +212,42 @@ h4 { font-size: 10.5pt; }
 p, li { orphans: 3; widows: 3; }
 a { color: var(--navy-2); }
 
-/* Callouts: the "notional example" and disclaimer notes. */
+/* Quote boxes (classes from hooks/callouts.py). */
 blockquote {
-  background: var(--cream);
-  border-left: 4px solid var(--amber);
+  border-left: 3px solid var(--rule);
   margin: 1em 0;
-  padding: 0.5em 1em;
+  padding: 0 0 0 1em;
+  color: #444D5E;
   break-inside: avoid;
 }
+blockquote[class] { color: var(--ink); padding: 0.5em 1em; border-left-width: 4px; }
+blockquote.sbd-banner {
+  display: inline-block;
+  padding: 0.2em 0.8em;
+  border: 1px solid var(--rule);
+  border-radius: 1em;
+  background: var(--tint);
+  font-size: 8pt;
+  color: #444D5E;
+}
+blockquote.sbd-notional { background: var(--warm-tint); border-left-color: var(--warm-edge); }
+blockquote.sbd-orient { background: var(--cool-tint); border-left-color: var(--cool-edge); }
+blockquote.sbd-view { background: var(--cool-tint); border: 1px dashed var(--cool-edge); border-left: 4px solid var(--cool-edge); }
+blockquote.sbd-myth { background: var(--myth-tint); border-left-color: var(--myth-edge); }
+blockquote.sbd-myth strong:first-child { display: block; color: var(--myth-ink); font-family: var(--serif); }
 blockquote > :first-child { margin-top: 0; }
 blockquote > :last-child { margin-bottom: 0; }
 
 code {
   font-family: var(--mono);
   font-size: 0.88em;
-  background: #F1EADB;
+  background: #EEF0F4;
   padding: 0.05em 0.3em;
   border-radius: 3px;
 }
 
 pre {
-  background: #F1EADB;
+  background: #EEF0F4;
   padding: 0.7em 0.9em;
   border-radius: 4px;
   white-space: pre-wrap;
@@ -199,8 +270,9 @@ table {
 thead { display: table-header-group; } /* header repeats on each page */
 tr { break-inside: avoid; }
 th {
-  background: var(--navy);
-  color: var(--cream);
+  background: var(--tint);
+  color: var(--ink);
+  border-bottom: 2px solid var(--rule);
   text-align: left;
   vertical-align: bottom;
   padding: 0.4em 0.5em;
@@ -212,7 +284,7 @@ td {
   vertical-align: top;
   overflow-wrap: break-word;
 }
-tbody tr:nth-child(even) { background: rgba(246, 239, 226, 0.7); }
+tbody tr:nth-child(even) { background: #F5F7FA; }
 
 img { max-width: 100%; height: auto; }
 img.sbd-diagram, p:has(> img:only-child) { break-inside: avoid; }
