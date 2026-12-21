@@ -1,7 +1,544 @@
-/* Pre-drawn diagrams: centred, never wider than the text column. */
+/*
+  Site styling for "Secure by Design, Minus the Smoke and Mirrors".
+
+  Colours come from the cover: navy #101E36, amber #F2B544, coral #E8684A,
+  cream #F6EFE2. Fonts are the reader's own system fonts, so nothing is
+  fetched from anywhere: serif headings to echo the cover, sans body text.
+  Every text colour pair here meets WCAG AA (4.5:1) or better.
+*/
+
+/* ---------- Tokens ---------- */
+
+:root {
+  --sbd-navy: #101E36;
+  --sbd-navy-2: #1D3A66;
+  --sbd-amber: #F2B544;
+  --sbd-coral: #E8684A;
+  --sbd-coral-deep: #A63F26; /* coral dark enough for text on paper */
+  --sbd-cream: #F6EFE2;
+  --sbd-paper: #FBF8F1;
+
+  --sbd-serif: "Iowan Old Style", Charter, "Bitstream Charter", Georgia,
+    Cambria, "DejaVu Serif", "Times New Roman", serif;
+  --sbd-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto,
+    "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+  --sbd-mono: ui-monospace, SFMono-Regular, Menlo, Consolas,
+    "Liberation Mono", monospace;
+}
+
+/* Material reads these for its own components. */
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: var(--sbd-navy);
+  --md-primary-fg-color--light: var(--sbd-navy-2);
+  --md-primary-fg-color--dark: #0A1426;
+  --md-primary-bg-color: var(--sbd-cream);
+  --md-primary-bg-color--light: rgba(246, 239, 226, 0.75);
+  --md-accent-fg-color: var(--sbd-coral-deep);
+  --md-accent-fg-color--transparent: rgba(166, 63, 38, 0.1);
+
+  --md-default-bg-color: var(--sbd-paper);
+  --md-default-fg-color: rgba(16, 30, 54, 0.92);
+  --md-default-fg-color--light: rgba(16, 30, 54, 0.72);
+  --md-default-fg-color--lighter: rgba(16, 30, 54, 0.4);
+  --md-default-fg-color--lightest: rgba(16, 30, 54, 0.1);
+
+  --md-typeset-color: #18233A;
+  --md-typeset-a-color: var(--sbd-navy-2);
+  --md-code-bg-color: #F1EADB;
+  --md-code-fg-color: #2A2F3A;
+  --md-typeset-table-color: rgba(16, 30, 54, 0.14);
+  --md-typeset-mark-color: rgba(242, 181, 68, 0.45);
+  --md-footer-bg-color: var(--sbd-navy);
+  --md-footer-bg-color--dark: #0A1426;
+
+  --sbd-rule: rgba(16, 30, 54, 0.14);
+  --sbd-card: #FFFFFF;
+  --sbd-callout-bg: var(--sbd-cream);
+  --sbd-table-head-bg: var(--sbd-navy);
+  --sbd-table-head-fg: var(--sbd-cream);
+  --sbd-table-stripe: rgba(246, 239, 226, 0.7);
+  --sbd-heading: var(--sbd-navy);
+}
+
+[data-md-color-scheme="slate"] {
+  --md-hue: 218;
+  --md-primary-fg-color: #0A1426;
+  --md-primary-fg-color--light: var(--sbd-navy-2);
+  --md-primary-fg-color--dark: #060D1A;
+  --md-primary-bg-color: var(--sbd-cream);
+  --md-primary-bg-color--light: rgba(246, 239, 226, 0.75);
+  --md-accent-fg-color: var(--sbd-amber);
+  --md-accent-fg-color--transparent: rgba(242, 181, 68, 0.12);
+
+  --md-default-bg-color: #0E1A2F;
+  --md-default-bg-color--light: rgba(14, 26, 47, 0.54);
+  --md-default-fg-color: rgba(246, 239, 226, 0.92);
+  --md-default-fg-color--light: rgba(246, 239, 226, 0.72);
+  --md-default-fg-color--lighter: rgba(246, 239, 226, 0.4);
+  --md-default-fg-color--lightest: rgba(246, 239, 226, 0.1);
+
+  --md-typeset-color: rgba(246, 239, 226, 0.9);
+  --md-typeset-a-color: var(--sbd-amber);
+  --md-code-bg-color: #16253F;
+  --md-code-fg-color: #E6DDCB;
+  --md-typeset-table-color: rgba(246, 239, 226, 0.14);
+  --md-typeset-mark-color: rgba(242, 181, 68, 0.3);
+  --md-footer-bg-color: #0A1426;
+  --md-footer-bg-color--dark: #060D1A;
+
+  --sbd-rule: rgba(246, 239, 226, 0.14);
+  --sbd-card: #13223B;
+  --sbd-callout-bg: #16253F;
+  --sbd-table-head-bg: #1B2D4C;
+  --sbd-table-head-fg: var(--sbd-cream);
+  --sbd-table-stripe: rgba(246, 239, 226, 0.03);
+  --sbd-heading: var(--sbd-cream);
+}
+
+/* Diagrams are drawn on white, so give them a white card in dark mode. */
+[data-md-color-scheme="slate"] .md-typeset img.sbd-diagram,
+[data-md-color-scheme="slate"] .md-typeset img[src$=".svg"] {
+  background: #FFFFFF;
+  border-radius: 6px;
+  padding: 0.8em;
+}
+
+/* ---------- Base type ---------- */
+
+body,
+input {
+  font-family: var(--sbd-sans);
+  font-feature-settings: "kern", "liga";
+}
+
+code,
+kbd,
+pre {
+  font-family: var(--sbd-mono);
+}
+
+.md-typeset {
+  font-size: 0.85rem;
+  line-height: 1.7;
+}
+
+/* Keep prose to a readable measure on wide screens; tables and pictures
+   may still use the full column. */
+.md-typeset > p,
+.md-typeset > ul,
+.md-typeset > ol,
+.md-typeset > blockquote {
+  max-width: 42em;
+}
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3 {
+  font-family: var(--sbd-serif);
+  color: var(--sbd-heading);
+  letter-spacing: -0.005em;
+  text-wrap: balance;
+}
+
+.md-typeset h1 {
+  font-size: 2.1em;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0.2em 0 1em;
+}
+
+.md-typeset h2 {
+  font-size: 1.5em;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-top: 2em;
+  padding-top: 0.6em;
+  border-top: 1px solid var(--sbd-rule);
+}
+
+/* A short amber rule above each section heading, as on the cover. */
+.md-typeset h2::before {
+  content: "";
+  display: block;
+  width: 2.2rem;
+  height: 3px;
+  margin: -0.62em 0 0.7em;
+  background: var(--sbd-amber);
+  border-radius: 2px;
+}
+
+.md-typeset h3 {
+  font-size: 1.2em;
+  font-weight: 700;
+  margin-top: 1.8em;
+}
+
+.md-typeset h4 {
+  font-weight: 700;
+  color: var(--sbd-heading);
+}
+
+.md-typeset a {
+  text-decoration: underline;
+  text-decoration-color: rgba(242, 181, 68, 0.9);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  transition: color 150ms ease, text-decoration-color 150ms ease;
+}
+
+.md-typeset a:hover {
+  color: var(--md-accent-fg-color);
+  text-decoration-color: currentColor;
+}
+
+/* Heading permalinks: no underline, quieter. */
+.md-typeset .headerlink {
+  text-decoration: none;
+}
+
+.md-typeset strong {
+  color: var(--sbd-heading);
+}
+
+/* Visible keyboard focus everywhere. */
+.md-typeset a:focus-visible,
+.md-nav__link:focus-visible,
+.md-header__button:focus-visible,
+.md-search__input:focus-visible,
+.md-source:focus-visible,
+.md-footer__link:focus-visible {
+  outline: 3px solid var(--sbd-amber);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* ---------- The unofficial banner ---------- */
+
+.md-banner {
+  background: var(--sbd-amber);
+  color: var(--sbd-navy);
+}
+
+.md-banner__inner {
+  margin-top: 0.45rem;
+  margin-bottom: 0.45rem;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+/* ---------- Header and tabs ---------- */
+
+.md-header {
+  background: var(--sbd-navy);
+  box-shadow: 0 1px 0 rgba(242, 181, 68, 0.35);
+}
+
+.md-header__title {
+  font-family: var(--sbd-serif);
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.md-header__button.md-logo img,
+.md-header__button.md-logo svg {
+  height: 1.6rem;
+  width: auto;
+}
+
+.md-search__form {
+  border-radius: 6px;
+}
+
+/* ---------- Navigation ---------- */
+
+.md-nav {
+  font-size: 0.72rem;
+}
+
+.md-nav__title {
+  font-family: var(--sbd-serif);
+  color: var(--sbd-heading);
+}
+
+/* Section labels ("The seven steps", "Appendices"). */
+.md-nav--primary .md-nav__item--section > .md-nav__link {
+  font-size: 0.64rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-nav__link--active,
+.md-nav__item .md-nav__link--active {
+  color: var(--md-typeset-a-color);
+  font-weight: 700;
+}
+
+/* Current chapter gets an amber marker in the left nav. */
+@media screen and (min-width: 76.25em) {
+  .md-nav--primary .md-nav__link--active {
+    box-shadow: inset 3px 0 0 var(--sbd-amber);
+    margin-left: -0.6rem;
+    padding-left: 0.6rem;
+  }
+}
+
+/* ---------- Callouts (the "Notional example" and disclaimer notes) ---------- */
+
+/* [dir] matches the theme's own selector, so this wins over it. */
+[dir] .md-typeset blockquote {
+  background: var(--sbd-callout-bg);
+  border-left: 4px solid var(--sbd-amber);
+  border-radius: 0 6px 6px 0;
+  color: var(--md-typeset-color);
+  padding: 0.7em 1.1em;
+  margin: 1.4em 0;
+}
+
+.md-typeset blockquote > :first-child {
+  margin-top: 0;
+}
+
+.md-typeset blockquote > :last-child {
+  margin-bottom: 0;
+}
+
+/* ---------- Tables ---------- */
+
+.md-typeset table:not([class]) {
+  font-size: 0.74rem;
+  border: 1px solid var(--sbd-rule);
+  border-radius: 6px;
+  box-shadow: none;
+  overflow: hidden;
+}
+
+.md-typeset table:not([class]) th {
+  background: var(--sbd-table-head-bg);
+  color: var(--sbd-table-head-fg);
+  font-weight: 700;
+  vertical-align: bottom;
+}
+
+.md-typeset table:not([class]) th a {
+  color: inherit;
+}
+
+.md-typeset table:not([class]) td {
+  border-top: 1px solid var(--sbd-rule);
+  vertical-align: top;
+}
+
+.md-typeset table:not([class]) tbody tr:nth-child(even) {
+  background: var(--sbd-table-stripe);
+}
+
+.md-typeset table:not([class]) tbody tr:hover {
+  background: var(--md-accent-fg-color--transparent);
+  box-shadow: none;
+}
+
+/* ---------- Code ---------- */
+
+.md-typeset code {
+  border-radius: 4px;
+}
+
+.md-typeset pre > code {
+  border-left: 3px solid var(--sbd-amber);
+}
+
+/* ---------- Pictures ---------- */
+
 .md-typeset img.sbd-diagram {
   display: block;
   max-width: 100%;
   height: auto;
-  margin: 1.2em auto;
+  margin: 1.4em auto;
+}
+
+/* ---------- Home page ---------- */
+
+/* The banner already carries the title, so the page heading is kept for
+   screen readers and search but not shown twice. */
+.md-typeset h1.sbd-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.md-typeset .sbd-hero {
+  display: block;
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px -12px rgba(16, 30, 54, 0.45);
+  margin: 0 0 1.4em;
+}
+
+.md-typeset .sbd-lede {
+  font-size: 1.12em;
+  line-height: 1.6;
+  max-width: 38em;
+}
+
+/* Seven steps and house rules as small card grids. */
+.md-typeset .sbd-steps > ol,
+.md-typeset .sbd-rules > ol {
+  list-style: none;
+  counter-reset: sbd;
+  display: grid;
+  gap: 0.7rem;
+  margin: 1em 0 1.6em;
+  padding: 0;
+  max-width: none;
+}
+
+.md-typeset .sbd-steps > ol {
+  grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr));
+}
+
+.md-typeset .sbd-rules > ol {
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+}
+
+.md-typeset .sbd-steps > ol > li,
+.md-typeset .sbd-rules > ol > li {
+  counter-increment: sbd;
+  position: relative;
+  margin: 0;
+  background: var(--sbd-card);
+  border: 1px solid var(--sbd-rule);
+  border-radius: 8px;
+  line-height: 1.45;
+}
+
+.md-typeset .sbd-steps > ol > li::before,
+.md-typeset .sbd-rules > ol > li::before {
+  content: counter(sbd);
+  font-family: var(--sbd-serif);
+  font-weight: 700;
+  color: var(--sbd-coral-deep);
+}
+
+[data-md-color-scheme="slate"] .md-typeset .sbd-steps > ol > li::before,
+[data-md-color-scheme="slate"] .md-typeset .sbd-rules > ol > li::before {
+  color: var(--sbd-coral);
+}
+
+/* Step cards: the whole card is the link. */
+.md-typeset .sbd-steps > ol > li {
+  padding: 0;
+  transition: border-color 150ms ease, transform 150ms ease;
+}
+
+.md-typeset .sbd-steps > ol > li::before {
+  position: absolute;
+  top: 0.55rem;
+  left: 0.8rem;
+  font-size: 1.5em;
+  pointer-events: none;
+}
+
+.md-typeset .sbd-steps > ol > li > a {
+  display: block;
+  min-height: 100%;
+  padding: 2.4rem 0.8rem 0.75rem;
+  font-weight: 700;
+  color: var(--sbd-heading);
+  text-decoration: none;
+}
+
+.md-typeset .sbd-steps > ol > li:hover {
+  border-color: var(--sbd-amber);
+  transform: translateY(-2px);
+}
+
+.md-typeset .sbd-rules > ol > li {
+  padding: 0.8rem 0.9rem 0.8rem 2.6rem;
+  border-left: 4px solid var(--sbd-amber);
+}
+
+.md-typeset .sbd-rules > ol > li::before {
+  position: absolute;
+  top: 0.62rem;
+  left: 0.9rem;
+  font-size: 1.15em;
+}
+
+/* ---------- Footer ---------- */
+
+.md-footer-meta {
+  font-size: 0.68rem;
+}
+
+.md-footer-meta,
+.md-footer-meta a {
+  color: rgba(246, 239, 226, 0.85);
+}
+
+/* ---------- Motion and print ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+
+  .md-typeset .sbd-steps > ol > li:hover {
+    transform: none;
+  }
+}
+
+/* Printing a chapter gives a clean page: the unofficial line stays,
+   the site chrome goes. */
+@media print {
+  .md-banner {
+    display: block !important;
+    background: none;
+    border-bottom: 2px solid #000;
+  }
+
+  .md-header,
+  .md-sidebar,
+  .md-footer,
+  .md-top,
+  .headerlink {
+    display: none !important;
+  }
+
+  .md-typeset {
+    font-size: 10.5pt;
+    color: #000;
+  }
+
+  .md-typeset a {
+    color: #000;
+    text-decoration: none;
+  }
+
+  .md-typeset h2::before {
+    background: #000;
+  }
+
+  .md-typeset table:not([class]) th {
+    background: #E6E6E6 !important;
+    color: #000 !important;
+  }
+
+  .md-typeset blockquote {
+    background: none;
+    border-left-color: #000;
+  }
 }
