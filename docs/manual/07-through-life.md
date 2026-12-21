@@ -231,7 +231,7 @@ Some things shouldn't wait for the next meeting, and some shouldn't stop at the 
 
 ### SPANNER's first quarter in service
 
-> **Notional example.** SPANNER, Sprocket & Daughters, Doris and everything that happened to them are fictional. The system, its risks R1 to R6 and controls C01 to C24 come from [worked example 1](worked-example-threat-model.md) and [worked example 2](worked-example-lenses.md); the go-live ITHC and its findings are in [worked example 3](worked-example-remediation.md).
+> **Notional example.** SPANNER, Sprocket & Daughters, Doris and everything that happened to them are fictional. The system, its risks R1 to R6 and controls C01 to C24 come from [worked example 1](worked-example-threat-model.md) and [worked example 2](worked-example-lenses.md); the go-live ITHC and its findings are in [worked example 4](worked-example-remediation.md).
 
 At entry to service, SPANNER's SRO made four decisions, [recorded in worked example 2](worked-example-lenses.md#the-sro-view-what-youre-accepting). Three of them came due at the first quarterly review, which is exactly why they were dated. The DTSL's change pack:
 

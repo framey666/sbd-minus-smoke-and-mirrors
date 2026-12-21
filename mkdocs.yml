@@ -64,7 +64,7 @@ nav:
   - Worked examples:
       - "1. Threat model: maintenance tracker": manual/worked-example-threat-model.md
       - "2. Lenses: maintenance tracker": manual/worked-example-lenses.md
-      - "3. Remediation loop: maintenance tracker": manual/worked-example-remediation.md
+      - "4. Remediation loop: maintenance tracker": manual/worked-example-remediation.md
   - Get the files: get-the-files.md
   - Appendices:
       - "A. Evidence test set": manual/appendix-a-evidence-tests.md

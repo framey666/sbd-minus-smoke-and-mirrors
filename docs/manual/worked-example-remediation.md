@@ -1,6 +1,6 @@
 > **Unofficial. Not MOD or NCSC endorsed.** All examples are notional. Any resemblance to a real programme would be deeply alarming.
 
-# Worked example 3: closing the loop after the ITHC
+# Worked example 4: closing the loop after the ITHC
 
 > **Notional example.** SPANNER, Sprocket & Daughters Ltd, the testers, the findings, the scores and every decision below are invented. The technique IDs and names come from the public MITRE ATT&CK knowledge base; no exploit detail is given or needed. **Draft for author review.**
 

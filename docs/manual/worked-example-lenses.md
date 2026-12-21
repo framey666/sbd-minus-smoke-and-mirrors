@@ -223,7 +223,7 @@ flowchart LR
     CH[Change or new threat] --> RR
 ```
 
-The ITHC findings from worked example 1's three routes go straight into this loop ([worked example 3](worked-example-remediation.md) does it for real, notionally speaking): each finding traces to a risk, changes a score, and shows up in the SRO view the next time it's run. Closed loop, no remediation spreadsheet orbiting on its own.
+The ITHC findings from worked example 1's three routes go straight into this loop ([worked example 4](worked-example-remediation.md) does it for real, notionally speaking): each finding traces to a risk, changes a score, and shows up in the SRO view the next time it's run. Closed loop, no remediation spreadsheet orbiting on its own.
 
 ## Good enough check
 
