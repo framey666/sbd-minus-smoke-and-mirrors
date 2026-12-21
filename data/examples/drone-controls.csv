@@ -1,0 +1,14 @@
+control,risks,delivered_by,control_text,csf_2_0,score,evidence
+C01,R1; R3,MOD,Every relayed sighting cross-checked against the drone's own sensors; switching it off needs the SRO,DE.AE-03,2,"Test T3: 12 of 12 planted pictures flagged with the cross-check on; 9 of 12 relayed as genuine with it off"
+C02,R1,MOD,"Commander acts only on a confirmed picture; an unconfirmed one can only cue a second look",PR.AT-01,2,Standing order signed; six commanders trained and tested in a tabletop exercise
+C03,R1,Shared,"Weekly known-answer flight, scored; sessions capped at four hours",DE.CM-06,1,Scheme written and one trial flight flown; no trend yet
+C04,R2,Shared,One-time challenge phrase on every instruction; the drone refuses anything without it,PR.AA-03,2,"Test T2: 20 of 20 false instructions refused and logged"
+C05,R2,MOD,"Drones hold to the tasked area and task list, whoever is asking",PR.AA-05,2,Boundary test at acceptance; repeated during test T2
+C06,R3,Shared,"Operator vetted before contract, with a named welfare contact and an annual review",GV.RR-04; GV.SC-06,2,Vetting confirmation; first welfare meeting recorded
+C07,R3,Shared,Third-party approaches reported within 24 hours; a duress word that brings the drones home,GV.SC-08,2,"Contract clause; test T5: duress word used without warning, drones home in nine minutes"
+C08,R4,MOD,"Tasking tells the operator where and when, never why",PR.DS-02,2,"Tasking template; 30 taskings sampled, two corrected and the template fixed"
+C09,R2; R4,Supplier,No other customer's drones flown in the same session,GV.SC-05,2,Contract clause; session log checked against the firm's bookings diary
+C10,R5,MOD,"Named accounts with multi-factor authentication on the ground station and tasking system",PR.AA-01; PR.AA-03,2,Account review and configuration export; ITHC found no way round it
+C11,R5,MOD,"Relayed picture and sensor feed stored separately, append-only, under different administrators",PR.DS-01; PR.AA-05,2,"ITHC finding: one administrator account reached both stores. Split, and retested by the testers"
+C12,R5,MOD,"Ground station in its own network segment, watched by the squadron's monitoring service",PR.IR-01; DE.CM-01,2,Firewall rule export; ITHC activity alerted within the agreed time
+C13,R6,Shared,"Second qualified operator within twelve months; camera-only flying until then",PR.IR-03,1,Contract clause and a named trainee; camera-only fallback flown once in test T5

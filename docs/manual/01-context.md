@@ -212,7 +212,7 @@ The medium case study is a squadron of surveillance drones flown by telepathic l
 
 When you can't draw the inside of something, draw what goes in and out of it. The delivery team put the drones, the ground station that records what the witch relays, and the tasking system inside the boundary. The witch went outside it, as a supplier delivering a service, which sends her straight to Chapter 5. The telepathic link became an interface with unknown properties, written down as an assumption to test, not quietly ignored.
 
-The other question was who the user is. Not the witch: she's an operator. The user is the commander who tasks the drones and acts on what they see. That changed the risk appetite: the harm that matters is a commander acting on false pictures, not a drone falling out of the sky.
+The other question was who the user is. Not the witch: she's an operator. The user is the commander who tasks the drones and acts on what they see. That changed the risk appetite: the harm that matters is a commander acting on false pictures, not a drone falling out of the sky. [Worked example 5](worked-example-medium-system.md) takes the drone through all seven steps.
 
 ## Legacy lane
 

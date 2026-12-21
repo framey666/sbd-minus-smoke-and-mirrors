@@ -1,0 +1,7 @@
+risk,short_name,priority,impact,capable_adapting_threat,threats
+R1,Commander acts on a false picture,High,5,yes,TH03; TH08
+R2,False instruction slipped into the link,High,4,yes,TH02
+R3,Witch coerced or bribed,High,5,no,TH04
+R4,Rival practitioner listens in,High,4,yes,TH01
+R5,Recordings or live feed altered or copied through the ground station,Medium,5,no,TH05; TH06
+R6,One witch is a single point of failure,Medium,3,no,TH07

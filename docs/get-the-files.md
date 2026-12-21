@@ -15,7 +15,7 @@ The files are served from this site rather than from GitHub, because GitHub is b
 
 Every chapter, worked example and appendix in one file, with the cover, the diagrams and the same disclaimer at the foot of every page. It's built from the same pages as this website each time the site is published, so the two never disagree. If they somehow do, the website wins.
 
-It's a big file (a few megabytes, about 170 pages), mostly because of the diagrams. Links between chapters jump within the PDF; links to downloads go to this website.
+It's a big file (a few megabytes, about 180 pages), mostly because of the diagrams. Links between chapters jump within the PDF; links to downloads go to this website.
 
 ## The quick way: one zip
 
@@ -38,6 +38,7 @@ Some mail guards and web proxies take a dim view of zips with scripts inside. If
 | [spanner-risks.csv](files/examples/spanner-risks.csv), [spanner-controls.csv](files/examples/spanner-controls.csv) | The notional SPANNER risk register and control list. Copy and rename them to run Lens 4 on your own capability | [Worked example 2](manual/worked-example-lenses.md) |
 | [spanner-sro-view.csv](files/lens-output/spanner-sro-view.csv), [spanner-caat-view.csv](files/lens-output/spanner-caat-view.csv), [spanner-supplier-view.csv](files/lens-output/spanner-supplier-view.csv) | Lens 4's three views of SPANNER: per risk for the SRO, per CSF outcome for CAAT, per control for the supplier | [Worked example 2](manual/worked-example-lenses.md) |
 | [spanner-golive-controls.csv](files/examples/spanner-golive-controls.csv), [spanner-golive-risks.csv](files/examples/spanner-golive-risks.csv), [spanner-golive-sro-view.csv](files/lens-output/spanner-golive-sro-view.csv), [spanner-golive-caat-view.csv](files/lens-output/spanner-golive-caat-view.csv) | SPANNER at go-live, after the ITHC findings were triaged into the register, with finding IDs in the evidence column, and Lens 4's SRO and CAAT views of it | [Worked example 4](manual/worked-example-remediation.md) |
+| [drone-risks.csv](files/examples/drone-risks.csv), [drone-controls.csv](files/examples/drone-controls.csv), [drone-sro-view.csv](files/lens-output/drone-sro-view.csv), [drone-caat-view.csv](files/lens-output/drone-caat-view.csv), [drone-supplier-view.csv](files/lens-output/drone-supplier-view.csv) | The notional witch-powered drone at go-live: its risks and controls, and Lens 4's three views of them | [Worked example 5](manual/worked-example-medium-system.md) |
 | [def-stan-05-138-csf.csv](files/def-stan-05-138-csf.csv) | 05-138 control IDs, short names, levels and CSF links, from MOD's published Issue 4 mapping. No requirement text. | [Appendix A](manual/appendix-a-evidence-tests.md) |
 
 They're CSV: plain text in columns. Excel, LibreOffice and Notepad all open them. If your browser shows the text instead of downloading it, right-click the link and choose *Save link as*.

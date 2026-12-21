@@ -92,6 +92,7 @@ nav:
       - "2. Lenses: maintenance tracker": manual/worked-example-lenses.md
       - "3. Small system: the goat's gateway": manual/worked-example-small-system.md
       - "4. Remediation loop: maintenance tracker": manual/worked-example-remediation.md
+      - "5. Medium system: the witch's drones": manual/worked-example-medium-system.md
   - "Part 5: Reference":
       - "A. Evidence test set": manual/appendix-a-evidence-tests.md
       - "B. Lenses": manual/appendix-b-lenses.md

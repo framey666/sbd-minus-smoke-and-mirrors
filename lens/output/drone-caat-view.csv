@@ -1,0 +1,16 @@
+outcome,target,target_set_by,due_by_service,score_weakest_link,weakest_control,status,risks,controls,book_tests
+DE.AE-03,4,R1,2,2,C01,On track,R1; R3,C01,
+DE.CM-01,3,R5,2,2,C12,On track,R5,C12,T4.07
+DE.CM-06,4,R1,2,1,C03,Short now,R1,C03,
+GV.RR-04,3,R3,2,2,C06,On track,R3,C06,T7.11
+GV.SC-05,3,R4,2,2,C09,On track,R2; R4,C09,T5.02
+GV.SC-06,3,R3,2,2,C06,On track,R3,C06,T5.03
+GV.SC-08,3,R3,2,2,C07,On track,R3,C07,T5.07
+PR.AA-01,3,R5,2,2,C10,On track,R5,C10,T4.03
+PR.AA-03,3,R2,2,2,C04,On track,R2; R5,C04; C10,T4.03
+PR.AA-05,3,R2,2,2,C05,On track,R2; R5,C05; C11,T4.03
+PR.AT-01,4,R1,2,2,C02,On track,R1,C02,T7.11
+PR.DS-01,3,R5,2,2,C11,On track,R5,C11,T4.04
+PR.DS-02,3,R4,2,2,C08,On track,R4,C08,T4.04
+PR.IR-01,3,R5,2,2,C12,On track,R5,C12,T4.06
+PR.IR-03,2,R6,2,1,C13,Short now,R6,C13,T4.08

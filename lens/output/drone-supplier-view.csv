@@ -1,0 +1,7 @@
+control,delivered_by,control_text,csf_2_0,level,status,linked_05_138,partly_linked_05_138
+C03,Shared,"Weekly known-answer flight, scored; sessions capped at four hours",DE.CM-06,L1,Linked: start from their 05-138 evidence,"3100 Security monitoring, 3101 Monitor security controls",
+C04,Shared,One-time challenge phrase on every instruction; the drone refuses anything without it,PR.AA-03,L1,Partly linked,,2304 Wireless network access control
+C06,Shared,"Operator vetted before contract, with a named welfare contact and an annual review",GV.RR-04; GV.SC-06,L1,Linked: start from their 05-138 evidence,"1400 Supply chain, 2700 Personnel pre-employment checks, 2701 Personnel security vetting*",
+C07,Shared,Third-party approaches reported within 24 hours; a duress word that brings the drones home,GV.SC-08,L1,No link at this level: specify it in the contract,,
+C09,Supplier,No other customer's drones flown in the same session,GV.SC-05,L1,Linked: start from their 05-138 evidence,1400 Supply chain,
+C13,Shared,Second qualified operator within twelve months; camera-only flying until then,PR.IR-03,L1,Linked: start from their 05-138 evidence,"2100 Resilience policy and process development, 2500 Resilient networks and systems, 2501 Design for resilience, 2502 Resilience preparation, 2704 Environmental controls",
