@@ -137,7 +137,7 @@ Real examples are hard to publish and easy to misread, so this book uses three e
 | Medium | A telepathic, witch-powered drone system | Novel technology, fuzzy boundaries, and some interesting questions about who is the user |
 | Small | A satellite gateway that streams brass band music to the regimental mascot | A small IT system that still needs proportionate assurance, and a goat with opinions |
 
-The trebuchet is our main thread. We'll follow it from a sketch on a whiteboard, through threat assessment, risk register, controls, supply chain and testing, into service and through its first few years of review. The other two pop up where they show something the trebuchet can't, usually that proportionate means smaller, not absent.
+The trebuchet is our main thread. We'll follow it from a sketch on a whiteboard, through threat assessment, risk register, controls, supply chain and testing, into service and through its first few years of review. The other two pop up where they show something the trebuchet can't, usually that proportionate means smaller, not absent. The goat also gets its own page, [worked example 3](worked-example-small-system.md), which walks its gateway through all seven steps in about six pages of artefacts.
 
 Every example artefact is notional and labelled as such. Where anything might look like it came from somewhere it shouldn't, there's a note explaining where it actually came from: a public source, or the author's imagination.
 

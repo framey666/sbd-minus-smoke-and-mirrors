@@ -249,7 +249,7 @@ Notice too that the jamming route was *tolerated*, not treated, because there's 
 
 > **Notional example.** Fictional gateway, fictional goat, real reasoning.
 
-The goat's gateway has four risks. The only one above appetite is that the gateway sits on a shared network and could be used as a way in to more important things on it. Treatment: put it in its own segment. One risk, one control, one bit of evidence. Small systems don't need small versions of big registers. They need the few risks that matter.
+The goat's gateway has four risks. The only one above appetite is that the gateway sits on a shared network and could be used as a way in to more important things on it. Treatment: put it in its own segment. One risk, one control, one bit of evidence. Small systems don't need small versions of big registers. They need the few risks that matter. The goat's full register, and the rest of its seven steps, are in [worked example 3](worked-example-small-system.md).
 
 ### The drone, briefly
 
