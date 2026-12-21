@@ -290,7 +290,7 @@ The colonel endorsed the report in ten minutes and asked one question: "Why is C
 
 > **Notional example.** Still fictional. The goat has now retired, but its gateway lives on.
 
-The gateway's worst risk is impact 2: a music outage and some mild embarrassment. Every control's target is 1 or 2. The scoring took twenty minutes. Nobody tried to get the brass band to a 3.
+Most of the gateway's risks are impact 2: a music outage and some mild embarrassment. Those controls target 1 or 2. The exception is the network segment, which guards the regiment's network rather than the music, so it targets 3. The scoring took twenty minutes. Nobody tried to get the brass band to a 3. The whole story is in [worked example 3](worked-example-small-system.md).
 
 ## Legacy lane
 
