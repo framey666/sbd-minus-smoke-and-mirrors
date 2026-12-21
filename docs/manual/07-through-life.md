@@ -196,6 +196,25 @@ flowchart TB
 
 The CAAT update comes last on purpose. It's the output of the review, not the review.
 
+### Events beat the calendar
+
+The quarterly review is a safety net, not a schedule. Attackers don't wait for it, and a new exploit for a component on your most serious attack route doesn't become less urgent because the next review is in eleven weeks. So the rule is simple: **when a trigger fires, the review happens then.** The calendar only catches what no trigger caught.
+
+| Event | How you hear about it | Review by | What the review asks |
+|---|---|---|---|
+| A vulnerability in a component you use is being exploited | NCSC alerts, supplier notices, the matching described under point 6 | Days for a component on an impact 5 attack route; within two weeks otherwise | Are we exposed? Which risk does it touch? Does the control on that route still hold? |
+| A threat change on one of your attack routes | Threat reporting, the Cyber Security Assessor, incidents at similar capabilities | Within two weeks; now if it's being actively used (see escalation below) | Has the likelihood of the risks on that route changed? |
+| An incident or near miss | Your own SOC and service desk | Within a week of closing it | Did the controls on that route work? What would have stopped it sooner? |
+| A significant change | The change check under point 4 | Before it goes live | Back to step 2, at the right weight |
+| A finding on a top risk | Scans, ITHC, audit | Within two weeks | Does the control still work as stated? Does the residual move? |
+| A supplier change | Supplier notification, as the contract requires (Chapter 5) | Before the change takes effect, where the contract allows | Who now holds which controls, and on what evidence? |
+
+The times are a starting point. Set your own in the SMP, from the impact of the risks each event can touch, the same way [Chapter 8 sets targets](08-measuring-it.md#targets-from-risk-not-habit).
+
+A triggered review is small. It looks only at the risks the event touches, uses the same rubric, and gets recorded in the same format as the quarterly. If a triggered review lands within a few weeks of the quarterly and covers the whole change pack, it counts as that quarter's review. One that covers a single risk doesn't: the next quarterly still happens, and starts by checking the triggered review's actions.
+
+Watch the ratio over a year. A capability with four calendar reviews and no triggered ones either lives a very quiet life or has triggers that aren't wired to anything. The [trebuchet's first year](#trebuchet-corner) had a triggered review in Q2, four hours after a chipset vulnerability was published, and a significant change in Q3. That's about right for something that's out in the world.
+
 ### When to escalate
 
 Some things shouldn't wait for the next meeting, and some shouldn't stop at the DTSL. Write these into the SMP so nobody has to argue about them on the day.
@@ -343,7 +362,7 @@ The goat's gateway has a quarterly vulnerability scan, an annual certificate ren
 - Did the handover pass the "explain it back without phoning anyone" test?
 - Does every review ask what changed, and record the answer?
 - Are escalation triggers written into the SMP, so nobody argues about them on the day?
-- Are review triggers defined, beyond the calendar?
+- Are review triggers defined, beyond the calendar, with a time to review for each, and do they take priority over the next scheduled review?
 - Does every change get a security check, with significant changes going back to step 2?
 - Is most evidence refreshed automatically, with its age tracked?
 - Could you say "are we exposed?" within a day, and have you timed it?

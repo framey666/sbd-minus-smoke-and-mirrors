@@ -79,7 +79,21 @@ flowchart TB
 
 For each inherited control, record three things: who provides it, what exactly it covers, and where the evidence lives. An inherited control without evidence is a hope, not a control. If you're on cloud, the provider's shared responsibility model and NCSC's Cloud Security Principles tell you which half of each control is yours.
 
-**3. Pick a baseline, then tailor it.** A baseline is a sensible starting set for a given level of impact. Use the asset categorisation from Chapter 3 to pick a low, moderate or high starting point. Then tailor: remove controls that answer no risk or requirement for this capability, and add controls the risk register needs that the baseline doesn't have. Write one line for each tailoring decision. "Removed: web content filtering. The trebuchet has no web access." That line is worth more in a review than any number of "compliant" ticks.
+**3. Pick a baseline, then tailor it.** A baseline is a sensible starting set for a given level of impact. Use the asset categorisation from Chapter 3 to pick a low, moderate or high starting point. Then tailor: remove controls that answer no risk or requirement for this capability, and add controls the risk register needs that the baseline doesn't have. Write one line for each tailoring decision. "Removed: spam protection. The trebuchet has no email." That line is worth more in a review than any number of "compliant" ticks.
+
+Why bother? Because a baseline is written for an average system at a given impact level, and your capability isn't average. Applied untouched, it does two kinds of damage at once. It spends money on controls that answer nothing here, and it misses the controls your threat model actually found, because no generic list could know about them. Worse, some baseline settings are actively wrong for a particular context, and applying them anyway produces exactly the workarounds that principle 4 warns about. Tailoring isn't a way of doing less. It's how the baseline gets pointed at your risks. There's a worked tailoring record in [Trebuchet corner](#tailoring-the-trebuchets-baseline) below.
+
+Each tailoring decision is one of five kinds:
+
+| Decision | When | What you record |
+|---|---|---|
+| Keep | The control answers a risk or requirement as written | The risk or requirement |
+| Inherit | It's kept, but a platform or provider already delivers it | Who provides it and where the evidence lives |
+| Change the setting | The control is right, but its default setting is wrong here | The setting, why, and anything that makes up the difference |
+| Strengthen | A risk needs more than the baseline asks | The risk, and the control statement that goes further |
+| Remove | No risk or requirement needs it | One line of reason |
+
+Plus **add**: controls the risk register needs that no baseline has at all.
 
 **4. Design to the four goals.** Use the threat model's attack sequences from Chapter 3. For each serious route, ask where you can *prevent* it, where you can *detect* it, and how you'd *limit* the damage if both fail. Controls at more than one point on the route are defence in depth. One control at the end of the route is a single point of failure.
 
@@ -196,9 +210,26 @@ Here are the trebuchet's controls for the three risks worked in Chapter 3, plus 
 | C6 | Remote access on the solar controller is disabled at build and checked at acceptance, so that it cannot be used to disable charging | R3 | Prevent | Own | Acceptance configuration record |
 | C7 | Each trebuchet holds the previous known-good firmware and can roll back on the crew's command, so that a bad update doesn't ground the battery | R2 | Limit | Own | Rollback test at integration |
 
-**Tailored out:** web content filtering and email protection from the baseline. The trebuchet has neither web access nor email, and if it ever acquires them, someone has gone badly wrong.
+### Tailoring the trebuchet's baseline
 
-**Tailored in:** C7, rollback, which isn't in a typical baseline in this form but answers the "limit the impact" goal for R2 directly.
+The trebuchet's integrity impact is as bad as it gets: a wrong firing solution is impact 5 in Chapter 3. Its confidentiality impact is modest, because a firing solution is stale within minutes. Rather than take the high baseline and pay for confidentiality controls nothing needs, the team starts from the NIST SP 800-53 moderate baseline and strengthens the integrity controls. Here's an extract of the tailoring record, one line per decision, with the risk register doing the deciding.
+
+| Baseline control | Decision | Reason | Risk or requirement |
+|---|---|---|---|
+| SI-8 Spam protection | Remove | No email. If the trebuchet ever acquires email, someone has gone badly wrong | None |
+| SC-18 Mobile code | Remove | No browser and no scripts. The only code it runs is signed firmware, covered by SI-7 below | None |
+| SC-15 Collaborative computing devices | Remove | No cameras or microphones. It's a trebuchet | None |
+| AC-11 Device lock | Change the setting | A fixed inactivity lock on the crew display would lock the crew out partway through a firing sequence, and crews would soon find a way to stop it locking at all. Instead: lock on crew change and when the unit is stowed, with the unit kept in the crew's custody | R1; Cabinet Office principle 4 |
+| AC-17 Remote access | Strengthen | The baseline manages remote access. R3 needs none at all on the solar controller | R3, becomes C6 |
+| SC-8 Transmission confidentiality and integrity | Strengthen | Generic link encryption isn't enough. Each firing solution must be authenticated per battery, and alerted on when it fails | R1, becomes C1 and C3 |
+| SI-7 Software, firmware and information integrity | Strengthen | Firmware is verified by the bootloader, and the signing key is protected at the prime | R2, becomes C4 and C5 |
+| AC-19 Access control for mobile devices | Inherit | The standard MOD tablet build already does this. The team adds only the enrolment step | R1, becomes C2 |
+| CP-10 System recovery and reconstitution | Keep, made specific | Recovery means rolling back to the last known-good firmware, on the crew's command | R2, becomes C7 |
+| AT-2 Literacy training and awareness | Keep | Crews need to know what a rejected-solution alert means and what to do about it | R1, supports C3 |
+
+Notice how little of it is removal. Three rows came out. The rest stayed, but most of them changed: strengthened where the threat model found something specific, re-set where the default would have backfired, inherited where someone else already does it. The device lock is the one-size-fits-all problem in miniature. The baseline setting is sensible for an office desktop. On a crew display it would have been switched off within a week, and the record would still have said "compliant".
+
+The rollback in C7 isn't in a typical baseline in this form at all. It's the "limit the impact" goal for R2, and it only exists because the team asked what happens when a bad update gets through anyway.
 
 **Design residual.** R1 comes down to likelihood 1, within appetite once C1 to C3 are evidenced. R3 is within appetite once C6 is checked. R2 stays outside appetite on paper, because C5 depends on the prime, and nobody has looked at the prime's signing process yet. The colonel knows this in one sentence, and it sets the agenda for Chapter 5.
 
@@ -242,6 +273,7 @@ The goat's gateway has three controls of its own: its own network segment (answe
 - Does every control trace to a risk or a documented requirement?
 - Have you inherited what you can, with evidence for each inherited control?
 - Is every tailoring decision recorded, one line each?
+- Where a baseline setting would be wrong for this capability, have you changed it and said why, rather than ticking it and working round it?
 - Can every control be tested, with the evidence named?
 - Does every control have an owner who'll run it in service?
 - Does every cloud service have a 14-principle shared responsibility table, with no principle unheld?

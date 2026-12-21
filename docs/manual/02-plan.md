@@ -110,6 +110,8 @@ flowchart LR
     SMP --> HO[Handover to<br/>Capability Owner]
 ```
 
+The SMP will also list the artefacts your assurance or approval board requires. Plan them as views of a few sources, not as separate documents: [the artefact map](artefact-map.md) shows how, and why it's cheaper.
+
 On many programmes the SMP is the document everyone has and nobody reads. It runs to eighty pages, half of them copied from policy, and it says very little that's specific to the capability. The fix isn't a better template. It's a shorter one.
 
 ## Good enough looks like

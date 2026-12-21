@@ -12,6 +12,7 @@ A plain-English field manual for UK Secure by Design. For Delivery Team Security
 |---|---|
 | Are new to all this | [Introduction](manual/00-introduction.md), then the steps in order |
 | Need to know what to do this week | The chapter for your current step, then its checkpoint |
+| Are drowning in mandatory documents for a board | [The artefact map](manual/artefact-map.md): five sources, every artefact drawn from them |
 | Have a system already in service | [The legacy lane](manual/legacy-lane.md) |
 | Have to score CAAT | [Chapter 8: Measuring it](manual/08-measuring-it.md) and [Appendix A](manual/appendix-a-evidence-tests.md) |
 | Are a supplier | The *For suppliers* section of each chapter, [Chapter 5](manual/05-supply-chain.md), and Lens 2 in [Appendix B](manual/appendix-b-lenses.md) |

@@ -39,6 +39,7 @@ Nobody is trying to fool you. The system rewards passing the next gate, so over 
 | Scores up since last quarter | Scores that rose before a gate with no new evidence | What evidence changed, not just what number changed |
 | A green RAG | That the report was complete, not that the risk is acceptable | Residual risk per risk, against your appetite |
 | A thick evidence pack | Money spent writing documents rather than testing and watching | Test results and monitoring records |
+| The same confident paragraph under several controls | Text written once for a template and pasted, true of any system | Evidence that names this capability and couldn't be swapped onto another |
 
 ### What to ask for
 
@@ -122,6 +123,30 @@ Notice what moves you up. Not better documents. At 2, the control is owned and h
 **3. Weakest link, not average.** When scores roll up from outcome to category, report the lowest score in the category, with the spread next to it. "Protect: 1 (range 1 to 4)" tells the truth. "Protect: 3.2" doesn't. If the tool averages automatically, put the minimum alongside it in the report.
 
 **4. Inherited controls carry their source's evidence.** Where a control is inherited from the enterprise, a cloud provider or a supplier (Chapters 4 and 5), score it on their evidence, checked for scope. If you can't get their evidence, you can't score it above 1, and that's a supplier conversation, not a scoring one.
+
+### Spotting recycled evidence
+
+Rule 1 has a loophole: evidence that exists, has all four fields, and says nothing about this capability. A paragraph written for another system, or for no system in particular, gets pasted into the evidence column because the deadline is Friday and the template needed filling. It happens wherever teams are short of time and long on templates, which is most places.
+
+Reuse isn't the problem. Reusing one source artefact to answer many frameworks is the whole point of map once, comply many. The problem is reusing a *claim* that was never true of this capability, or has stopped being true.
+
+The quickest check is the **swap test**: replace the capability's name in the evidence with another capability's name. If the text is still just as true, it isn't evidence about this capability. "Access to the system is controlled in line with JSP 440 and the principle of least privilege" passes the swap test for every system in Defence, so it proves nothing about yours. "Twelve accounts on the update service, reviewed on 3 March, two removed, list attached" fails it, which is what you want.
+
+Other signs, any of which should send you back to the source:
+
+| Sign | What it usually means |
+|---|---|
+| The same paragraph answers several different controls | Someone wrote one answer and spread it thin |
+| Another system's name, supplier, site or diagram appears in the text | Copied from a previous programme, and not checked |
+| Evidence dated before the capability or component existed | Describes a predecessor, a template or an intention |
+| Every item has the same date | Written in one sitting for the gate, not produced by the control working |
+| Text unchanged since last cycle while the score went up | The score moved without the evidence. Rule 2 applies |
+| Describes what *will* happen or *should* happen | A plan or a policy, not a record |
+| No numbers, names, counts or results anywhere | Nothing a stranger could check |
+
+Evidence that fails the swap test scores as no evidence: 1 at most. Don't treat it as misconduct. Treat it as a sign that the control owner hasn't been asked for the right thing, and ask for the record the control produces when it works: the log, the ticket, the test result, the list.
+
+For the DTSL, the cheapest defence is to ask for evidence in a form that can't be recycled: a dated record from the system, not a description of it. For the second line, the swap test takes seconds, which makes it the obvious first check on any sample.
 
 ## Targets from risk, not habit
 
@@ -213,6 +238,7 @@ Nothing new is written for scoring. Every input already exists if you followed C
 | Target | Set per control from the risk it treats, with the reason | 3 everywhere |
 | Score | The highest test passed, with the test named | A number agreed in a meeting |
 | Evidence | Title, version, date and location, from the current cycle for 3 and above | "It's on the SharePoint somewhere" |
+| Specific | Passes the swap test: counts, names, dates and results from this capability | A paragraph that would be just as true of any system |
 | Roll-up | Weakest link with range | Average |
 | SRO report | Gap list traced to risks, with actions | Spider diagram |
 | Second line | Sample checked, unsupported scores dropped | Not checked, or redone from scratch |
@@ -275,6 +301,7 @@ The gateway's worst risk is impact 2: a music outage and some mild embarrassment
 - Is every control's target set from the risk it treats, with the reason written down?
 - Is every score the highest test passed, with evidence a stranger could find from the four MOD fields?
 - Is evidence for level 3 and above from the current cycle?
+- Does every piece of evidence pass the swap test, naming something specific to this capability?
 - Do roll-ups report the weakest link, not the average?
 - Is every gap traced to a risk, with an owner and a date?
 - Does the SRO endorse on a gap list, not a spider diagram?
