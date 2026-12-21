@@ -8,7 +8,7 @@
 
 That component is a witch. If you've been handed a system with a machine learning model in it, you may feel you know her already.
 
-The drone has turned up in boxes in Chapters 1, 3, 5 and 6. This is the whole story in one place. The method doesn't change for novel technology. What changes is how honest you have to be about what you don't know, and how much weight you put on the parts you *do* understand to hold the strange part in place.
+The drone has turned up in boxes in Chapters 1, 3, 5 and 6. This is the whole story in one place. The method doesn't change for novel technology. What changes is how honest you have to be about what you don't know.
 
 > **The short version.** You can't assure the inside of something you can't explain. You can bound it, check its answers against something that fails differently, limit what anyone does on its word alone, and put a date on everything you're still unsure about.
 
@@ -70,14 +70,12 @@ Most of it is ordinary. These are the lines that aren't:
 | SMP item | Answer |
 |---|---|
 | Risk method | The squadron's five-point scales, plus one rule: **if nobody can estimate a likelihood, score it 4, write "unknown" beside it, and give it a test and a date** |
-| Testing, ordinary parts | CHECK ITHC of the ground station and tasking system. Slot requested now |
-| Testing, novel part | A second practitioner with no connection to Nettle, as red team. Also requested now. If you think CHECK testers are scarce, try booking a witch |
+| Testing | CHECK ITHC for the ordinary parts, slot requested now. For the novel part, a second practitioner with no connection to Nettle, as red team. If you think CHECK testers are scarce, try booking a witch |
 | Pass criteria | Written and signed before any test is run |
 | Review triggers | Quarterly, and on any change to the operator, the drones' software or the cross-check |
 | Fallback | Camera-only flying: slower, no use in cloud, but it needs no witch |
-| Budget | Includes training a second operator, and a retest of the novel part every year |
 
-The DTSL spent an afternoon on the pass criteria. It was the best-value afternoon of the project. When nobody knows what good looks like, the temptation is to run the test, look at the result, and decide that *that's* what good looks like.
+The pass criteria took an afternoon, the best-value one of the project. When nobody knows what good looks like, the temptation is to run the test, look at the result, and decide that *that's* what good looks like.
 
 ## Step 3: Risk management
 
@@ -107,7 +105,7 @@ There's no catalogue of attacks on telepathic links, so the team worked backward
 | TH07 | F3, F4 | The only witch is unavailable |
 | TH08 | F4, F5 | Quality drifts. A tired witch fills the gaps with what she expects to see, and sounds exactly as certain as before |
 
-TH08 has no attacker in it, like SPANNER's Friday sign-off in [worked example 1](worked-example-threat-model.md). It may be the likeliest thing on the list. The danger isn't that she stops being right. It's that nothing in her voice tells you when.
+TH08 has no attacker in it, like SPANNER's Friday sign-off in [worked example 1](worked-example-threat-model.md). It may be the likeliest thing on the list, and nothing in her voice tells you when it's happening.
 
 Two flows have no threat of their own, and a reason. F1 is an ordinary request on the squadron's network and inherits that network's controls. F2 reaches Nettle on her firm's laptop, which is covered at step 5; what F2 gives away is limited by saying less in it (control C08).
 
@@ -169,11 +167,11 @@ Four of the six likelihoods are marked "unknown". That's not a gap in the regist
 Four of these do the heavy lifting for the part nobody understands, and all four would work just as well on a model.
 
 - **C01 checks the answer, not the thinking.** Nobody can audit how Nettle knows what she knows. Anybody can compare what she said with what the sensors recorded. The one design rule is that the check must *fail differently*: a sensor that would be fooled by the same plywood isn't a check, it's a second opinion from the same witch.
-- **C02 limits what a wrong answer can do.** It's a rule for the commander, not the technology, and it costs nothing but patience.
+- **C02 limits what a wrong answer can do.** It costs nothing but patience.
 - **C05 limits what the operator can do.** However convincing the instruction, a drone won't leave its tasked area. The boundary is enforced by something simple that doesn't take suggestions.
 - **C03 watches for drift.** Once a week she's sent to look at something whose answer is already known. She isn't told which flight it is.
 
-C03 also has a personal side. It measures a person's performance, so Nettle was told it exists, why, and who sees the scores. That conversation belongs in the DPIA too.
+C03 measures a person's performance, so Nettle was told it exists, why, and who sees the scores. That goes in the DPIA too.
 
 **Considered and left out**, because no risk needs them or they wouldn't work:
 
@@ -181,7 +179,6 @@ C03 also has a personal side. It measures a person's performance, so Nettle was 
 |---|---|
 | Encrypting the telepathic link | Nobody can say what we'd be encrypting. Claiming it would be worse than admitting it (R4) |
 | Asking Nettle how confident she is, and trusting that | TH08: she sounds equally certain when she's wrong. Her confidence is recorded, but it never replaces C01 |
-| A full record of her reasoning | It would be long and sincere, and no use for telling true from false |
 | A second witch on every flight | Doubles the cost, and two witches looking at the same plywood both see cows |
 
 ## Step 5: Supply chain
@@ -190,24 +187,13 @@ C03 also has a personal side. It measures a person's performance, so Nettle was 
 
 MOD's risk assessment for the contract came out at Def Stan 05-138 Level 1 (notional, like everything else here). Nettle & Thrupp showed Cyber Essentials for the laptop. The kettle was out of scope.
 
-All of that is worth having. F2 arrives on that laptop, after all. But none of it says anything about whether Nettle can be fooled, and that's the trap with a novel supplier: the certificates are real, they're in date, and they're about something else. Here's the split.
-
-| Question | Evidence about the firm | Evidence about the capability |
-|---|---|---|
-| Is the IT looked after? | Cyber Essentials, 05-138 responses | - |
-| Is the operator who she says she is, and suitable? | - | Vetting confirmation, training record |
-| Can she be deceived, and how often? | - | Test T3 and the weekly known-answer scores |
-| Is she working for anyone else at the time? | - | Session log against the bookings diary |
-| Would we hear about an approach? | - | Contract clause, exercised in test T5 |
+All of that is worth having. F2 arrives on that laptop, after all. But none of it says whether Nettle can be fooled, and that's the trap with a novel supplier: the certificates are real, in date, and about something else. The evidence that mattered was her vetting confirmation, her training record, the session log checked against the bookings diary, and the results of the deception test in step 6.
 
 The Security Aspects Letter told the firm what was sensitive: the taskings and the recordings. The contract said what to do about it, in terms that could be checked: C06, C07, C09 and C13, each with a number or a date in it.
 
-Two clauses were argued over, and both earned their place later:
+Two notice clauses earned their place later. The firm must say before it changes the operator, because a different witch is a different component. The drone manufacturer must give ten working days' notice of any software release, with a list of what it changes.
 
-- **Tell us before you change the operator.** A different witch is a different component. Evidence about Nettle doesn't transfer.
-- **Tell us before an update.** The drone manufacturer must give ten working days' notice of any software release, with a list of what it changes.
-
-**What the lens said.** Running [Lens 4](worked-example-lenses.md) over the drone's controls finds that four of the six supplier or shared ones link to 05-138 controls at Level 1. Read those links with care. C03 links to security monitoring, and C13 to resilience, because they share a CSF outcome. The firm's evidence there is about its laptop. A link tells you where to start asking. It doesn't tell you the answer is any good, and with a novel component it usually isn't. C07 links to nothing at that level, so if it isn't in the contract, it doesn't exist.
+**What the lens said.** Running [Lens 4](worked-example-lenses.md) over the drone's controls finds that four of the six supplier or shared ones link to 05-138 controls at Level 1. Read those links with care. C03 links to security monitoring because they share a CSF outcome, but the firm's evidence there is about its laptop. A link tells you where to start asking, not that the answer is any good. C07 links to nothing at that level, so if it isn't in the contract, it doesn't exist.
 
 ## Step 6: Assure, verify, test
 
@@ -235,20 +221,7 @@ T3 is the one everybody remembers. Sloe's team put eleven plywood cows in a fiel
 
 ### What the SRO saw
 
-The lens turned the register and scores into one table. Nothing can score above 2 before entry to service, because level 3 needs records from two review cycles ([Chapter 8](08-measuring-it.md)).
-
-<!-- begin: sro -->
-| Risk | Priority | Short now: fix before service (score / due) | On track: climb in service | At target |
-|---|---|---|---|---|
-| R1 Commander acts on a false picture | High | C03 Weekly known-answer flight, scored; sessions capped at four hours (1 / 2) | C01, C02 | - |
-| R2 False instruction slipped into the link | High | None | C04, C05, C09 | - |
-| R3 Witch coerced or bribed | High | None | C01, C06, C07 | - |
-| R4 Rival practitioner listens in | High | None | C08, C09 | - |
-| R5 Recordings or live feed altered or copied through the ground station | Medium | None | C10, C11, C12 | - |
-| R6 One witch is a single point of failure | Medium | C13 Second qualified operator within twelve months; camera-only flying until then (1 / 2) | - | - |
-<!-- end: sro -->
-
-And the residual risks, one line each:
+Two of the thirteen controls were short of the level 2 due by entry to service: C03 (no trend in the scores yet) and C13 (no second operator yet). The other eleven were at 2, which is as high as anything can honestly score before it has been through two review cycles ([Chapter 8](08-measuring-it.md)). [Lens 4's SRO view](../files/lens-output/drone-sro-view.csv) has the full list. What the SRO decided on was the residual risks, one line each:
 
 | Risk | Residual | Why | Decision |
 |---|---|---|---|
@@ -259,9 +232,9 @@ And the residual risks, one line each:
 | R5 | L1, I5 | One stolen login no longer reaches both sources. Retested | Accepted |
 | R6 | L4, I2 | The fallback works, slowly | Accepted until the twelve-month date for the second operator |
 
-R4 is the line to copy. The likelihood hasn't moved, because nothing was learned that would move it. The team reduced the impact instead, wrote down what they couldn't show, and gave the acceptance an end date. The SRO read it twice and said it was the first time anybody had told them "we don't know" in fewer than four pages.
+R4 is the line to copy. The likelihood hasn't moved, because nothing was learned that would move it. The team reduced the impact instead, wrote down what they couldn't show, and gave the acceptance an end date.
 
-Two outcomes in the lens's CAAT view, DE.AE-03 and DE.CM-06, have no test in [Appendix A](appendix-a-evidence-tests.md). Novel systems do that. The DTSL used T3 and the weekly scores as the evidence, and recorded why they were enough.
+Two of the CSF outcomes, DE.AE-03 and DE.CM-06, have no test in [Appendix A](appendix-a-evidence-tests.md). Novel systems do that. The DTSL used T3 and the weekly scores as evidence, and recorded why.
 
 ## Step 7: Through-life
 
@@ -273,29 +246,23 @@ For an ordinary system, "nothing has changed" is good news. For this one it isn'
 |---|---|---|---|
 | Week 8 | Known-answer scores were steady until the fourth hour, then fell off | R1, C03 | Session cap cut from four hours to three. Scores recovered. C03 to level 2, and the SRO closed the eight-week condition |
 | Month 4 | A drone software update arrived, with notice. Buried in its defaults, it switched the cross-check off | R1, C01 | A short rerun of T3 on the ground caught it before anyone flew. "Cross-check on" is now a pre-flight check, with a record |
-| Month 5 | A "recruitment consultant" offered Nettle a startling day rate for work they wouldn't describe | R3, C07 | Reported in three hours. Welfare contact called the same day; passed to the security authorities |
 | Month 6 | R4's acceptance ran out. The retest, by a different practitioner, was inconclusive again | R4 | Not renewed as it stood. The most sensitive taskings now fly camera-only, and the rest is accepted for another six months |
-| Month 9 | Nettle caught a cold and reported a hillside that wasn't there | R1, R6 | Flagged by the cross-check. Session stopped, two days of camera-only flying, soup sent |
 | Month 11 | The second operator qualified | R6, C13 | Treated as a new component: vetting, T2, T3 and her own known-answer baseline, all before her first live task |
-
-Three of those deserve a second look.
 
 **Month 4** is why "minor update" isn't a security category. Nobody attacked anything. A default changed, and the most important control in the system went quietly to sleep. If a control matters that much, check that it's *on*, not just that it exists.
 
-**Month 6** is where most acceptances go wrong. The easy thing was to change the date and carry on. An acceptance that's renewed every six months without a decision is just a risk nobody's treating, with better paperwork. The question to ask is, "what will we do differently, now that we still don't know?"
-
-**Month 11** was unpopular, because the new operator had passed the same training. But T3's result was about Nettle. The new operator turned out to be better at cows and worse at boats, and the commanders know that now.
+**Month 6** is where most acceptances go wrong. The easy thing was to change the date and carry on. An acceptance that's renewed without a decision is just an untreated risk with better paperwork. Ask, "what will we do differently, now that we still don't know?"
 
 ### CAAT at the end of year one
 
 | Control | Target | Score | Why |
 |---|---|---|---|
-| C01 Cross-check | 4 | 3 | Worked and retested over several cycles, and caught a real error in month 9. Nobody yet tracks the false alarm rate against a target. Gap, with an owner and a date |
+| C01 Cross-check | 4 | 3 | Worked and retested over several cycles. Nobody yet tracks the false alarm rate against a target. Gap, with an owner and a date |
 | C02 Confirmed pictures only | 4 | 3 | Sampled every quarter, two lapses, both followed up. No measure yet. Gap |
 | C03 Known-answer flights | 4 | 4 | A measure with a target, reviewed, and it changed something: the three-hour cap |
 | C13 Second operator | 2 | 2 | In place, tested, and has covered a session |
 
-The other nine moved from 2 to 3 on their second cycle of records. C01 to C03 have a target of 4 because R1 is the severe risk with an adversary who adapts. Plywood gets better. The target comes from [Chapter 8's table](08-measuring-it.md#targets-from-risk-not-habit), not from the general feeling that witches are important.
+The other nine moved from 2 to 3 on their second cycle of records. C01 to C03 have a target of 4 because R1 is the severe risk with an adversary who adapts. Plywood gets better. The targets come from [Chapter 8's table](08-measuring-it.md#targets-from-risk-not-habit).
 
 ## If your witch is a model
 
@@ -314,39 +281,27 @@ Swap the witch for a machine learning model and most of this page still stands. 
 | The weekly known-answer flight | A fixed evaluation set, run on a schedule and after every change | AML.M0008 Validate AI Model |
 | A new operator is a new component | A new model version is a new component, even with the same name | Rerun your tests before you switch |
 
-One place the comparison breaks: Nettle can use a duress word, take responsibility and be sent soup. A model can't. Vetting, welfare and reporting an approach have no direct equivalent, so put that effort into provenance and into protecting the people and accounts that can change the model.
+One place the comparison breaks: Nettle can be vetted, use a duress word and report an approach. A model can't, so put that effort into provenance and into protecting the people and accounts that can change the model.
 
 Two public documents sit alongside all this. The government's *Code of Practice for the Cyber Security of AI* is voluntary, and its 13 principles cover much of the same ground: threats (principle 3), human responsibility (4), supply chain (7), testing (9) and monitoring behaviour (12). In MOD, *JSP 936 Part 1* is the policy for adopting AI at all, and it asks for a good deal more than security. Secure by Design doesn't replace it. If your capability has AI in it, find out early who your JSP 936 contact is.
 
 ## The whole pack
 
-| Artefact | Size | Built in |
-|---|---|---|
-| Context statement, boundary diagram, appetite, categorisation, assumptions | Two pages | Step 1 |
-| DPIA | Four pages | Steps 1, 3 and 4 |
-| Security Management Plan, with pass criteria | Two pages | Step 2 |
-| Threat assessment and threat model, two routes | Three pages | Step 3 |
-| Risk register | Two pages | Step 3 |
-| Control set and "left out" list | Two pages | Step 4 |
-| Supplier evidence and contract requirements | Two pages | Step 5 |
-| Test records, and one-page summaries of the ITHC and red team reports | Four pages | Step 6 |
-| SRO decision | One page | Step 6 |
-
-About 22 pages. The goat needed six. The extra pages went on the unknowns and the testing, not on longer introductions.
+About 22 pages: two of context, a four-page DPIA, two of plan, three of threat model, two each for the register, controls and supplier evidence, four of test records and a one-page SRO decision. The goat needed six. The extra went on the unknowns and the testing, not on longer introductions.
 
 ## The trap
 
 Novel systems fail in one of two directions, and they're opposites.
 
-**"It's too new to assess."** Nobody can explain the link, so the risk assessment says "novel technology, standard controls applied", and the one thing that needed attention gets a sentence. Somebody senior calls it magic, everyone nods, and the questions stop. Not being able to see inside something is a reason to look harder at its edges.
+**"It's too new to assess."** Nobody can explain the link, so the risk assessment says "novel technology, standard controls applied", and the one thing that needed attention gets a sentence. Not being able to see inside something is a reason to look harder at its edges.
 
-**"We must understand it first."** The opposite: eighteen months and a research programme trying to explain telepathy, while the squadron flies without any controls because the paper isn't finished. You don't need a theory of witches. You need to know how often she's wrong, how you'd notice, and what happens next.
+**"We must understand it first."** Eighteen months of research into telepathy, while the squadron flies without controls because the paper isn't finished. You don't need a theory of witches. You need to know how often she's wrong, how you'd notice, and what happens next.
 
 There's a quieter one as well: spending the whole budget on the exotic part. The only control that failed outright on this page was an administrator account on a server.
 
 ## For suppliers
 
-If you supply the strange part, your customer is nervous, and "trust us, it's proprietary" makes it worse. You don't have to give away how it works. Give them how it *fails*: what you tested, on what, how often it was wrong, and which conditions make it worse. Tell them before you change it. Accept test criteria you didn't write. A supplier who says "it struggles with boats" is worth three who say it's 99% accurate and can't say at what.
+If you supply the strange part, your customer is nervous, and "trust us, it's proprietary" makes it worse. You don't have to give away how it works. Give them how it *fails*: what you tested, on what, how often it was wrong, and which conditions make it worse. Tell them before you change it. A supplier who says "it struggles with boats" is worth three who say it's 99% accurate and can't say at what.
 
 ## Good enough check
 
@@ -365,7 +320,7 @@ If you can tick those eight for a system nobody fully understands, you're in bet
 
 The drone's go-live risks and controls: [drone-risks.csv](../files/examples/drone-risks.csv) and [drone-controls.csv](../files/examples/drone-controls.csv). Lens 4's views of them: [drone-sro-view.csv](../files/lens-output/drone-sro-view.csv), [drone-caat-view.csv](../files/lens-output/drone-caat-view.csv) and [drone-supplier-view.csv](../files/lens-output/drone-supplier-view.csv).
 
-To rebuild them, from the book's folder: `python lens/lens_capability.py drone L1`. The "What the SRO saw" table is refreshed by `python lens/build_all.py`. The words around it aren't.
+To rebuild them, from the book's folder: `python lens/lens_capability.py drone L1`.
 
 ## Sources
 
