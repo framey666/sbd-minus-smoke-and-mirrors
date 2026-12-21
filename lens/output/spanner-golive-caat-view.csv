@@ -1,0 +1,19 @@
+outcome,target,target_set_by,due_by_service,score_weakest_link,weakest_control,status,risks,controls,book_tests
+DE.CM-01,4,R3,2,1,C15,Short now,R3,C15,T4.07
+DE.CM-03,3,R1,2,0,C05,Short now,R1,C05,
+DE.CM-06,3,R2,2,0,C10,Short now,R2,C10,
+DE.CM-09,4,R3,2,0,C19,Short now,R3; R4,C15; C19,T4.07; T7.08
+GV.SC-05,3,R2,2,2,C06,On track,R2; R5,C06; C20,T5.02
+GV.SC-07,3,R5,2,2,C22,On track,R5,C22,T4.02; T4.10; T5.04; T5.05
+ID.AM-07,2,R4,2,1,C16,Short now,R4,C16,T1.07
+PR.AA-01,4,R3,2,2,C01,On track,R1; R3,C01; C13,T4.03
+PR.AA-03,3,R1,2,2,C01,On track,R1; R2,C01; C07,T4.03
+PR.AA-05,4,R3,2,1,C08,Short now,R1; R2; R3; R4,C02; C08; C12; C17,T4.03
+PR.DS-01,3,R1,2,2,C03,On track,R1; R4; R6,C03; C04; C18; C23; C24,T4.04
+PR.DS-11,3,R2,2,2,C09,On track,R2,C09,T4.08; T6.06
+PR.IR-01,4,R3,2,1,C11,Short now,R3,C11; C14,T4.06
+PR.PS-01,2,R6,2,3,C23,At target,R6,C23,T4.05
+PR.PS-02,3,R5,2,2,C21,On track,R5,C21,T7.04
+PR.PS-04,3,R1,2,0,C10,Short now,R1; R2,C03; C10,T4.07
+PR.PS-06,3,R5,2,2,C20,On track,R5,C20,T4.09
+RC.RP-03,3,R2,2,2,C09,On track,R2,C09,T6.06
