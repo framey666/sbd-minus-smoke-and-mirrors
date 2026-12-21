@@ -6,6 +6,17 @@ Everything in this book that you might want to filter, sort, paste into your own
 
 The files are served from this site rather than from GitHub, because GitHub is blocked on plenty of work networks and this site usually isn't. If your network blocks this site too, well, you're reading this somehow.
 
+## The whole book as a PDF
+
+<!-- Plain HTML link on purpose: the PDF is made after MkDocs builds the site
+     (npm run pdf), so MkDocs can't check it and would otherwise fail the
+     strict build. The ../ is because this page is served at get-the-files/. -->
+<a class="md-button md-button--primary" href="../files/sbd-minus-smoke-and-mirrors.pdf" download>Download the book (PDF)</a>
+
+Every chapter, worked example and appendix in one file, with the cover, the diagrams and the same disclaimer at the foot of every page. It's built from the same pages as this website each time the site is published, so the two never disagree. If they somehow do, the website wins.
+
+It's a big file (a few megabytes, about 170 pages), mostly because of the diagrams. Links between chapters jump within the PDF; links to downloads go to this website.
+
 ## The quick way: one zip
 
 [Download everything (zip)](files/sbd-minus-smoke-and-mirrors-files.zip){ .md-button .md-button--primary }

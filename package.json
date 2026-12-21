@@ -5,7 +5,8 @@
   "license": "MIT",
   "type": "module",
   "scripts": {
-    "diagrams": "node tools/render-diagrams.mjs"
+    "diagrams": "node tools/render-diagrams.mjs",
+    "pdf": "node tools/pdf/build-pdf.mjs"
   },
   "devDependencies": {
     "@mermaid-js/mermaid-cli": "12.2.0",
