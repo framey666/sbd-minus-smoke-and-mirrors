@@ -2,7 +2,7 @@
 
 # Worked example 5: a medium system nobody understands, all seven steps
 
-> **Notional example.** The squadron, the drones, the witch, her firm, her rivals, the test results, every risk and every score on this page are invented. No real system, unit or supplier sits behind any of it, and nothing here describes how a real drone works. The technique IDs and names come from the public MITRE ATT&CK and MITRE ATLAS knowledge bases; no exploit detail is given or needed. **Draft for author review.**
+> **Notional example.** The squadron, the drones, the witch, her firm, her rivals, the test results, every risk and every score on this page are invented. No real system, unit or supplier sits behind any of it, and nothing here describes how a real drone works. The technique IDs and names come from the public MITRE ATT&CK and MITRE ATLAS knowledge bases; no exploit detail is given or needed.
 
 [Worked example 3](worked-example-small-system.md) took a goat's music player through all seven steps. It was small, and every part of it was well understood. This one is neither. It has a component at its heart that nobody can see inside, no standard describes, and no tester has a methodology for.
 
