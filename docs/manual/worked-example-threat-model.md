@@ -221,7 +221,7 @@ This is the payoff. Instead of "scan everything and check the firewall", the ITH
 2. **Route B.** Starting from code execution in the SPANNER app, what can the tester reach through the connector? Anything on the MOD side beyond the named calls is a finding.
 3. **Route C and R6.** With a tablet in hand, can a tester sign off a job as someone else, or sign off a safety-critical task alone? What can they read from a locked, lost device?
 
-Each finding then traces back to a risk and a control, and the retest checks the same route. That's the closed loop from Chapter 6.
+Each finding then traces back to a risk and a control, and the retest checks the same route. That's the closed loop from Chapter 6, and [worked example 4](worked-example-remediation.md) shows it running.
 
 ## Assumptions to check
 

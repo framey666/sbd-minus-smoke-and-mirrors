@@ -37,6 +37,7 @@ PAGE = os.path.join(MANUAL, "appendix-b-lenses.md")
 # supplier's contracted 05-138 level, the page whose tables it refreshes).
 WORKED_EXAMPLES = [
     ("spanner", "L2", "worked-example-lenses.md"),
+    ("spanner-golive", "L2", "worked-example-remediation.md"),
 ]
 
 # The lists the website offers for download (see hooks/downloads.py).

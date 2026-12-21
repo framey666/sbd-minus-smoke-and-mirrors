@@ -1,0 +1,25 @@
+control,risks,delivered_by,control_text,csf_2_0,score,evidence
+C01,R1,Shared,Individual sign-in and re-authentication at sign-off,PR.AA-01; PR.AA-03,2,Design note and acceptance test record from the last release
+C02,R1,MOD,Second-person countersign for safety-critical tasks,PR.AA-05,2,"Built for go-live. ITHC finding IT-01 (offline countersign by the same engineer) contained by requiring a live connection to countersign; contained version re-tested internally, test record attached. Tester retest of the full fix booked for Q1"
+C03,R1,Supplier,Append-only record history,PR.DS-01; PR.PS-04,2,Control statement and test record from build acceptance
+C04,R1,Supplier,"Sync conflicts queued for review, never silently resolved",PR.DS-01,2,"Built for go-live. ITHC Route C: two forced sync conflicts both queued for review (pass, report section 4.2)"
+C05,R1,MOD,Sign-off checks reviewed by supervisors,DE.CM-03,0,Not started
+C06,R2,MOD,Contract requirements for supplier access,GV.SC-05,2,Contract schedule with security requirements; checked at contract award
+C07,R2,Supplier,Phishing-resistant MFA for supplier admins,PR.AA-03,2,"Configuration export and test record. ITHC finding IT-04 (break-glass account on password only) fixed before go-live: hardware key added, config export and supplier's re-run witnessed by DTSL"
+C08,R2,Shared,Just-in-time admin access approved by MOD,PR.AA-05,1,"Process written; standing admin accounts still exist. ITHC finding IT-05: tester reached admin rights through one, as expected. Covered by the SRO's dated acceptance"
+C09,R2,Supplier,"Immutable backups in a separate account, restore tested",PR.DS-11; RC.RP-03,2,"Backup design, one restore test record, and ITHC Route A: tester with admin rights could not delete or alter the backups (pass)"
+C10,R2,Shared,MOD visibility of supplier admin activity,DE.CM-06; PR.PS-04,0,No log feed to MOD yet (flow F8). ITHC finding IT-05: nobody at MOD noticed the tester's admin activity or new access key. Covered by the SRO's dated acceptance
+C11,R3,Shared,Brokered interface allowing only named calls to Doris,PR.IR-01,1,Designed; the general-purpose VPN is still in use
+C12,R3,MOD,Least-privilege service account on Doris,PR.AA-05,1,Account narrowed in part; Doris limits how far
+C13,R3,Supplier,"Connector credentials in a credential vault, rotated",PR.AA-01,2,Vault configuration and rotation test record
+C14,R3,MOD,Doris segmented from the wider network,PR.IR-01,2,Network design and firewall rule review record. ITHC finding IT-07: VPN tunnel left up after the nightly-export decision; tunnel removed and testers confirmed it on site the same day
+C15,R3,Shared,Connector activity monitored,DE.CM-01; DE.CM-09,1,Connector logs exist; nobody reviews them yet
+C16,R4,MOD,SRO and data owner decide how the aggregate is handled,ID.AM-07,1,Question raised with the SRO; decision pending
+C17,R4,Supplier,Role-based access by fleet,PR.AA-05,2,Role design and access test record
+C18,R4,Supplier,Exports limited to what the dashboard needs,PR.DS-01,2,Export specification and test record
+C19,R4,Supplier,Bulk-read alerts,DE.CM-09,0,Not started
+C20,R5,Shared,"Secure development requirements in the contract, including a software bill of materials",GV.SC-05; PR.PS-06,2,Contract schedule and first software bill of materials
+C21,R5,Shared,Signed builds checked before MOD's tablet management will deploy them,PR.PS-02,2,Signing design and a rejected unsigned build in the test record
+C22,R5,MOD,Supplier assurance at step 5,GV.SC-07,2,Supplier assurance record for Sprocket & Daughters
+C23,R6,MOD,Managed tablets with encryption and remote wipe (inherited from MOD tablet management),PR.PS-01; PR.DS-01,3,Tablet management service's compliance reports from the last two quarters
+C24,R6,Supplier,Offline cache limited to the engineer's own jobs and a few days,PR.DS-01,2,"Design note and test record. ITHC: tester read nothing from a locked, lost tablet (pass)"
