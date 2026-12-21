@@ -2,7 +2,7 @@
 
 # Worked example 2: running the lenses over SPANNER
 
-> **Notional example.** SPANNER, Sprocket & Daughters Ltd, the scores, the evidence and every decision below are invented. The 05-138 control numbers and names come from MOD's published Issue 4 mapping, and the CSF IDs from NIST's public framework. **Draft for author review.**
+> **Notional example.** SPANNER, Sprocket & Daughters Ltd, the scores, the evidence and every decision below are invented. The 05-138 control numbers and names come from MOD's published Issue 4 mapping, and the CSF IDs from NIST's public framework.
 
 [Worked example 1](worked-example-threat-model.md) ended with six risks, R1 to R6, and a list of candidate controls with CSF 2.0 IDs next to them. Good. Now three people want three different things from that list, all by Thursday:
 

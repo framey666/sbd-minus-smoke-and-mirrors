@@ -2,7 +2,7 @@
 
 # Worked example 4: closing the loop after the ITHC
 
-> **Notional example.** SPANNER, Sprocket & Daughters Ltd, the testers, the findings, the scores and every decision below are invented. The technique IDs and names come from the public MITRE ATT&CK knowledge base; no exploit detail is given or needed. **Draft for author review.**
+> **Notional example.** SPANNER, Sprocket & Daughters Ltd, the testers, the findings, the scores and every decision below are invented. The technique IDs and names come from the public MITRE ATT&CK knowledge base; no exploit detail is given or needed.
 
 Here's how it usually goes. The ITHC report arrives as a PDF. Someone copies the findings into a spreadsheet called "Remediation plan v3 FINAL", sorts it by severity, and colours the criticals red. The criticals and highs get fixed and retested. The mediums get "accepted". Six months later the spreadsheet has 40 rows, nobody knows which risk any of them belongs to, and the CAAT scores haven't moved since before the test. The test happened. Nothing learned from it reached anything that matters.
 
