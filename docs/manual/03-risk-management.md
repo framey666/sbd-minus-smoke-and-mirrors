@@ -10,21 +10,9 @@ This chapter is the heart of the book. Everything before it was preparation; eve
 
 ## What the policy says
 
-ISN 2023/09 covers step 3 in paragraphs 23 to 29. In summary:
+ISN 2023/09 covers step 3 in paras 23 to 29. Risks are managed for the whole lifecycle, kept within MOD's appetite, recorded in a register with a named owner for each, and reviewed at least quarterly.
 
-| ISN 2023/09 | What it asks for | Who |
-|---|---|---|
-| Para 23 | Cyber risk management is how risk decisions get made and how the SRO knows what needs addressing | All |
-| Para 24 | Risks actively managed throughout the lifecycle and kept within MOD's risk appetite | SRO |
-| Para 25 | Risk analysis is continuous, and the project can evidence it | All |
-| Para 26 | Risk assessments carried out, recorded in a risk register and regularly reviewed, including how the capability interacts with others | Delivery Team Leader |
-| Para 27a-d | The register is kept through life, includes all controls that mitigate risks, names an accountable owner for every risk, and identifies risks that transfer into service | Delivery Team Leader |
-| Para 28 | The register is available to specialist security teams, auditors such as CyDR and Defence Internal Audit, the Infrastructure and Projects Authority, and TLB security teams | Delivery Team Leader |
-| Para 29 | Cyber risk reviewed with the DTL, and Cyber Security Assessors where needed, at a frequency that suits the risk and at least quarterly | DTSL |
-
-Two phrases are worth underlining. Para 25: the project must be able to *evidence* continuous risk analysis. Para 27b: the register includes *all controls used to mitigate risks*. Together, those mean a register that traces each risk to its controls and shows when it was last looked at properly. That's the standard this chapter works to.
-
-The matching Cabinet Office principle is 3 (*adopt a risk-driven approach*), with 1 (*create responsibility*) for ownership and 9 (*embed continuous assurance*) for the reviews. In NIST RMF terms this is the system-level risk assessment, task P-14, carried on through the Monitor step.
+Two phrases are worth underlining. Para 25: the project must be able to *evidence* continuous risk analysis. Para 27b: the register includes *all controls used to mitigate risks*. Together, those mean a register that traces each risk to its controls and shows when it was last looked at properly. That's the standard this chapter works to. The full table is in [Appendix D](appendix-d-policy-notes.md#step-3-risk-management).
 
 ## Think of it like this
 
@@ -138,7 +126,7 @@ Ten to twenty specific risks is typical for a large programme at this stage. Fif
 
 ## Reviews that mean something
 
-Para 29 sets a floor of quarterly reviews. The risk is that quarterly turns into ritual: open the spreadsheet, check nothing has changed colour, update the date, close it. That's exactly how accreditation lost its value, and it would be a shame to rebuild the same problem with a new name.
+Para 29 sets a floor of quarterly reviews. The risk is that quarterly turns into ritual: open the spreadsheet, check nothing has changed colour, update the date, close it. That's exactly how accreditation lost its value.
 
 A review is meaningful when it asks what has changed since last time:
 
@@ -148,9 +136,7 @@ A review is meaningful when it asks what has changed since last time:
 - Is each control still working, and do we have fresh evidence?
 - Is any residual risk now outside appetite?
 
-If every answer is no, the review takes ten minutes and that's fine. Record that you asked. If any answer is yes, rescore the affected risks. Reviews should also be triggered by events, not just the calendar: a significant change, a serious vulnerability in a component you use, or an incident anywhere similar.
-
-Para 26 also asks you to consider how the capability interacts with others. A risk you've accepted might land on someone else's capability. Tell them.
+If every answer is no, the review takes ten minutes and that's fine. Record that you asked. If any answer is yes, rescore the affected risks. And if a risk you've accepted could land on someone else's capability (para 26), tell them. [Chapter 7](07-through-life.md) covers reviews in service, including the ones triggered by events rather than the calendar.
 
 ## What the SRO actually needs
 
@@ -180,10 +166,6 @@ The supplier usually knows the design better than anyone, so the threat model is
 
 You'll also hold risks of your own, in your own systems, that affect the MOD capability. Agree early which risks transfer to you, write them into the register with you as owner, and make sure the contract reflects it. A transferred risk that the supplier doesn't know about has not been transferred. It's been mislaid.
 
-## A note on frameworks
-
-Risk assessment sits in NIST CSF's Identify function (ID.RA in both CSF 1.1 and 2.0), with risk management strategy under Govern in CSF 2.0. ISO/IEC 27001 covers it in clause 6.1.2. Def Stan 05-138 has its own risk management requirements. The book's lens scripts will show the mappings. None of them tells you what your actual risks are. Only the threat model does.
-
 ## Trebuchet corner
 
 > **Notional example.** The trebuchet, its threat actors and its risks are entirely fictional. The threat actors in particular are invented and don't represent any real assessment.
@@ -212,9 +194,9 @@ flowchart LR
     TRE -- "fault logs: no owner yet" --> LOG
 ```
 
-How to read it: each box is a trust boundary, where control passes from one party to another. Each labelled arrow is a data flow that crosses one. A risk sits on the flow it attacks, and the controls that answer it sit next to it. Two arrows are deliberately left without a risk. The maintenance laptop got a STRIDE line below, and it turns into a risk later, in Chapter 6. Nobody owns the fault logs, and Chapter 4 finds out why that matters.
+Each box is a trust boundary, where control passes from one party to another. Each labelled arrow is a data flow, shown with the risk that attacks it and the controls that answer it. Two arrows are deliberately left without a risk. The maintenance laptop got a STRIDE line below, and it turns into a risk later, in Chapter 6. Nobody owns the fault logs, and Chapter 4 finds out why that matters.
 
-A threat model is good enough when every risk in the register has a route on the picture, and every arrow on the picture has either a risk or a written reason it doesn't matter.
+A threat model is good enough when every risk in the register has a route on the picture, and every arrow has either a risk or a written reason it doesn't matter.
 
 **Threat model (one data flow).** The firing solution travels from the targeting tablet to the trebuchet over a short-range radio link.
 
@@ -255,11 +237,9 @@ The goat's gateway has four risks. The only one above appetite is that the gatew
 
 > **Notional example.** Fictional drones, fictional witch, fictional rival practitioners. The reasoning is real.
 
-There's no attack catalogue for telepathic links. So the team started from the harm set in Chapter 1, a commander acting on a false picture, and worked backwards through every interface: the tasking going in, the link, the witch, and the recording coming out. That gave four threats: a rival practitioner listening in, a false instruction slipped into the link, the witch being deceived about what she sees, and the witch being coerced.
+There's no attack catalogue for telepathic links, so the team started from the harm, a commander acting on a false picture, and worked backwards through every interface. The most interesting threat they found is the witch being deceived about what she sees. Nothing is "hacked". The system works perfectly and believes the wrong thing.
 
-The third one is the interesting one. Nothing is "hacked". The system works perfectly and believes the wrong thing. That's exactly the shape of the attacks on AI and machine learning systems (poisoned training data, inputs crafted to fool a model, prompt injection), and it's why the drone is in this book. If your capability includes AI, the drone is your stand-in. Use MITRE ATLAS, the ATT&CK-style catalogue of attacks on AI systems, the way the trebuchet uses ATT&CK.
-
-Nobody could score the likelihood with confidence, so the team scored it high, wrote down why, and flagged each one as an assumption for step 6 to test. An honest "we don't know yet" beats a precise number made up in a workshop. The full register, and how the unknowns were dealt with, is in [worked example 5](worked-example-medium-system.md#step-3-risk-management).
+That's exactly the shape of attacks on AI, and it's why the drone is in this book. If your capability includes AI, the drone is your stand-in, and MITRE ATLAS does the job ATT&CK does for the trebuchet. The full register, including how the team scored likelihoods nobody could estimate, is in [worked example 5](worked-example-medium-system.md#step-3-risk-management).
 
 ### A full worked example
 

@@ -10,19 +10,9 @@ It is also the step most often skipped, because on day one there is "nothing to 
 
 ## What the policy says
 
-MOD mandates Secure by Design in JSP 440 Leaflet 5C. The public, industry-facing version of the same expectations is Industry Security Notice 2023/09, *Secure by Design Requirements*, and it is unusually specific about step 1. In summary:
+MOD mandates Secure by Design in JSP 440 Leaflet 5C. The public version of the same expectations is Industry Security Notice (ISN) 2023/09, and it's unusually specific about step 1 (paras 14 to 17). The sponsor documents the context and does an initial risk assessment. The SRO sets and publishes the risk appetite. The DTSL registers the capability with CyDR, the Directorate of Cyber Defence and Risk.
 
-| ISN 2023/09 | What it asks for | Who |
-|---|---|---|
-| Para 14 | A clearly documented context, purpose and mode of operation, handed to the Delivery Team Leader | Capability Sponsor |
-| Para 14a-g | At minimum: what the capability is used for, risk appetite, high-level risks, who operates and supports it, how MOD data is accessed, stored and processed, the role of suppliers, and how it works end to end with its interdependencies | Capability Sponsor |
-| Para 15 | An initial cyber security risk assessment, used by the Delivery Team Leader to plan security activity | Capability Sponsor |
-| Para 16 | A defined and published risk appetite, derived from MOD's risk appetite statements | SRO |
-| Para 17 | The capability registered with CyDR (the Directorate of Cyber Defence and Risk, in Defence Digital) | DTSL |
-
-Check GOV.UK for any later notice before you rely on paragraph numbers. Policy moves; this book will lag it.
-
-The matching Cabinet Office principles are 1 (*create responsibility for cyber security risk*) and 3 (*adopt a risk-driven approach*). If you know NIST's Risk Management Framework, step 1 is most of the Prepare step in SP 800-37 Rev 2, particularly tasks P-9 to P-14 and P-18.
+[Appendix D](appendix-d-policy-notes.md#step-1-context) has it paragraph by paragraph, with the framework mappings. Paragraph numbers in these chapters, such as "para 14", always mean the ISN.
 
 ## Think of it like this
 
@@ -64,13 +54,9 @@ flowchart TB
     B2 --> OUT
 ```
 
-Three things to notice.
+It's not one person's job. The sponsor owns the purpose, the SRO owns the appetite, and the DTSL turns both into something an engineer can use. The DTSL often ends up holding the pen for all of it. That's fine, as long as the sponsor and SRO actually read and agree what was written in their name.
 
-First, it's not one person's job. The sponsor owns the purpose, the SRO owns the appetite, and the DTSL turns both into something an engineer can use. The DTSL often ends up holding the pen for all of it. That's fine, as long as the sponsor and SRO actually read and agree what was written in their name.
-
-Second, things happen in parallel. You don't need a finished boundary diagram to start talking about risk appetite.
-
-Third, suppliers belong here if they exist yet. On many programmes the supplier knows more about how the thing will actually work than anyone in the delivery team. Asking them early is cheaper than discovering it at test.
+It isn't a queue either. You don't need a finished boundary diagram to start talking about risk appetite. And if there's a supplier yet, ask them early: they often know more about how the thing will really work than anyone in the delivery team.
 
 ### The activities, one at a time
 
@@ -99,9 +85,7 @@ Mark any cloud service inside the boundary, with its service model (infrastructu
 | Initial risk assessment | The top risks, roughly scored | Threat assessment and risk register at step 3, security plan at step 2 |
 | Registration record | CyDR registration and CAAT record | Central oversight, quarterly reviews at step 7 |
 
-Notice how short that list is. On many programmes, step 1 produces five separate documents that each restate the purpose, the boundary and the roles slightly differently. Then someone has to keep five documents in step for the next twenty years. They won't.
-
-One context statement, owned and dated, that everything else points to. Map once, comply many.
+Notice how short that list is. Many programmes produce five separate documents that each restate the purpose, the boundary and the roles slightly differently, and then someone has to keep them in step for twenty years. They won't. Write one context statement, owned and dated, that everything else points to.
 
 ```mermaid
 flowchart LR
@@ -161,12 +145,6 @@ If you're on the supplier side, you may not be asked for any of this directly. O
 
 You probably know the real boundary, the real data flows and the real fourth-party dependencies better than the delivery team does. A supplier who turns up with a clear one-page description of their part, what MOD data they'll touch and who their own suppliers are, makes the customer's step 1 better and their own step 5 much easier. It also sets the tone for the rest of the relationship: evidence first, not "trust us".
 
-## A note on frameworks
-
-You'll notice we've got all the way through step 1 without picking a control framework. That's deliberate. ISN 2023/09 places the choice of control framework in step 2, alongside the risk method, and that's the right place for it. You can't sensibly choose how to measure controls until you know what you're protecting.
-
-For the record, step 1 activities line up with NIST CSF's Govern and Identify functions (CSF 2.0) or Identify (CSF 1.1), and with the governance and asset parts of Def Stan 05-138. The book's lens scripts will show the exact mappings. None of them changes what you actually have to do.
-
 ## Trebuchet corner
 
 > **Notional example.** The solar-powered nanocarbon trebuchet is entirely fictional. Its numbers, roles and risks are invented to show the mechanics, not drawn from any real programme.
@@ -208,11 +186,9 @@ The small case study shows how far step 1 scales down. The satellite gateway tha
 
 > **Notional example.** The drone squadron, its witch and her supplier are entirely fictional. No broomsticks were harmed.
 
-The medium case study is a squadron of surveillance drones flown by telepathic link from a contracted witch, who works for a two-person firm and flies from her cottage. Try drawing that boundary. There's no network cable to follow, the operator isn't MOD staff, and the "link" has no specification at all.
+The medium case study is a squadron of surveillance drones flown by telepathic link from a contracted witch, who works from her cottage. Try drawing that boundary. The rule: when you can't draw the inside of something, draw what goes in and out of it. The witch went outside the boundary, as a supplier, and the link went on the diagram as an interface with unknown properties, written down as an assumption to test.
 
-When you can't draw the inside of something, draw what goes in and out of it. The delivery team put the drones, the ground station that records what the witch relays, and the tasking system inside the boundary. The witch went outside it, as a supplier delivering a service, which sends her straight to Chapter 5. The telepathic link became an interface with unknown properties, written down as an assumption to test, not quietly ignored.
-
-The other question was who the user is. Not the witch: she's an operator. The user is the commander who tasks the drones and acts on what they see. That changed the risk appetite: the harm that matters is a commander acting on false pictures, not a drone falling out of the sky. [Worked example 5](worked-example-medium-system.md) takes the drone through all seven steps.
+The user turned out to be the commander who acts on the pictures, not the witch. So the harm that matters is a commander acting on a false picture, not a drone falling out of the sky. [Worked example 5](worked-example-medium-system.md) takes it through all seven steps.
 
 ## Legacy lane
 

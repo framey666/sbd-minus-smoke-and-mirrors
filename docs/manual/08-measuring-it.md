@@ -2,15 +2,11 @@
 
 # Chapter 8: Measuring it, or how to score maturity without guessing
 
-Every chapter so far has said the same thing in different words: give the SRO a few measures that mean something, not an average score. This chapter keeps that promise. It shows how to score maturity in CAAT so that the number means something, a stranger could check it, and the SRO can act on it.
-
-It isn't a step of its own. It's what you do at steps 6 and 7, and at every quarterly review in between. But it gets its own chapter, because it's where most of the guessing happens.
+Every chapter so far has said the same thing in different words: give the SRO a few measures that mean something, not an average score. This chapter keeps that promise. It isn't a step of its own. It's what you do at steps 6 and 7, and at every quarterly review in between.
 
 The usual scene goes like this. A workshop. A long spreadsheet. Someone reads out a control. There's a pause. Someone says "we do that, mostly". Someone else says "probably a 2... or a 3?". Everyone looks at the DTSL. The DTSL types 3, because 3 feels safe. Repeat 107 times. The spider diagram looks lovely.
 
-None of that is anyone's fault. People were handed a maturity tool with no guidance on how to score it, and they did their best. This chapter supplies the missing guidance.
-
-It starts with a page for the person who signs the report, because everything else in the chapter exists to give them something real to sign.
+None of that is anyone's fault. People were handed a maturity tool with no guidance on how to score it, and they did their best. This chapter supplies the missing guidance, starting with a page for the person who signs the report. If you just want to score something, skip to [the rubric](#the-rubric).
 
 ## The one-page brief for your SRO
 
@@ -67,18 +63,9 @@ Make it safe to report a low score. A control honestly at 1, with evidence and a
 
 ## What the policy says
 
-The public MOD guidance on CAAT (the Cyber Activity and Assurance Tracker) is short, and worth knowing precisely.
+The public MOD guidance on CAAT is short. It tells you when to assess (at least every three months, and after changes, new threats or a breach), who's responsible (the delivery team lead, with the SRO endorsing), and what evidence needs as a minimum: title, version, date and where it's stored. It doesn't tell you how to score an answer, what level to aim for, or what evidence is good enough. [Appendix D](appendix-d-policy-notes.md#caat-guidance) sets out what each source says and doesn't.
 
-| Source | What it says | What it doesn't say |
-|---|---|---|
-| MOD, *Assess your risk* | Assess at least every three months, and after changes, new threats or a breach. Two question sets: 54 questions based on the NIST RMF *Prepare* step for the foundation stage, and 108 based on NIST CSF for development and in service | How to score an answer |
-| MOD, *Assess your risk* | The 108 security outcomes are the goals to aim for. Each assessment needs an action plan with named owners and dates | What level each outcome should reach |
-| MOD, *Assess your risk* | The SRO reviews and endorses reports through a statement of assurance. Only endorsed reports go to major milestones such as business case reviews or Authorisation to Operate | What the SRO should check before endorsing |
-| MOD, *CAAT maturity assessments* | The delivery team lead is responsible for the assessment. Evidence is linked, not uploaded: at minimum title, version, date and where it's stored | What counts as good enough evidence for a given level |
-| MOD, *CAAT maturity assessments* | The tracker "does not provide assurance or validation of your actions" | Anything else on this |
-| ISN 2023/09 paras 29 and 39 | Review cyber risk at least quarterly. Show the SRO that risks are controlled and within appetite | How a maturity score shows that |
-
-That last line on the tracker is the most honest sentence in the whole set. CAAT records what you say. It doesn't check it. Whether the score means anything depends entirely on how you arrive at it.
+The most honest line in it is that the tracker "does not provide assurance or validation of your actions". CAAT records what you say. It doesn't check it. Whether the score means anything depends entirely on how you arrive at it.
 
 ## Think of it like this
 
@@ -92,11 +79,11 @@ Four problems, each fixable.
 
 **Self-rating without evidence.** If a score can be given without showing anything, it measures confidence, not control. Confidence is cheap and tends to go up just before a gate.
 
-**Averages hide the weak spot.** A category with four controls at 4 and one at 0 averages 3.2. That looks healthy. The attacker goes straight to the 0. Averages are designed to smooth out exactly the thing you need to see.
+**Averages hide the weak spot.** Four controls at 4 and one at 0 average 3.2, which looks healthy. The attacker goes straight to the 0.
 
-**One target for everything.** "We're aiming for a 3" across every control means the same effort goes into the controls that protect the firing solution and the controls that protect the canteen menu. And where did the 3 come from? Nobody knows. Ask on enough programmes, in enough organisations, and you hear it everywhere, always as something "they" said. It isn't in the CAAT guidance. It may be an urban myth, or Secure by Design's very own Mandela Effect: a whole community vividly remembers being told to aim for a 3, and nobody can find where. It spread because it felt reasonable, which is exactly how urban myths spread.
+**One target for everything.** "We're aiming for a 3" puts the same effort into the controls that protect the firing solution and the ones that protect the canteen menu. And where did the 3 come from? It isn't in the CAAT guidance. It may be Secure by Design's very own Mandela Effect: a whole community vividly remembers being told to aim for a 3, and nobody can find where.
 
-**A number with no route to a decision.** The SRO is shown a spider diagram. What should they do about it? Nothing in the diagram says which risk is affected, or what would close the gap. So the SRO endorses it, because what else can they do.
+**A number with no route to a decision.** Nothing in a spider diagram says which risk is affected, or what would close the gap. So the SRO endorses it, because what else can they do.
 
 The fixes: evidence tests per level, the weakest link instead of the average, targets set from risk, and every gap traced to a risk the SRO already understands.
 
@@ -126,27 +113,11 @@ Notice what moves you up. Not better documents. At 2, the control is owned and h
 
 ### Spotting recycled evidence
 
-Rule 1 has a loophole: evidence that exists, has all four fields, and says nothing about this capability. A paragraph written for another system, or for no system in particular, gets pasted into the evidence column because the deadline is Friday and the template needed filling. It happens wherever teams are short of time and long on templates, which is most places.
+Rule 1 has a loophole: evidence that exists, has all four fields, and says nothing about this capability. A paragraph written for another system gets pasted into the evidence column because the deadline is Friday. Reusing one source to answer many frameworks is fine; that's map once, comply many. The problem is reusing a *claim* that was never true of this capability, or has stopped being true.
 
-Reuse isn't the problem. Reusing one source artefact to answer many frameworks is the whole point of map once, comply many. The problem is reusing a *claim* that was never true of this capability, or has stopped being true.
+The quickest check is the **swap test**: replace the capability's name in the evidence with another capability's name. If the text is still just as true, it isn't evidence about this capability. "Access to the system is controlled in line with JSP 440 and the principle of least privilege" is true of every system in Defence, so it proves nothing about yours. "Twelve accounts on the update service, reviewed on 3 March, two removed, list attached" couldn't be about anything else, which is what you want.
 
-The quickest check is the **swap test**: replace the capability's name in the evidence with another capability's name. If the text is still just as true, it isn't evidence about this capability. "Access to the system is controlled in line with JSP 440 and the principle of least privilege" passes the swap test for every system in Defence, so it proves nothing about yours. "Twelve accounts on the update service, reviewed on 3 March, two removed, list attached" fails it, which is what you want.
-
-Other signs, any of which should send you back to the source:
-
-| Sign | What it usually means |
-|---|---|
-| The same paragraph answers several different controls | Someone wrote one answer and spread it thin |
-| Another system's name, supplier, site or diagram appears in the text | Copied from a previous programme, and not checked |
-| Evidence dated before the capability or component existed | Describes a predecessor, a template or an intention |
-| Every item has the same date | Written in one sitting for the gate, not produced by the control working |
-| Text unchanged since last cycle while the score went up | The score moved without the evidence. Rule 2 applies |
-| Describes what *will* happen or *should* happen | A plan or a policy, not a record |
-| No numbers, names, counts or results anywhere | Nothing a stranger could check |
-
-Evidence that fails the swap test scores as no evidence: 1 at most. Don't treat it as misconduct. Treat it as a sign that the control owner hasn't been asked for the right thing, and ask for the record the control produces when it works: the log, the ticket, the test result, the list.
-
-For the DTSL, the cheapest defence is to ask for evidence in a form that can't be recycled: a dated record from the system, not a description of it. For the second line, the swap test takes seconds, which makes it the obvious first check on any sample.
+Evidence that fails the swap test scores as no evidence: 1 at most. Don't treat it as misconduct. Ask for the record the control produces when it works: the log, the ticket, the test result, the list. There are more [signs of recycled evidence](#extra-signs-of-recycled-evidence) at the end of the chapter.
 
 ## Targets from risk, not habit
 
@@ -257,12 +228,6 @@ You'll rarely score CAAT yourself. You will be asked for the evidence behind it.
 
 Def Stan 05-138 works differently. Its controls are met or not met at the level your contract requires, which is closer to a driving test than a maturity scale. Where your 05-138 or DCC evidence covers a control in the customer's set, say which, so it can be inherited rather than asked for again.
 
-## A note on frameworks
-
-The rubric is framework-neutral: it scores any control, whatever its index reference. A few comparisons help.
-
-NIST CSF has Implementation Tiers (Partial, Risk Informed, Repeatable, Adaptive), but they describe an organisation's overall approach to cyber risk, not individual outcomes. Scoring each CSF outcome on a tier-like scale is a local adaptation, which is fine, as long as you know it is one. CAF takes a different approach: each outcome is achieved, partially achieved or not achieved, judged against indicators of good practice. That's much closer to this chapter's pass/fail tests, and if your capability also reports against CAF, the evidence is the same. The CMMI family is where most people's idea of "levels" comes from. Its lesson that still holds is that each level should be defined by what you can observe, not what you aspire to.
-
 ## Trebuchet corner
 
 > **Notional example.** The trebuchet, its scores, its colonel and everything else here are entirely fictional.
@@ -308,6 +273,20 @@ Most of the gateway's risks are impact 2: a music outage and some mild embarrass
 - Would a second-line spot check find your evidence in minutes?
 
 If yes, your CAAT score means something. It's no longer a feeling with a number attached. It's a measurement, and the SRO can make a real decision on it.
+
+## Extra: signs of recycled evidence
+
+Any of these should send you back to the source.
+
+| Sign | What it usually means |
+|---|---|
+| The same paragraph answers several different controls | Someone wrote one answer and spread it thin |
+| Another system's name, supplier, site or diagram appears in the text | Copied from a previous programme, and not checked |
+| Evidence dated before the capability or component existed | Describes a predecessor, a template or an intention |
+| Every item has the same date | Written in one sitting for the gate, not produced by the control working |
+| Text unchanged since last cycle while the score went up | The score moved without the evidence. Rule 2 applies |
+| Describes what *will* happen or *should* happen | A plan or a policy, not a record |
+| No numbers, names, counts or results anywhere | Nothing a stranger could check |
 
 ## Sources
 

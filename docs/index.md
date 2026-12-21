@@ -41,7 +41,15 @@ It follows the seven MOD Secure by Design steps from first idea to through-life,
 
 - **If you are a supplier**
 
-    *For suppliers* in each chapter, [Chapter 5](manual/05-supply-chain.md), and Lens 2 in [Appendix B](manual/appendix-b-lenses.md)
+    *For suppliers* in each chapter, [Chapter 5](manual/05-supply-chain.md), [Appendix E](manual/appendix-e-supplier-schemes.md) for SAQ and DCC, and Lens 2 in [Appendix B](manual/appendix-b-lenses.md)
+
+- **If you have a quarterly review coming up**
+
+    [Appendix F](manual/appendix-f-review-kit.md): the review kit, with an agenda for thirty minutes
+
+- **If someone asks "where does it say that?"**
+
+    [Appendix D](manual/appendix-d-policy-notes.md): the policy, paragraph by paragraph
 
 - **If you keep mixing up principles and steps**
 
@@ -49,7 +57,7 @@ It follows the seven MOD Secure by Design steps from first idea to through-life,
 
 - **If you learn best from a story**
 
-    [Part 4](manual/worked-example-threat-model.md): five worked examples
+    [Part 4](manual/worked-example-threat-model.md): six worked examples
 
 - **If your system has AI in it**
 
@@ -72,8 +80,8 @@ It follows the seven MOD Secure by Design steps from first idea to through-life,
 1. **[Before you start](manual/00-introduction.md).** What Secure by Design is, where it came from, and the two pictures that hold the book together.
 2. **[The seven steps](manual/01-context.md).** One chapter per step: [Context](manual/01-context.md), [Plan](manual/02-plan.md), [Risk management](manual/03-risk-management.md), [Define security controls](manual/04-define-controls.md), [Supply chain](manual/05-supply-chain.md), [Assure, verify, test](manual/06-assure-verify-test.md) and [Through-life](manual/07-through-life.md).
 3. **[Measuring and mapping](manual/08-measuring-it.md).** Scoring maturity without guessing, one source for every board artefact, and the lane for systems already in service.
-4. **[Worked examples](manual/worked-example-threat-model.md).** A maintenance tracker called SPANNER, threat-modelled, run through the lenses and remediated after its ITHC, plus two systems taken through all seven steps: a goat's satellite music gateway, and a squadron of witch-powered drones that stands in for AI.
-5. **[Reference](manual/appendix-a-evidence-tests.md).** The evidence test set, the lenses, the crosswalk, a glossary and the references.
+4. **[Worked examples](manual/worked-example-threat-model.md).** A maintenance tracker called SPANNER, threat-modelled, run through the lenses, remediated after its ITHC and reviewed in its first quarter, plus two systems taken through all seven steps: a goat's satellite music gateway, and a squadron of witch-powered drones that stands in for AI.
+5. **[Reference](manual/appendix-a-evidence-tests.md).** The evidence test set, the lenses, the crosswalk, the policy notes, the supplier schemes, the review kit, a glossary and the references.
 
 </div>
 

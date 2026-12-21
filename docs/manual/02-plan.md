@@ -10,22 +10,9 @@ The good news: planning is mostly about making a small number of decisions early
 
 ## What the policy says
 
-ISN 2023/09 covers step 2 in paragraphs 18 to 22. In summary:
+ISN 2023/09 covers step 2 in paras 18 to 22. The Delivery Team Leader appoints and funds a DTSL, builds security into governance and delivery, and hands the approach over before service. The DTSL picks the risk method and the control framework.
 
-| ISN 2023/09 | What it asks for | Who |
-|---|---|---|
-| Para 19a-b | Appoint and fund a DTSL, and a wider security team where needed | Delivery Team Leader |
-| Para 19c-d | Set up the security activities, including assurance and testing, and a continuous risk assessment approach for the whole lifecycle | Delivery Team Leader |
-| Para 19e-f | Identify good practice controls, architecture and design, and make sure stakeholders understand the security outcomes | Delivery Team Leader |
-| Para 19g-h | Embed security in governance, funding, delivery and engineering through life, and make sure handover to service includes the cost of keeping it secure | Delivery Team Leader |
-| Para 20 | Everyone on the project is suitably qualified and experienced | All |
-| Para 21a | Define the security approach: a risk assessment method suited to the capability, and a control framework, such as NIST, suited to its scope | DTSL |
-| Para 21b-c | Record all security risks in the capability risk register in terms the business can decide on, and make sure stakeholders know their part | DTSL |
-| Para 22 | Plan and document the security approach, keep it current for life, and hand it to the Capability Owner before service | Delivery Team Leader |
-
-Two things stand out. Para 19h puts through-life security cost on the table from the start, which is exactly where it belongs. And para 21a is the moment the control framework gets chosen, after the context is known, not before.
-
-The matching Cabinet Office principles are 1 (*create responsibility for cyber security risk*), 3 (*adopt a risk-driven approach*) and 9 (*embed continuous assurance*). In NIST RMF terms, this is the rest of the Prepare step, especially the risk management roles and strategy tasks P-1 and P-2, and the continuous monitoring strategy in P-7.
+Two things stand out. Para 19h puts through-life security cost on the table from the start, which is exactly where it belongs. And para 21a is the moment the control framework gets chosen: after the context is known, not before. The full table is in [Appendix D](appendix-d-policy-notes.md#step-2-plan).
 
 ## Think of it like this
 
@@ -74,7 +61,7 @@ flowchart TB
 
 **Choose the risk method.** Pick one way of assessing risk and stick to it for the life of the capability. For most programmes a simple, well-defined likelihood and impact scale, tied to the risk appetite from step 1, is plenty. Chapter 3 shows one. If a capability is complex or high-threat, you may need something more structured, such as the approach in NIST SP 800-30 Rev 1. Fancier isn't better. Consistent is better.
 
-**Choose the control index.** Para 21a asks for a control framework "such as NIST". As the introduction explains, this book indexes everything to NIST CSF, because that's what CAAT uses, and shows Def Stan 05-138 alongside for suppliers. Write down which framework you're using, which version, and why. That one sentence will save an argument at every review.
+**Choose the control index.** Para 21a asks for a control framework "such as NIST". This book uses NIST CSF, because CAAT does, with Def Stan 05-138 alongside for suppliers. The choice matters less than making it once. Write down which framework you're using, which version, and why. That one sentence will save an argument at every review.
 
 Alongside the index, name the NCSC guidance the capability will be assessed against. For most programmes that means NCSC's secure design guidance, and the 14 Cloud Security Principles for any cloud service in the boundary. Naming them in the plan means nobody discovers at the acceptance gate that a cloud service was never assessed.
 
@@ -145,12 +132,6 @@ Plan the decisions, not the documents. Book the test.
 If you're the supplier, you'll probably be asked for your own security plan. Make it fit inside the customer's SMP rather than sit next to it. Use their risk method and their control index where you can, or show the mapping where you can't. Two plans with two risk scales and two frameworks means two sets of evidence and a lot of translation later.
 
 This is also the moment to push for measurable contract requirements. "The supplier shall follow good practice" is a dispute waiting to happen. "Critical patches applied within 14 days, shown by monthly scan reports" is a requirement you can actually meet and prove. Chapter 5 goes further.
-
-## A note on frameworks
-
-Para 21a puts the framework choice here, and that's the right place. The choice matters less than making it once, writing it down, and mapping everything else to it.
-
-Step 2 lines up with NIST CSF's governance outcomes (the Govern function in CSF 2.0, parts of Identify in CSF 1.1). For suppliers, the contract normally sets which Def Stan 05-138 profile applies, and that profile becomes a mapped column against the same evidence.
 
 ## Trebuchet corner
 

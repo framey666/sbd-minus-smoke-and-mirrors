@@ -10,19 +10,9 @@ This chapter is written for both sides of the fence. Delivery teams need to know
 
 ## What the policy says
 
-ISN 2023/09 covers step 5 in paragraphs 35 to 38.
+ISN 2023/09 covers step 5 in paras 35 to 38. The Delivery Team Leader manages supplier risk through procurement and every relevant contract. The Commercial Officer makes sure the contract has clear through-life security requirements, breach terms and unencumbered return of data. [Appendix D](appendix-d-policy-notes.md#step-5-supply-chain) has the full table.
 
-| ISN 2023/09 | What it asks for | Who |
-|---|---|---|
-| Para 35 | Recognise that capability security depends on the security requirements in the contract | All |
-| Para 36 | Manage the supplier relationship and the risks suppliers pose to MOD data, and encourage a Secure by Design culture among suppliers | Delivery Team Leader, for the SRO |
-| Para 37a-c | Handle supply chain risk in procurement and in every contract with suppliers that handle MOD data, provide services, or build capability: through-life security requirements, the DCPP processes, and evaluation of suppliers' security approach at tender | Delivery Team Leader |
-| Para 38a | Clear, unambiguous through-life security requirements, including unencumbered return of data at contract end | Commercial Officer |
-| Para 38b-d | DEFCON 658 or equivalent; a right to terminate after a breach (for example DEFCON 514); penalties, recovery and remedial actions for breaches | Commercial Officer |
-
-The ISN dates from 2023 and refers to the DCPP processes. The machinery behind them is now called the Cyber Security Model (CSM), and it has had an eventful couple of years: interim procedures came and went, and [ISN 2025/07](https://assets.publishing.service.gov.uk/media/692870469c1eda2cdf034210/ISN_2025-07_Implementation_of_CSM_v4.pdf) brought the full process back for DEFCON 658 contracts from 3 December 2025, as CSM version 4. Its Supplier Assurance Questionnaire (SAQ) is live again. Alongside it sits Defence Cyber Certification (DCC), which MOD's [Cyber Security Model guidance](https://www.gov.uk/guidance/cyber-security-model) now calls the primary organisational cyber resilience assurance mechanism. So, for now, suppliers may meet both. The National Cyber Action Plan (December 2026) commits government to hardening defence supply chains by driving adoption of DCC, and asks defence suppliers to engage with it and progress to the level that suits their organisation and their contracts. At the time of writing, DCC isn't contractually mandated and the plan gives no deadline. Check the current position before you write it into a contract.
-
-The matching Cabinet Office principle is 2 (*source secure technology products*), with 3 (*risk-driven*) for proportion. NCSC's 12 supply chain security principles are the best public method; this chapter follows their shape.
+The ISN dates from 2023, and the supplier assurance schemes it mentions have moved on since. The short version is [below](#saq-csm-v4-and-dcc-in-brief); the long one is [Appendix E](appendix-e-supplier-schemes.md).
 
 ## Think of it like this
 
@@ -46,9 +36,7 @@ This is the distinction that clears up most of the confusion in supplier assuran
 | Covers | Governance, people, incident response, the supplier's own IT and operational resilience | The specific components, data flows, services and people that touch this capability |
 | In the control set | Inherited evidence for the supplier's enterprise controls | Evidence for the capability-specific controls |
 
-MOD describes DCC as one organisational certification "replacing multiple assurance requirements". Read that carefully. It's aimed at the many *contract-specific organisational* questionnaires suppliers fill in, chiefly the SAQ, which at the time of writing is still live (more on that below). It doesn't replace evidence that the firmware signing on your trebuchet works. Defence's own framing is that DCC is about organisational cyber resilience. That's exactly what it should be, and exactly why capability assurance still has to happen alongside it.
-
-Cyber Essentials sits underneath both. The National Cyber Action Plan expects all public sector suppliers to hold it or have equivalent controls.
+DCC, and the Supplier Assurance Questionnaire (SAQ) it may one day replace, are about the organisation. Neither is evidence that the firmware signing on your trebuchet works. That's exactly what they should be, and exactly why capability assurance still has to happen alongside them. Cyber Essentials sits underneath both: the National Cyber Action Plan expects all public sector suppliers to hold it or have equivalent controls.
 
 ## What you actually do
 
@@ -113,58 +101,15 @@ For capability-specific controls, you need capability-specific evidence: configu
 
 **9. Keep it live.** Supplier assurance isn't done at contract award. Agree how incidents will be handled together, how changes will be notified, and when evidence will be refreshed. NCSC's principles end with continuous improvement and building trust for a reason: the relationship is the control.
 
-## The SAQ, CSM v4 and DCC
+## SAQ, CSM v4 and DCC in brief
 
-Under the Cyber Security Model (what ISN 2023/09 calls the DCPP processes), suppliers prove themselves against Def Stan 05-138 with a Supplier Assurance Questionnaire. MOD runs a risk assessment for each contract, which sets its Cyber Risk Profile. The supplier answers the SAQ for that profile and agrees a remediation plan for any gaps. It's self-declared, and it's repeated contract by contract, so a supplier with twenty MOD contracts can answer much the same questions twenty times.
+Suppliers prove themselves against Def Stan 05-138 under MOD's Cyber Security Model (CSM), now at version 4. MOD's risk assessment for each contract sets a level from 0 to 3, and the supplier answers an SAQ for that level, reviewed every year. DCC covers much the same ground, but it's certified once for the whole organisation, by an independent body.
 
-If you'd lost track of which interim process you were meant to be on, you weren't alone. ISN 2025/07 (26 November 2025) tidied it up. From 3 December 2025:
-
-| What | What the notice says |
-|---|---|
-| New contracts | New risk assessments, and the SAQs issued from them, go through the CSM v4 tooling on GOV.UK. Start from MOD's [Cyber Security Model guidance](https://www.gov.uk/guidance/cyber-security-model), which links the supplier tool |
-| Existing DEFCON 658 contracts | The annual SAQ review is back, due on each contract's anniversary. Get the contract's CSM v4 Cyber Risk Profile and Risk Assessment Reference (RAR) before then, and ask the delivery team or buyer if you don't have one |
-| The standard | Work to Def Stan 05-138 Issue 4. For its first year (FY2025/26), MOD project teams were asked to allow for Issue 4's tougher organisational resilience requirements when setting remediation timescales |
-
-That first-year allowance was about timescales, not standards. Issue 4 applied in full; teams were simply asked to be realistic about how fast suppliers could close the new gaps. If your remediation plan was agreed in that window, don't assume the same generosity at the next anniversary.
-
-### Will DCC replace the SAQ?
-
-It may, as DCC matures. MOD describes DCC as one organisational certification "replacing multiple assurance requirements", with Levels 0 to 3 that line up with the 05-138 levels, and its CSM guidance now calls DCC the primary organisational mechanism. The guidance was rewritten in December 2026 and the supplier responses in the tool were cut right down, which tells you the direction of travel. But nothing public at the time of writing says a DCC certificate retires the SAQ on your contract, and ISN 2025/07 doesn't mention DCC at all. Until something does, expect both, and check the guidance before you rely on this section.
-
-If DCC does take over, two things change, and one doesn't:
-
-| | SAQ under the CSM | DCC |
-|---|---|---|
-| Who says it's true | The supplier, self-declared | An independent certifying body, by audit |
-| How often | Per contract, reviewed annually | Once for the organisation, renewed periodically |
-| What it covers | The supplier organisation against 05-138 | The supplier organisation and its business-critical operations against 05-138 |
-
-What doesn't change is the level it works at. Both the SAQ and DCC assure the *organisation*. Neither was ever evidence that a specific capability is secure. So a move from SAQ to DCC would be good news for suppliers, who'd answer once instead of many times, and for delivery teams, who'd get audited evidence instead of a self-declaration. It wouldn't remove the capability evidence in the rest of this chapter.
-
-For now, some contracts carry an SAQ, some suppliers hold DCC, and plenty will have both. Treat both as organisational evidence. Weight an audited certificate above a self-declaration, and read the scope of either.
-
-### How your level is set
-
-Def Stan 05-138 Issue 4 (May 2024) has four levels, and each includes the controls of the one below:
-
-| Level | Assessed risk | Controls |
-|---|---|---|
-| Level 0, Basic | Very low | 3 |
-| Level 1, Foundational | Low to moderate | 101 |
-| Level 2, Advanced | High | 139 |
-| Level 3, Expert | Substantial | 144 |
-
-These replaced the five profiles of the previous issue (N/A, Very Low, Low, Moderate and High), and the two scales don't line up. A "Moderate" under the old scheme isn't a Level 2, and evidence mapped to an old profile doesn't simply carry across. If a contract still quotes an old profile, ask the buyer for the Issue 4 level.
-
-The level is set per contract by MOD's Cyber Security Model risk assessment (CSM v4 since December 2025), and the buyer normally states it at tender. The published workflow for that assessment lists its inputs: whether the supplier holds, creates or accesses MOD identifiable information; how attractive a target the contract is; the impact of losing confidentiality, integrity or availability; the highest classification involved; and how much personal data there is. How those answers are scored into a level isn't published.
-
-> **Myth: "OFFICIAL-SENSITIVE means Level 2."** Classification is one input among several, not the answer. A contract with a little OFFICIAL-SENSITIVE information and low impact could come out at Level 1. An OFFICIAL contract that's an attractive, high-impact target could come out at Level 2. (Because the scoring isn't public, treat those examples as illustrations, not rules.) If you want to know why a contract got its level, ask for the risk assessment reference and the reasoning, rather than guessing from the marking.
-
-Two limits are worth knowing. 05-138 covers the supplier's enterprise environment, not your capability. And clause 1.4 lets a contract add requirements on top, for example through the Security Aspects Letter. Information above OFFICIAL brings its own separate requirements, which are outside the scope of this book.
+At the time of writing, nothing public says a DCC certificate retires the SAQ on your contract, so expect to meet both. Treat both as organisational evidence, weight an audited certificate above a self-declaration, and read the scope of either. [Appendix E](appendix-e-supplier-schemes.md) has the dates, how a contract's level is set, and why "OFFICIAL-SENSITIVE means Level 2" is a myth. Check the current position before you write any of it into a contract.
 
 ### Answer once, reuse often
 
-The SAQ habit of answering the same questions again and again hasn't gone away. Primes still send their own questionnaires to subcontractors, and other customers have theirs. The fix is the one from the rest of this book: map once, comply many.
+Even so, the same questions come round again and again. Primes send their own questionnaires to subcontractors, and other customers have theirs. The fix is the one from the rest of this book: map once, comply many.
 
 - **Suppliers:** keep one evidence pack, organised by the index your customers use (NIST CSF for Defence), with Def Stan 05-138 and the Cloud Security Principles as mapped columns. Each entry points to real evidence. Answer every questionnaire from it, and offer your DCC certificate before anyone asks the organisational questions again.
 - **Primes and delivery teams:** don't re-ask what DCC or an SAQ already answers. Spend your questions on the capability, and make each one trace to a risk on your register or a requirement in your contract.
@@ -210,10 +155,6 @@ Push back on unmeasurable requirements, politely and early. A requirement you ca
 
 And flow requirements down to your own suppliers properly. Your customer's risk is now partly yours, and so is your subcontractor's laptop.
 
-## A note on frameworks
-
-Supply chain risk management sits in NIST CSF under Govern in CSF 2.0 (GV.SC) and Identify in CSF 1.1 (ID.SC). NCSC CAF covers it under principle A4, supply chain. Def Stan 05-138 is enterprise-wide, so it maps mostly to the organisational side of the table above. NCSC's 12 supply chain principles, in four stages (understand the risks, establish control, check your arrangements, continuous improvement), are the clearest public method and map neatly onto the steps in this chapter.
-
 ## Trebuchet corner
 
 > **Notional example.** The trebuchet, its prime, subcontractor and cloud provider are entirely fictional, as are their certifications and the findings below.
@@ -254,11 +195,9 @@ The goat's music comes from a commercial streaming service over satellite. The r
 
 > **Notional example.** Fictional witch, fictional firm, fictional coven. Any resemblance to a real supplier would be very surprising indeed.
 
-The drone squadron's most critical component is a person, employed by a firm of two. That breaks most supply chain habits. DCC and Cyber Essentials tell you about the firm's IT, which is a laptop and a kettle. They say nothing about the thing that matters.
+The drone squadron's most critical component is a person, employed by a firm of two. DCC and Cyber Essentials tell you about the firm's IT, which is a laptop and a kettle. They say nothing about the thing that matters.
 
-The SAL told the firm what was sensitive: the flight recordings and the tasking. It couldn't say how to protect a telepathic link, so the team flowed down requirements alongside it that could be measured: appropriate vetting for the operator; a second qualified operator within twelve months, because one witch is a single point of failure; any approach from a third party reported within 24 hours, because coercion was one of the Chapter 3 threats; and no other customers' drones flown in the same session.
-
-The capability evidence wasn't a certificate. It was the operator's training record, the vetting confirmation, and the result of the deception test planned for step 6. When the critical component is a person, personnel security is supply chain security. The rest of the story is in [worked example 5](worked-example-medium-system.md#step-5-supply-chain).
+So the team flowed down requirements that could be measured: vetting for the operator, a second qualified operator within twelve months, and any approach from a third party reported within 24 hours. The evidence wasn't a certificate. It was a training record, a vetting confirmation and the result of a deception test. When the critical component is a person, personnel security is supply chain security. The rest is in [worked example 5](worked-example-medium-system.md#step-5-supply-chain).
 
 ## Legacy lane
 
