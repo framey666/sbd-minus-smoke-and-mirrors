@@ -1,0 +1,229 @@
+/*
+  Print styling for the PDF edition. Same colours as the website and cover:
+  navy #101E36, amber #F2B544, coral #E8684A, cream #F6EFE2. System fonts
+  only, so nothing is fetched. Read by tools/pdf/build-pdf.mjs.
+*/
+
+:root {
+  --navy: #101E36;
+  --navy-2: #1D3A66;
+  --amber: #F2B544;
+  --coral-deep: #A63F26;
+  --cream: #F6EFE2;
+  --rule: rgba(16, 30, 54, 0.18);
+  --ink: #18233A;
+  --serif: "Iowan Old Style", Charter, "Bitstream Charter", Georgia, Cambria,
+    "DejaVu Serif", "Times New Roman", serif;
+  --sans: -apple-system, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial,
+    "Noto Sans", "Liberation Sans", "DejaVu Sans", sans-serif;
+  --mono: ui-monospace, Menlo, Consolas, "Liberation Mono", "DejaVu Sans Mono", monospace;
+}
+
+/* ---------- Pages ---------- */
+
+/* The banner sits at the foot of every page, with the page number. */
+@page {
+  size: A4;
+  margin: 20mm 18mm 22mm 18mm;
+  @bottom-left {
+    content: "Unofficial. Not MOD or NCSC endorsed.";
+    font: 600 8pt var(--sans);
+    color: var(--coral-deep);
+  }
+  @bottom-right {
+    content: counter(page);
+    font: 8pt var(--sans);
+    color: var(--navy);
+  }
+  @top-right {
+    content: "Secure by Design, Minus the Smoke and Mirrors";
+    font: italic 8pt var(--serif);
+    color: rgba(16, 30, 54, 0.6);
+  }
+}
+
+/* The cover is full bleed; the banner is printed on the cover itself. */
+@page cover {
+  margin: 0;
+  @bottom-left { content: none; }
+  @bottom-right { content: none; }
+  @top-right { content: none; }
+}
+
+@page notice {
+  @top-right { content: none; }
+}
+
+html {
+  font: 10pt/1.5 var(--sans);
+  color: var(--ink);
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+body { margin: 0; }
+
+/* ---------- Cover, notice and contents ---------- */
+
+.cover {
+  page: cover;
+  height: 297mm;
+  width: 210mm;
+  background: var(--navy);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.cover img { height: 100%; width: auto; }
+
+.notice {
+  page: notice;
+  break-before: page;
+  padding-top: 30mm;
+}
+
+.notice-banner {
+  display: inline-block;
+  background: var(--cream);
+  border-left: 4px solid var(--amber);
+  padding: 0.4em 0.9em;
+  font-weight: 700;
+  color: var(--coral-deep);
+}
+
+.notice-title {
+  font: 700 26pt/1.15 var(--serif);
+  color: var(--navy);
+  margin: 1.2em 0 0.3em;
+}
+
+.notice-sub { font: italic 13pt var(--serif); color: var(--navy-2); margin: 0; }
+.notice-author { font-size: 12pt; margin: 2em 0 0; }
+
+.notice-small {
+  margin-top: 70mm;
+  font-size: 8.5pt;
+  color: rgba(16, 30, 54, 0.8);
+  border-top: 1px solid var(--rule);
+  padding-top: 1em;
+}
+
+.contents { break-before: page; }
+.contents ul { list-style: none; padding-left: 0; line-height: 1.9; }
+.contents a { color: var(--navy); text-decoration: none; }
+
+/* ---------- Chapters ---------- */
+
+/* The two widest tables (the evidence tests and the crosswalk) get
+   landscape pages, so IDs don't break mid-way. */
+@page wide { size: A4 landscape; }
+#p-manual-appendix-a-evidence-tests,
+#p-manual-appendix-c-crosswalk { page: wide; }
+
+.chapter { break-before: page; }
+
+h1, h2, h3, h4 {
+  font-family: var(--serif);
+  color: var(--navy);
+  line-height: 1.25;
+  break-after: avoid;
+  text-wrap: balance;
+}
+
+h1 { font-size: 22pt; margin: 0.2em 0 0.8em; }
+
+/* A short amber rule above each section heading, as on the cover. */
+h2 {
+  font-size: 15pt;
+  margin: 1.6em 0 0.5em;
+  padding-top: 0.5em;
+  border-top: 1px solid var(--rule);
+}
+h2::before {
+  content: "";
+  display: block;
+  width: 2.2em;
+  height: 3px;
+  margin: -0.55em 0 0.55em;
+  background: var(--amber);
+}
+
+h3 { font-size: 12pt; margin: 1.4em 0 0.4em; }
+h4 { font-size: 10.5pt; }
+
+p, li { orphans: 3; widows: 3; }
+a { color: var(--navy-2); }
+
+/* Callouts: the "notional example" and disclaimer notes. */
+blockquote {
+  background: var(--cream);
+  border-left: 4px solid var(--amber);
+  margin: 1em 0;
+  padding: 0.5em 1em;
+  break-inside: avoid;
+}
+blockquote > :first-child { margin-top: 0; }
+blockquote > :last-child { margin-bottom: 0; }
+
+code {
+  font-family: var(--mono);
+  font-size: 0.88em;
+  background: #F1EADB;
+  padding: 0.05em 0.3em;
+  border-radius: 3px;
+}
+
+pre {
+  background: #F1EADB;
+  padding: 0.7em 0.9em;
+  border-radius: 4px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 8.5pt;
+}
+pre code { background: none; padding: 0; font-size: inherit; }
+
+/* Material's copy button and scroll wrappers have no use on paper. */
+.md-clipboard, button { display: none; }
+.md-typeset__scrollwrap, .md-typeset__table { overflow: visible; display: block; }
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 8pt;
+  line-height: 1.35;
+  margin: 1em 0;
+}
+thead { display: table-header-group; } /* header repeats on each page */
+tr { break-inside: avoid; }
+th {
+  background: var(--navy);
+  color: var(--cream);
+  text-align: left;
+  vertical-align: bottom;
+  padding: 0.4em 0.5em;
+}
+th a { color: inherit; }
+td {
+  border-bottom: 1px solid var(--rule);
+  padding: 0.35em 0.5em;
+  vertical-align: top;
+  overflow-wrap: break-word;
+}
+tbody tr:nth-child(even) { background: rgba(246, 239, 226, 0.7); }
+
+img { max-width: 100%; height: auto; }
+img.sbd-diagram, p:has(> img:only-child) { break-inside: avoid; }
+img.sbd-diagram { display: block; margin: 0.8em auto; max-height: 230mm; }
+
+/* Website-only bits. */
+.sbd-visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.md-button {
+  display: inline-block;
+  border: 1px solid var(--navy-2);
+  border-radius: 4px;
+  padding: 0.2em 0.7em;
+  text-decoration: none;
+}

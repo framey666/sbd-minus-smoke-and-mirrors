@@ -40,6 +40,10 @@ jobs:
       - run: npm ci
       - run: npm run diagrams
       - run: mkdocs build --strict
+      # The PDF edition is printed from the pages just built, into
+      # site/files/, so it's served from the site like the other downloads.
+      # The build fails if any page asks for an outside address.
+      - run: npm run pdf
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

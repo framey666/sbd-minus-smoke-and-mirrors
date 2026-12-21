@@ -25,6 +25,7 @@ A plain-English field manual for UK Secure by Design. For Delivery Team Security
 | Keep mixing up the ten principles and the seven steps | The two pictures in the [Introduction](manual/00-introduction.md), then [Appendix C](manual/appendix-c-crosswalk.md), which joins them |
 | Hit an acronym | The [Glossary](manual/glossary.md) |
 | Want the tests and lists in Excel | [Get the files](get-the-files.md): direct downloads, no GitHub needed |
+| Want to read it offline or print it | The PDF edition, on [Get the files](get-the-files.md) |
 
 ## The seven steps
 
