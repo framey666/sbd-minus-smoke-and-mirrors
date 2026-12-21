@@ -259,7 +259,7 @@ There's no attack catalogue for telepathic links. So the team started from the h
 
 The third one is the interesting one. Nothing is "hacked". The system works perfectly and believes the wrong thing. That's exactly the shape of the attacks on AI and machine learning systems (poisoned training data, inputs crafted to fool a model, prompt injection), and it's why the drone is in this book. If your capability includes AI, the drone is your stand-in. Use MITRE ATLAS, the ATT&CK-style catalogue of attacks on AI systems, the way the trebuchet uses ATT&CK.
 
-Nobody could score the likelihood with confidence, so the team scored it high, wrote down why, and flagged each one as an assumption for step 6 to test. An honest "we don't know yet" beats a precise number made up in a workshop.
+Nobody could score the likelihood with confidence, so the team scored it high, wrote down why, and flagged each one as an assumption for step 6 to test. An honest "we don't know yet" beats a precise number made up in a workshop. The full register, and how the unknowns were dealt with, is in [worked example 5](worked-example-medium-system.md#step-3-risk-management).
 
 ### A full worked example
 

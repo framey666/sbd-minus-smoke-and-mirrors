@@ -263,7 +263,7 @@ No CHECK provider has a methodology for telepathic links. The team split the pro
 
 Pass criteria were agreed before the test, not after: false instructions detected and refused; a planted picture flagged by the cross-check against the drone's own sensors. The first passed. The second passed only when the cross-check was switched on, so it became a mandatory control.
 
-Eavesdropping couldn't be tested convincingly with the people available. That residual uncertainty went to the SRO as a risk in its own right, accepted with a date and a retest. Testing AI systems looks much the same: test the ordinary parts normally, red-team the novel part with people who understand it, set the pass criteria first, and be honest about what you couldn't test.
+Eavesdropping couldn't be tested convincingly with the people available. That residual uncertainty went to the SRO as a risk in its own right, accepted with a date and a retest. Testing AI systems looks much the same: test the ordinary parts normally, red-team the novel part with people who understand it, set the pass criteria first, and be honest about what you couldn't test. The results, and what the SRO decided, are in [worked example 5](worked-example-medium-system.md#step-6-assure-verify-test).
 
 ## Legacy lane
 

@@ -10,7 +10,7 @@ Defence runs on acronyms, and security runs on more of them. Here's every one th
 | Accreditation | The old way: an accreditor looked at your system, accepted the risk on the organisation's behalf and let you into service. Replaced in MOD by Secure by Design | Introduction |
 | Appetite (risk appetite) | How much risk the SRO is willing to accept, per type of harm, written in plain words. Everything else is scored against it | Chapters 1, 3, 8 |
 | Artefact | A document, record or other piece of evidence the process produces. Fewer, better artefacts beat more | Throughout |
-| ATLAS | MITRE ATLAS: a catalogue of attacks on AI and machine learning systems, in the style of ATT&CK | Chapter 3 (the drone) |
+| ATLAS | MITRE ATLAS: a catalogue of attacks on AI and machine learning systems, in the style of ATT&CK | Chapter 3 (the drone), worked example 5 |
 | ATT&CK | MITRE's catalogue of real attacker techniques, used to sequence attacks in threat models and test scopes | Chapter 3 |
 | AtO | Authorisation to Operate: the decision that a capability can go live, with the risks known and accepted | Chapters 6, 8 |
 | BC/DR | Business continuity and disaster recovery: how the capability keeps going, or gets going again, after something bad happens | Chapters 4, 6 |

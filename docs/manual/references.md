@@ -20,6 +20,7 @@ ISO/IEC standards are referred to by clause or control ID only. Their text is co
 | MOD, *MOD works with industry to ensure supply chain is cyber secure*, press release, 9 December 2026, GOV.UK | Defence Cyber Certification, Chapter 5 |
 | MOD, *CyDR Defence Industry Cyber Security Assurance and Risk Balance Case processes*, GOV.UK, updated June 2024 | SbD launch date (28 July 2023), the end of accreditation, CyDR's second line assessments, the CySAAS name, Chapter 6 |
 | Defence Digital, *Secure by Design: a new way to manage cyber risk in capabilities*, blog, 30 May 2023 | The end of accreditation and the new second line assurance function, Introduction and Chapter 6 |
+| MOD, *JSP 936: Dependable Artificial Intelligence (AI) in Defence, Part 1: Directive*, 13 November 2024, GOV.UK | MOD policy for adopting AI, worked example 5 |
 | Dstl, *Secure by Design Problem Book*, GOV.UK, April 2025 | Legacy and through-life problems, the legacy lane |
 
 ## Cabinet Office and cross-government
@@ -29,6 +30,7 @@ ISO/IEC standards are referred to by clause or control ID only. Their text is co
 | Cabinet Office, *Secure by Design principles*, security.gov.uk | The ten cross-government principles mapped against the seven MOD steps |
 | Cabinet Office, *National Cyber Action Plan*, CP 1733, 9 December 2026, GOV.UK | Supplier expectations, Cyber Essentials and DCC, Chapter 5 |
 | Cabinet Office, *Government Security Classifications Policy*, GOV.UK | Classification as one input to a supplier's level, Chapter 5 |
+| DSIT, *Code of Practice for the Cyber Security of AI*, 31 January 2025, GOV.UK | The 13 voluntary principles for securing AI systems, worked example 5 |
 | Cabinet Office, *Guidance on the Legacy IT Risk Assessment Framework*, GOV.UK, updated August 2026 | Triage of legacy systems, the legacy lane |
 
 ## NCSC
@@ -55,7 +57,7 @@ ISO/IEC standards are referred to by clause or control ID only. Their text is co
 | NIST, *SP 800-53 Rev 5, Security and Privacy Controls*, September 2020 | A catalogue to shop from, not a list to complete, Chapter 4 |
 | ISO/IEC 27001:2022 | Clause and control IDs only |
 | MITRE, *ATT&CK* knowledge base, attack.mitre.org | Attack sequencing in threat models and test scoping, Chapter 3 |
-| MITRE, *ATLAS*, atlas.mitre.org | Threats to AI systems, via the drone, Chapter 3 |
+| MITRE, *ATLAS*, atlas.mitre.org | Threats to AI systems, via the drone, Chapter 3 and worked example 5 |
 | Lockheed Martin, *Cyber Kill Chain* | Attack sequencing, Chapter 3 |
 | Loren Kohnfelder and Praerit Garg, *The threats to our products*, Microsoft, 1999 | The STRIDE prompt list, Chapter 3 and worked example 1 |
 | CMMI Institute, *Capability Maturity Model Integration* | Where most people's idea of maturity "levels" comes from, Chapter 8 |

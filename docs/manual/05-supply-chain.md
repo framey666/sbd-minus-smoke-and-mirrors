@@ -258,7 +258,7 @@ The drone squadron's most critical component is a person, employed by a firm of 
 
 The SAL told the firm what was sensitive: the flight recordings and the tasking. It couldn't say how to protect a telepathic link, so the team flowed down requirements alongside it that could be measured: appropriate vetting for the operator; a second qualified operator within twelve months, because one witch is a single point of failure; any approach from a third party reported within 24 hours, because coercion was one of the Chapter 3 threats; and no other customers' drones flown in the same session.
 
-The capability evidence wasn't a certificate. It was the operator's training record, the vetting confirmation, and the result of the deception test planned for step 6. When the critical component is a person, personnel security is supply chain security.
+The capability evidence wasn't a certificate. It was the operator's training record, the vetting confirmation, and the result of the deception test planned for step 6. When the critical component is a person, personnel security is supply chain security. The rest of the story is in [worked example 5](worked-example-medium-system.md#step-5-supply-chain).
 
 ## Legacy lane
 

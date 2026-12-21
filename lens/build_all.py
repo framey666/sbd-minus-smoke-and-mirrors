@@ -38,6 +38,7 @@ PAGE = os.path.join(MANUAL, "appendix-b-lenses.md")
 WORKED_EXAMPLES = [
     ("spanner", "L2", "worked-example-lenses.md"),
     ("spanner-golive", "L2", "worked-example-remediation.md"),
+    ("drone", "L1", "worked-example-medium-system.md"),
 ]
 
 # The lists the website offers for download (see hooks/downloads.py).
