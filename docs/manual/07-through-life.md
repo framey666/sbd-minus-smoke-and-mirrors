@@ -73,7 +73,7 @@ The test is the one from Chapter 1: could the new owner explain the capability's
 
 **6. Keep the evidence fresh.** Evidence ages. A test result from three years ago says little about today. Automate what you can (configuration checks, vulnerability scans, control tests from Chapter 6) so that evidence refreshes itself. Re-scope the periodic ITHC from the *current* threat model and register, not from last year's scope.
 
-> **Automate, or fall behind.** The people probing your attack surface automated years ago, and they don't wait for your quarterly review. NCSC says the gap between a flaw being disclosed and being exploited is already down to days, and that AI will almost certainly shorten it. A defence that depends on someone remembering to run a check will always be a step behind. So automate everything that doesn't need a human judgement:
+> **Automate, or fall behind.** The people probing your attack surface automated years ago, and they don't wait for your quarterly review. [NCSC's 2025 AI assessment](https://www.ncsc.gov.uk/report/impact-ai-cyber-threat-now-2027) says the gap between a flaw being disclosed and being exploited is already down to days, and that AI will almost certainly shorten it. A defence that depends on someone remembering to run a check will always be a step behind. So automate everything that doesn't need a human judgement:
 >
 > - **What you have.** Component inventory and versions, generated rather than typed.
 > - **Whether it's still configured right.** Drift checks against the agreed baseline.

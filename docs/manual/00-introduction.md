@@ -127,9 +127,9 @@ These are the author's own principles. They'll come up a lot.
 
 > **The author's view.** Just because a department has issued something doesn't mean it has the answer. Guidance is written by busy people, against a deadline, with whatever they knew at the time. Some of it is excellent. Some of it doesn't survive contact with a real delivery team, and the people who find that out first are the ones using it. That's you. So say so.
 
-Official advice does change. Regular forced password changes were a common rule in security policies until government guidance advised against them in 2015, because they made systems easier to attack, not harder. Accreditation was the official answer too, until it wasn't. Somebody had to say "this isn't working" first.
+Official advice does change. Regular forced password changes were a common rule in security policies until [government guidance advised against them](https://www.ncsc.gov.uk/blog-post/problems-forcing-regular-password-expiry) in 2015, because they made systems easier to attack, not harder. Accreditation was the official answer too, until it wasn't. Somebody had to say "this isn't working" first.
 
-MOD agrees, in writing. *The Good Operation*, its handbook on the lessons of the Iraq Inquiry, says of challenge: "This is not optional: it is your duty to invite and offer challenge in the interest of good decisions." It was written about military operations, but I can't see why a CAAT score should be harder to question than a campaign plan.
+MOD agrees, in writing. [*The Good Operation*](https://www.gov.uk/government/publications/the-good-operation), its handbook on the lessons of the Iraq Inquiry, says of challenge: "This is not optional: it is your duty to invite and offer challenge in the interest of good decisions." It was written about military operations, but I can't see why a CAAT score should be harder to question than a campaign plan.
 
 Challenge isn't the same as ignoring the rules. Until a rule changes, you follow it, or you get an exception from someone entitled to give one. Meanwhile:
 
@@ -138,7 +138,7 @@ Challenge isn't the same as ignoring the rules. Until a rule changes, you follow
 3. **Bring something better**, even if it's rough. Try it on one small system and show the result.
 4. **Expect the same back.** That includes this book. If I've got something wrong, [tell me](../about.md#corrections-and-contributions).
 
-This matters more now than it used to. NCSC says the time between a vulnerability being disclosed and being exploited has shrunk to days, and that AI will almost certainly shrink it further. A process that runs on quarterly meetings and hand-typed spreadsheets can't keep up with that, however faithfully it's followed. You have to automate, and [Chapter 7](07-through-life.md#what-you-actually-do) says what. But question the process first. Automate a bad one and you just get the wrong answer faster.
+This matters more now than it used to. NCSC's 2025 assessment, [*Impact of AI on cyber threat from now to 2027*](https://www.ncsc.gov.uk/report/impact-ai-cyber-threat-now-2027), says the time between a vulnerability being disclosed and being exploited has shrunk to days, and that AI will almost certainly shrink it further. A process that runs on quarterly meetings and hand-typed spreadsheets can't keep up with that, however faithfully it's followed. You have to automate, and [Chapter 7](07-through-life.md#what-you-actually-do) says what. But question the process first. Automate a bad one and you just get the wrong answer faster.
 
 We need bright, bold people who will look at something that doesn't work and build something that does. If that's you, please don't wait to be asked.
 
