@@ -10,20 +10,9 @@ This chapter is the other path. In one sentence: **for a legacy system, Secure b
 
 ## What the policy says
 
-Not much, and that's worth saying plainly. At the time of writing, the public guidance tells you *that* legacy capabilities must come into Secure by Design, but not *how*.
+Not much, and that's worth saying plainly. At the time of writing, the public guidance tells you *that* legacy capabilities must come into Secure by Design, before any existing accreditation expires, but not *how*. [Appendix D](appendix-d-policy-notes.md#legacy-systems) lists what each public source says and doesn't.
 
-| Source | What it says about legacy | What it doesn't say |
-|---|---|---|
-| MOD Secure by Design guidance, *Who needs to do this* | If your capability has an existing security accreditation, you need to move to Secure by Design before it expires | How to do it, or what's different from a new capability |
-| MOD guidance, *Capability registration* | Capabilities already registered on DART (the old assurance tool) are migrated to CAAT automatically | Migrating the record isn't the same as assessing the risk |
-| MOD guidance, *CAAT maturity assessments* | In-service capabilities use the In-Service question set, based on NIST CSF. Not every CSF control is needed, depending on the risk assessment | How to score controls a legacy system can't meet |
-| Dstl, *Secure by Design Problem Book* (GOV.UK) | Names technical debt in legacy platforms, capabilities in service for decades, and design assumptions forgotten over time as open problems | It's a call for research, not an answer |
-| Cabinet Office, *Legacy IT Risk Assessment Framework* (GOV.UK) | A cross-government method for scoring how "legacy" an asset is: seven likelihood criteria and six impact criteria | It measures technical health, not security design, and it isn't an SbD method |
-| NIST SP 800-37 Rev 2, section 2.2 | Organisations can enter the Risk Management Framework at whichever step suits the current state of the system | It's generic, and American |
-
-The Australian Signals Directorate's practitioner guidance, *Managing the risks of legacy ICT*, and NCSC's guidance on obsolete products are the most practical public material on what to actually *do* to an old system. Both are good on containment. Neither knows anything about CAAT.
-
-If MOD or CyDR publish specific legacy guidance, it wins. Check before you rely on this chapter, and tell me so I can update it.
+The most practical public material on what to actually *do* to an old system is the Australian Signals Directorate's *Managing the risks of legacy ICT* and NCSC's guidance on obsolete products. Both are good on containment. Neither knows anything about CAAT. If MOD or CyDR publish specific legacy guidance, it wins, so check before you rely on this chapter.
 
 ## Think of it like this
 
@@ -183,10 +172,6 @@ If you support a legacy system, you probably know which of the old assumptions a
 Check what your contract actually obliges you to do. Older support contracts often predate current security conditions, and onboarding may ask for evidence the contract never priced. Raise that as a commercial question rather than quietly absorbing it or quietly not doing it.
 
 If the original supplier has gone, the delivery team owns the knowledge gap. That belongs on the risk register too.
-
-## A note on frameworks
-
-Nothing here needs a different framework. Under NIST CSF 2.0, legacy issues concentrate in ID.AM-08 (assets managed throughout their life cycle), PR.PS-02 and PR.PS-03 (software and hardware maintained, replaced and removed according to risk), PR.IR-01 (networks protected from unauthorised logical access) and DE.CM-01 (networks monitored). Containment usually leans on the last two to make up for the first three. The lens scripts will show the CSF 1.1 and Def Stan 05-138 equivalents.
 
 ## Trebuchet corner
 

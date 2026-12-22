@@ -10,21 +10,9 @@ This chapter is about doing it the other way round: testing what the threat mode
 
 ## What the policy says
 
-ISN 2023/09 covers step 6 in paragraphs 39 to 43.
+ISN 2023/09 covers step 6 in paras 39 to 43: verify controls at the right design points, test them at acceptance, fix what fails before the capability touches MOD data, and share the findings.
 
-| ISN 2023/09 | What it asks for | Who |
-|---|---|---|
-| Para 39 | Show the SRO and the Cyber Security Assessor that risks are controlled and within appetite, across the lifecycle, before MOD data is used and before go-live | Delivery Team Leader |
-| Para 40 | Coordinate with the relevant authorities where the capability interacts with third parties outside MOD | All |
-| Para 41a | Verify security requirements and controls at the right design points in the lifecycle | Delivery Team Leader |
-| Para 41b | Acceptance tests that assess the security controls and functions | Delivery Team Leader |
-| Para 41c | Resolve non-conformances before the capability handles MOD data | Delivery Team Leader |
-| Para 42 | Review and act on security test findings, including vulnerability analysis, and share them with Cyber Security Assessors for pan-Defence analysis | Delivery Team Leader |
-| Para 43 | Where possible, make security testing repeatable, through automation or a bug bounty approach | Delivery teams (advisory) |
-
-Read para 39 carefully. The test isn't "did we pass the pen test?" It's "can we show the risks are controlled and within appetite?" A clean test report is one piece of evidence for that. It isn't the answer.
-
-The matching Cabinet Office principle is 9 (*embed continuous assurance*), with 5 (*build in detect and respond*) for the recovery and detection tests. In NIST RMF terms this is the Assess and Authorise steps.
+Read para 39 carefully. The test isn't "did we pass the pen test?" It's "can we show the SRO that the risks are controlled and within appetite?" A clean test report is one piece of evidence for that. It isn't the answer. The full table is in [Appendix D](appendix-d-policy-notes.md#step-6-assure-verify-test).
 
 ## Think of it like this
 
@@ -112,23 +100,23 @@ Severity from the tester's report is an input, not the answer. A "medium" findin
 
 ## Lines of assessment
 
-Who checks the checkers? MOD talks publicly about a second line. The first line follows from who owns the risk. The third line is my experience, not something I can point to in a public document, so confirm it locally.
+Who checks the checkers?
 
-| Line | Who | What they do | Where that comes from |
-|---|---|---|---|
-| First | Delivery team and SRO | Do the assurance in this chapter and own the result | ISN 2023/09 makes the delivery team responsible and the SRO accountable |
-| Second | Cyber Security Assessors in CySAAS (Cyber Security Assessment & Advisory Services), part of CyDR, the Directorate of Cyber Defence and Risk | Independent assessment of selected projects, at key stages | CyDR lists "Second Line Assessments of selected projects" on GOV.UK. ISN 2023/09 says the Cyber Security Assessor is "responsible for independent assessment" of delivery teams' adherence to SbD |
-| Third | Independent third party | Deeper independent assessment, for high-threat cases or on request | The author's experience |
+| Line | Who | What they do |
+|---|---|---|
+| First | Delivery team and SRO | Do the assurance in this chapter and own the result |
+| Second | Cyber Security Assessors in CySAAS (Cyber Security Assessment & Advisory Services), part of CyDR | Independent assessment of selected projects, at key stages |
+| Third | Independent third party | Deeper assessment, for high-threat cases or on request. This one is my experience, not public policy, so confirm it locally |
 
-Two things follow from the public wording. The second line chooses which projects it looks at, so most capabilities won't see one in a given year. And the Cyber Security Assessor role took over from the old accreditors (ISN 2023/09 says so in a footnote), but the job is now to assess and advise. The SRO accepts the risk.
+The second line picks its projects, so most capabilities won't see one in a given year. And although the assessors took over from the old accreditors, their job is to assess and advise. The SRO accepts the risk. ([Appendix D](appendix-d-policy-notes.md#lines-of-assessment) has the sources.)
 
-The practical point is the same whichever line you're in: the first line's evidence has to be good enough that a spot check finds it in order. If the second line has to redo the assessment, the first line didn't do it.
+Whichever line you're in, the first line's evidence has to be good enough that a spot check finds it in order. If the second line has to redo the assessment, the first line didn't do it.
 
 ## Ask for the attack question
 
-When assurance arrives as a checklist, people answer the checklist. That's not cynicism, it's sensible behaviour under a deadline: if the measure of success is a list of questions with yes or no answers, the efficient thing is to find the smallest set of yeses that clears it. The question everyone ends up quietly asking is "what's the least that will satisfy the assessor?", and the answer is usually a document.
+When assurance arrives as a checklist, people answer the checklist. That's sensible behaviour under a deadline. The question everyone ends up quietly asking is "what's the least that will satisfy the assessor?", and the answer is usually a document.
 
-Turn it round. For each top risk, agree an *attack question* with whoever will assess you, and do it early, at step 2 when the assurance and test plan is written, not at the gate. An attack question names the bad outcome and asks what stops it. You can't answer it with a policy, only with evidence.
+Turn it round. For each top risk, agree an *attack question* with whoever will assess you. It names the bad outcome and asks what stops it, so you can't answer it with a policy, only with evidence. Do it at step 2, when the test plan is written, not at the gate.
 
 | Checklist question | Attack question |
 |---|---|
@@ -140,14 +128,9 @@ Turn it round. For each top risk, agree an *attack question* with whoever will a
 
 The trebuchet shows why it matters. The checklist question in the first row got a yes at integration, with a passing test. The attack question is what the ITHC scope asked, which is how the replay attack ([F1, in Trebuchet corner below](#trebuchet-corner)) was found. Authentication without freshness answers the checklist and loses to the attacker.
 
-The attack question helps every party:
+It helps everyone. The delivery team knows what evidence is wanted before building it. The supplier gets a definition of done that can be shown, not argued about. The assessor spends their time on the routes that matter. And the SRO gets an answer in their own terms: can the bad thing happen, and how sure are we?
 
-- **The delivery team** knows what evidence is wanted before building it, so nothing is written twice.
-- **The supplier** gets a definition of done that can be shown, not argued about.
-- **The assessor** spends their time on the routes that matter, and can say "this route is closed" with a straight face.
-- **The SRO** gets an answer in their own terms: can the bad thing happen, and how sure are we?
-
-If an assessor only has a checklist, ask them what would convince them each top risk is under control, and offer the attack question as the format. Most assessors would much rather assess the real thing. They're often handed the checklist for the same reason you are: it's what the process had to hand.
+If an assessor only has a checklist, ask what would convince them each top risk is under control, and offer the attack question as the format. Most would much rather assess the real thing.
 
 ## CAAT scores come from evidence
 
@@ -208,10 +191,6 @@ Welcome the threat-led scope. A test aimed at real attack routes finds the thing
 
 And agree the retest arrangements in the contract, not after the report lands. Who pays for retesting, who does it, and what evidence counts as closed.
 
-## A note on frameworks
-
-Testing and assessment sit across NIST CSF: Identify (the risk assessment and improvement outcomes) and Detect (continuous monitoring), with the tests themselves providing evidence for Protect. ISO/IEC 27001 covers it in clauses 9.1 (monitoring and evaluation) and 9.2 (internal audit). Def Stan 05-138 is assessed at supplier level, through DCC; your capability tests sit alongside it, not inside it. None of these tells you what to test. The threat model does.
-
 ## Trebuchet corner
 
 > **Notional example.** The trebuchet, its tests, testers and findings are entirely fictional, invented to show the mechanics.
@@ -259,11 +238,9 @@ The goat's gateway gets a vulnerability scan and one test: from the gateway, can
 
 > **Notional example.** Fictional drones, fictional witches, entirely fictional red team.
 
-No CHECK provider has a methodology for telepathic links. The team split the problem. The ground station, recording and tasking system are ordinary IT, so they got an ordinary threat-led ITHC. The novel part got a test designed from the Chapter 3 threat model, by people who understand it: a second, unconnected practitioner as the red team, supervised by the DTSL, trying to listen in, inject a false instruction and plant a false picture.
+No CHECK provider has a methodology for telepathic links, so the team split the problem. The ordinary IT got an ordinary threat-led ITHC. The novel part got a red team: a second, unconnected practitioner, trying to listen in, inject a false instruction and plant a false picture, against pass criteria agreed before the test.
 
-Pass criteria were agreed before the test, not after: false instructions detected and refused; a planted picture flagged by the cross-check against the drone's own sensors. The first passed. The second passed only when the cross-check was switched on, so it became a mandatory control.
-
-Eavesdropping couldn't be tested convincingly with the people available. That residual uncertainty went to the SRO as a risk in its own right, accepted with a date and a retest. Testing AI systems looks much the same: test the ordinary parts normally, red-team the novel part with people who understand it, set the pass criteria first, and be honest about what you couldn't test. The results, and what the SRO decided, are in [worked example 5](worked-example-medium-system.md#step-6-assure-verify-test).
+Eavesdropping couldn't be tested convincingly, so that uncertainty went to the SRO as a risk in its own right, accepted with a date and a retest. Testing AI looks much the same: test the ordinary parts normally, red-team the novel part with people who understand it, set the pass criteria first, and be honest about what you couldn't test. The results are in [worked example 5](worked-example-medium-system.md#step-6-assure-verify-test).
 
 ## Legacy lane
 

@@ -8,7 +8,7 @@ Here's how it usually goes. The ITHC report arrives as a PDF. Someone copies the
 
 Nobody designs it that way. The report arrives in one format, the register lives in another, and a spreadsheet is the quickest bridge between them. The trouble is that the bridge becomes the destination.
 
-This page shows the other way, on SPANNER. [Worked example 1](worked-example-threat-model.md) built the threat model and the three test routes. [Worked example 2](worked-example-lenses.md) scored the controls and recorded the SRO's four decisions before go-live. This page picks up when the testers have gone home, and ends with SPANNER going into service. [Chapter 7's first quarterly review](07-through-life.md#spanners-first-quarter-in-service) carries on from there.
+This page shows the other way, on SPANNER. [Worked example 1](worked-example-threat-model.md) built the threat model and the three test routes. [Worked example 2](worked-example-lenses.md) scored the controls and recorded the SRO's four decisions before go-live. This page picks up when the testers have gone home, and ends with SPANNER going into service. [Worked example 6](worked-example-first-review.md), its first quarterly review, carries on from there.
 
 ```mermaid
 flowchart LR
@@ -172,7 +172,7 @@ The SRO got one page. For each top risk: is it covered, can we prove it, is what
 | R2 | Partly. C08 and C10 are the gaps already accepted | Yes, uncomfortably: IT-05 shows exactly what the gap allows | Outside appetite, accepted until the date already set. Not extended |
 | R3 | Yes, by not having the route at all | Yes: IT-07 retest on site | Yes, while the nightly export stands |
 
-The SRO's decision: go live. No new acceptances. One note in the decision record, in the SRO's own words: "The R2 acceptance date is firm. The test shows the gap is real." That sentence is why [the first quarterly review](07-through-life.md#spanners-first-quarter-in-service) refused to accept R2 again and funded the fix.
+The SRO's decision: go live. No new acceptances. One note in the decision record, in the SRO's own words: "The R2 acceptance date is firm. The test shows the gap is real." That sentence is why [the first quarterly review](worked-example-first-review.md) refused to accept R2 again and funded the fix.
 
 ## What went into step 7
 

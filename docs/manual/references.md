@@ -10,15 +10,15 @@ ISO/IEC standards are referred to by clause or control ID only. Their text is co
 
 | Source | What the book uses it for |
 |---|---|
-| MOD, *Industry Security Notice 2023/09: Secure by Design Requirements*, 21 July 2023, GOV.UK | The paragraph-numbered requirements quoted at the start of every step chapter |
-| MOD, *Industry Security Notice 2025/07: Implementation of Cyber Security Model version 4*, 26 November 2025, GOV.UK | CSM v4, the annual SAQ review, Def Stan 05-138 Issue 4 remediation timescales, and the CyDR name, Chapter 5 |
-| MOD, *Cyber Security Model* guidance, gov.uk/guidance/cyber-security-model, updated December 2026 | The supplier tool, and DCC as the primary organisational mechanism, Chapter 5 |
+| MOD, *Industry Security Notice 2023/09: Secure by Design Requirements*, 21 July 2023, GOV.UK | The paragraph-numbered requirements, summarised in every step chapter and tabulated in Appendix D |
+| MOD, *Industry Security Notice 2025/07: Implementation of Cyber Security Model version 4*, 26 November 2025, GOV.UK | CSM v4, the annual SAQ review, Def Stan 05-138 Issue 4 remediation timescales, and the CyDR name, Appendix E |
+| MOD, *Cyber Security Model* guidance, gov.uk/guidance/cyber-security-model, updated December 2026 | The supplier tool, and DCC as the primary organisational mechanism, Appendix E |
 | MOD, *JSP 440*, Leaflet 5C (Secure by Design), via digital.mod.uk | The policy that mandates Secure by Design in MOD |
 | MOD, *Secure by Design* guidance pages, digital.mod.uk: *What is Secure by Design*, *Who needs to do this*, *Capability registration*, *Assess your risk*, *CAAT maturity assessments* | Registration, CAAT, assessment frequency, evidence and the SRO's statement of assurance |
 | MOD, *Def Stan 05-138 Cyber Security for Defence Suppliers*, Issue 4, May 2024 | Supplier control levels 0 to 3 |
 | MOD, *Def Stan 05-138 Issue 4 Mapping v1*, GOV.UK | The CSF links behind the 05-138 column in Appendix A and Lens 2 in Appendix B, and the CAF v3.1 links in Lenses 1 and 4 |
-| MOD, *MOD works with industry to ensure supply chain is cyber secure*, press release, 9 December 2026, GOV.UK | Defence Cyber Certification, Chapter 5 |
-| MOD, *CyDR Defence Industry Cyber Security Assurance and Risk Balance Case processes*, GOV.UK, updated June 2024 | SbD launch date (28 July 2023), the end of accreditation, CyDR's second line assessments, the CySAAS name, Chapter 6 |
+| MOD, *MOD works with industry to ensure supply chain is cyber secure*, press release, 9 December 2026, GOV.UK | Defence Cyber Certification, Chapter 5 and Appendix E |
+| MOD, *CyDR Defence Industry Cyber Security Assurance and Risk Balance Case processes*, GOV.UK, updated June 2024 | SbD launch date (28 July 2023), the end of accreditation, CyDR's second line assessments, the CySAAS name, Chapter 6 and Appendix D |
 | Defence Digital, *Secure by Design: a new way to manage cyber risk in capabilities*, blog, 30 May 2023 | The end of accreditation and the new second line assurance function, Introduction and Chapter 6 |
 | MOD, *JSP 936: Dependable Artificial Intelligence (AI) in Defence, Part 1: Directive*, 13 November 2024, GOV.UK | MOD policy for adopting AI, worked example 5 |
 | Dstl, *Secure by Design Problem Book*, GOV.UK, April 2025 | Legacy and through-life problems, the legacy lane |
@@ -28,8 +28,8 @@ ISO/IEC standards are referred to by clause or control ID only. Their text is co
 | Source | What the book uses it for |
 |---|---|
 | Cabinet Office, *Secure by Design principles*, security.gov.uk | The ten cross-government principles mapped against the seven MOD steps |
-| Cabinet Office, *National Cyber Action Plan*, CP 1733, 9 December 2026, GOV.UK | Supplier expectations, Cyber Essentials and DCC, Chapter 5 |
-| Cabinet Office, *Government Security Classifications Policy*, GOV.UK | Classification as one input to a supplier's level, Chapter 5 |
+| Cabinet Office, *National Cyber Action Plan*, CP 1733, 9 December 2026, GOV.UK | Supplier expectations, Cyber Essentials and DCC, Chapter 5 and Appendix E |
+| Cabinet Office, *Government Security Classifications Policy*, GOV.UK | Classification as one input to a supplier's level, Appendix E |
 | DSIT, *Code of Practice for the Cyber Security of AI*, 31 January 2025, GOV.UK | The 13 voluntary principles for securing AI systems, worked example 5 |
 | Cabinet Office, *Guidance on the Legacy IT Risk Assessment Framework*, GOV.UK, updated August 2026 | Triage of legacy systems, the legacy lane |
 
@@ -39,7 +39,7 @@ ISO/IEC standards are referred to by clause or control ID only. Their text is co
 |---|---|
 | NCSC, *Cloud Security Principles*, ncsc.gov.uk | The 14-principle shared responsibility table, Chapters 1, 2, 4 and 5 |
 | NCSC, *Supply chain security guidance* (12 principles), ncsc.gov.uk | Supplier assurance, Chapter 5 |
-| NCSC, *Cyber Assessment Framework*, ncsc.gov.uk | Achieved / partly achieved / not achieved, and objectives C and D, Chapters 7 and 8. The lenses use v3.1 IDs (April 2022), because MOD's mapping does; the current version is v4.0 (August 2025) |
+| NCSC, *Cyber Assessment Framework*, ncsc.gov.uk | Achieved / partly achieved / not achieved, Appendix D, and objectives C and D. The lenses use v3.1 IDs (April 2022), because MOD's mapping does; the current version is v4.0 (August 2025) |
 | NCSC, *CHECK* penetration testing scheme, ncsc.gov.uk | ITHC providers, Chapter 6 |
 | NCSC, *Cyber Essentials*, ncsc.gov.uk (delivered by IASME) | The supplier baseline, Chapter 5 |
 | NCSC, *Risk management: component-driven risk management methods*, ncsc.gov.uk | IS1 and IS2 formally deprecated, Introduction |
@@ -60,7 +60,7 @@ ISO/IEC standards are referred to by clause or control ID only. Their text is co
 | MITRE, *ATLAS*, atlas.mitre.org | Threats to AI systems, via the drone, Chapter 3 and worked example 5 |
 | Lockheed Martin, *Cyber Kill Chain* | Attack sequencing, Chapter 3 |
 | Loren Kohnfelder and Praerit Garg, *The threats to our products*, Microsoft, 1999 | The STRIDE prompt list, Chapter 3 and worked example 1 |
-| CMMI Institute, *Capability Maturity Model Integration* | Where most people's idea of maturity "levels" comes from, Chapter 8 |
+| CMMI Institute, *Capability Maturity Model Integration* | Where most people's idea of maturity "levels" comes from, Appendix D |
 
 ## Other
 

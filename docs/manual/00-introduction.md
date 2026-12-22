@@ -69,7 +69,7 @@ Here's the same thing with the furniture in, showing what typically happens in e
 
 If you want to see which principle does its work in which step, [Appendix C](appendix-c-crosswalk.md) puts the two layers side by side.
 
-MOD mandates SbD in JSP 440 Leaflet 5C, and told industry what it expects in Industry Security Notice (ISN) 2023/09, *Secure by Design Requirements*. The ISN is public, short and, honestly, not bad. Where this book helps is in the bits the policy points at but doesn't walk through: how to actually do a threat assessment, what a risk register should say, and how to measure whether any of it is working. Throughout the book you'll see a little device: *what the policy says*, followed by *but think of it like this*.
+MOD mandates SbD in JSP 440 Leaflet 5C, and told industry what it expects in Industry Security Notice (ISN) 2023/09, *Secure by Design Requirements*. The ISN is public, short and, honestly, not bad. This book helps with the bits the policy points at but doesn't walk through: how to do a threat assessment, what a risk register should say, and how to measure whether any of it is working.
 
 ### Myth number one: "Are we SbD compliant?"
 
@@ -81,15 +81,13 @@ So when someone asks "are we SbD compliant?", the honest answer is "we can show 
 
 Before SbD there was accreditation. An accreditor, working to the old CESG Information Assurance Standards (IS1 and IS2, for those of us with the scars), looked at your system, formally accepted the risk on behalf of the organisation and let you into service. It was clear who the gatekeeper was.
 
-IS1 and IS2 went first. CESG formally deprecated them, and NCSC, which absorbed CESG when it opened on 3 October 2016, now treats them as legacy documents and tells organisations to move away from static accreditation. MOD's own accreditation lasted longer: it stopped when MOD launched SbD on 28 July 2023, and systems with a current accreditation were allowed to run to its expiry date.
+IS1 and IS2 went first: CESG deprecated them, and NCSC, which absorbed CESG when it opened on 3 October 2016, tells organisations to move away from static accreditation. MOD's own accreditation stopped when it launched SbD on 28 July 2023, though systems with a current accreditation could run to its expiry date.
 
-It also had problems. In my experience, periodic re-accreditation tended to turn into a last-minute document refresh. Designs went stale. Risk was rarely measured in any real sense. Confidence drained away, and what was left looked a lot like a compliance exercise.
+In my experience, periodic re-accreditation had tended to turn into a last-minute document refresh. Designs went stale, risk was rarely measured in any real sense, and what was left looked a lot like a compliance exercise.
 
-SbD moved the ownership of risk to the people who own the capability: SROs and capability owners, advised by DTSLs, with central assurance teams providing oversight. That is the right idea. People who understand the capability should own its risk.
+SbD moved the risk to the people who own the capability: SROs and capability owners, advised by DTSLs, with central assurance teams providing oversight. That's the right idea. The trouble is in the delivery. A fast-moving mandate landed on teams without much training or support, the official guidance is long, and central teams did what anyone would do with a big problem and not much time. They reached for Excel.
 
-The trouble is in the delivery. A fast-moving mandate landed on teams without much training or support, and the official guidance is long and not easily broken into simple steps. Central teams did what anyone would do with a big problem and not much time: they reached for the tool everyone already had. That tool was Excel.
-
-None of this is a criticism of the people involved. They interpreted a hard brief under pressure, and things are improving (the move from spreadsheets to online tooling is one example). The book's job is to fill the gap with the simple steps that were missing.
+That's no criticism of the people involved, and things are improving (the move from spreadsheets to online tooling is one example). The book's job is to fill the gap with the simple steps that were missing.
 
 ## The smoke and the mirrors
 
@@ -107,13 +105,9 @@ Running through all of this is a simple rule. Every control should trace back to
 
 ## Which framework? Less important than you'd think
 
-People love arguing about control frameworks. NIST CSF or CAF? 800-53 or 05-138? Version 1.1 or 2.0? It feels like the big decision. It isn't.
+People love arguing about control frameworks. NIST CSF or CAF? 800-53 or 05-138? It feels like the big decision. It isn't. What makes or breaks assurance is the lifecycle: knowing your context, owning your risks, tracing every control to a reason, testing what matters, and keeping it true in service. Do that well and almost any sensible framework will be satisfied. Do it badly and the best framework in the world just gives you a tidier list of things you haven't done.
 
-The thing that makes or breaks assurance is the lifecycle: knowing your context, owning your risks, tracing every control to a reason, testing what matters, and keeping it true in service. Do that well and almost any sensible framework will be satisfied. Do it badly and the best framework in the world just gives you a tidier list of things you haven't done.
-
-So this book doesn't ask you to pick a winner. It keeps its own short set of evidence tests, hung on the seven MOD steps. Each test is indexed to NIST CSF, because that's what MOD's own assurance tracker, CAAT, uses, and suppliers end up answering to their MOD customer's view of the world. Def Stan 05-138 and CAAT are shown alongside as mapped columns, so a supplier working to 05-138 and a delivery team filling in CAAT are looking at the same evidence from different angles.
-
-Which version of CSF? MOD material in circulation uses both 1.1 and 2.0, so the book indexes to 2.0, the current version, and shows 1.1 alongside. The full set is in *Appendix A: The evidence test set*.
+So this book doesn't ask you to pick a winner. It keeps its own short set of evidence tests, hung on the seven MOD steps, in [Appendix A](appendix-a-evidence-tests.md). Each test is indexed to NIST CSF 2.0, because CSF is what MOD's own tracker, CAAT, is built on. CSF 1.1 and Def Stan 05-138 sit alongside as mapped columns, so a supplier and a delivery team are looking at the same evidence from different angles.
 
 ## The house rules
 
@@ -137,44 +131,34 @@ Real examples are hard to publish and easy to misread, so this book uses three e
 | Medium | A telepathic, witch-powered drone system | Novel technology, fuzzy boundaries, and some interesting questions about who is the user |
 | Small | A satellite gateway that streams brass band music to the regimental mascot | A small IT system that still needs proportionate assurance, and a goat with opinions |
 
-The trebuchet is our main thread. We'll follow it from a sketch on a whiteboard, through threat assessment, risk register, controls, supply chain and testing, into service and through its first few years of review. The other two pop up where they show something the trebuchet can't, usually that proportionate means smaller, not absent. The goat also gets its own page, [worked example 3](worked-example-small-system.md), which walks its gateway through all seven steps in about six pages of artefacts. So does the drone, in [worked example 5](worked-example-medium-system.md), which is the one to read if your system has AI in it.
+The trebuchet is our main thread, from a sketch on a whiteboard through its first few years in service. The other two pop up where they show something the trebuchet can't, and each gets its own page: the goat in [worked example 3](worked-example-small-system.md), and the drone in [worked example 5](worked-example-medium-system.md), which is the one to read if your system has AI in it.
 
-Every example artefact is notional and labelled as such. Where anything might look like it came from somewhere it shouldn't, there's a note explaining where it actually came from: a public source, or the author's imagination.
+Every example artefact is notional and labelled as such. Where anything might look like it came from somewhere it shouldn't, there's a note saying where it actually came from: a public source, or the author's imagination.
 
 ## How the book is laid out
 
-The main part of the book follows the seven MOD steps in order, one chapter per step, starting with Chapter 1, Context. Each chapter has the same shape, so you can dip in:
+One chapter per step, in order. Each has the same shape, so you can dip in:
 
 | Section | What's in it |
 |---|---|
-| What the policy says | The official intent, briefly and fairly |
+| What the policy says | The official intent in a few lines. The paragraph-by-paragraph version is in [Appendix D](appendix-d-policy-notes.md) |
 | Think of it like this | A plain analogy for what's really being asked |
 | What you actually do | The activities, in order, and who does them |
 | What you produce | The artefacts, and which other artefacts they feed |
 | Good enough looks like | The level of detail that will satisfy a sensible reviewer |
 | The trap | The most common way this step goes wrong |
 | Trebuchet corner | The worked example for this step |
+| Legacy lane | What changes if the capability was already in service |
 
-Each step chapter also ends with a short *legacy lane* box, for capabilities that were already in service before Secure by Design arrived. The full method for those is in its own chapter, *The legacy lane*, because onboarding an old system is a different job from building a new one.
+After the steps come scoring CAAT ([Chapter 8](08-measuring-it.md)), [the artefact map](artefact-map.md) and [the legacy lane](legacy-lane.md), then the worked examples. The appendices are for looking things up, not reading through: tests, lenses, crosswalk, policy notes, supplier schemes and a quarterly review kit.
 
-Around that core you'll find:
-
-- *The legacy lane*: bringing in-service systems into Secure by Design without it becoming a paperwork exercise
-- A chapter on CAAT and maturity scoring that people can defend
-- *Appendix A*: the evidence test set itself, generated from one data file
-- *Appendix B*: lenses that show the same tests as CSF outcomes, as Def Stan 05-138 levels, and as gaps
-- *Appendix C*: a crosswalk of the ten principles against the seven steps
-- A glossary, references and a changelog
-
-The lens scripts are deliberately plain: standard library only, no network calls, nothing clever. They are written for engineers who want a tool, not developers who want a project.
+The lens scripts are deliberately plain: standard library only, no network calls, nothing clever. They're for engineers who want a tool, not developers who want a project.
 
 ## What this book isn't
 
-It isn't official. It isn't endorsed by MOD, NCSC or anyone else with a crest. Where it disagrees with policy, policy wins, and you should tell me so I can fix the book.
+It isn't official, and it isn't endorsed by MOD, NCSC or anyone else with a crest. Where it disagrees with policy, policy wins, and you should tell me so I can fix the book. It's a companion to JSP 440, Def Stan 05-138 and NCSC guidance, not a replacement. Where I cite a framework, I give the control ID and point you at the source rather than reproducing the text.
 
-It isn't a replacement for JSP 440, Def Stan 05-138 or NCSC guidance. It's a companion that tries to make them easier to use. Where I cite a framework, I give the control ID and point you at the source rather than reproducing the text.
-
-It contains nothing beyond what's publicly available, and nothing drawn from material that isn't. If something here looks familiar from a real programme, that's because the problems are common, not because I've seen your paperwork.
+It contains nothing beyond what's publicly available. If something here looks familiar from a real programme, that's because the problems are common, not because I've seen your paperwork.
 
 ## A note on words
 

@@ -4,9 +4,7 @@
 
 Sooner or later, every programme meets the list. Before the assurance or approval board will look at you, it wants a set of mandatory artefacts: a security management plan, a business continuity and disaster recovery plan, an obsolescence plan, a through-life management plan, a threat model, a risk assessment, a risk register, an asset register, and usually a few more. The exact list varies by board and by programme. This one is from my experience, mostly on the supplier side of the table.
 
-Each item on the list is reasonable on its own. The trouble is how they get written. A different person writes each one, from scratch, in its own template, at a different time. The asset register lists forty components, the obsolescence plan lists thirty-one, and the BC/DR plan mentions a server that was retired last spring. Nobody did anything wrong. Ten documents written separately will always disagree, and somebody then spends days finding out where.
-
-Nobody designed it this way. Each artefact was added to the list for a good reason, by someone trying to close a real gap, and each came with its own template. What nobody was asked to do was join them up. That's what this page does.
+Each item on the list is reasonable on its own. The trouble is how they get written: by different people, from scratch, in separate templates, at different times. The asset register lists forty components, the obsolescence plan lists thirty-one, and the BC/DR plan mentions a server that was retired last spring. Nobody did anything wrong. What nobody was asked to do was join them up. That's what this page does.
 
 ## Think of it like this
 
@@ -83,9 +81,7 @@ Drawing from five sources pays once, for the sources, plus a small amount per ar
 
 The first issue costs about the same either way. The saving comes afterwards, and it grows every time the capability changes. On these invented numbers, it's over forty days across three reviews, and it gets bigger the longer the capability is in service.
 
-What would you rather spend forty days on? The [trebuchet](06-assure-verify-test.md#trebuchet-corner) could buy a threat-led ITHC objective, a retest by the testers rather than "fixed, per engineer", and the rollback drill that [Chapter 8](08-measuring-it.md#trebuchet-corner) found missing, and still have days left over. Those are the things that change the residual risk. Another reconciled document doesn't.
-
-That's the honest pitch to an SRO or a commercial lead: same documents for the board, fewer days to produce them, and the difference spent on finding out whether the security actually works.
+What would you rather spend forty days on? The [trebuchet](06-assure-verify-test.md#trebuchet-corner) could buy a threat-led ITHC objective, a proper retest and the rollback drill that [Chapter 8](08-measuring-it.md#trebuchet-corner) found missing, and still have days left over. Those change the residual risk. Another reconciled document doesn't.
 
 ## For suppliers
 

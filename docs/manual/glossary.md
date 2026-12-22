@@ -16,7 +16,7 @@ Defence runs on acronyms, and security runs on more of them. Here's every one th
 | BC/DR | Business continuity and disaster recovery: how the capability keeps going, or gets going again, after something bad happens | Chapters 4, 6 |
 | CADMID/T | The MOD equipment lifecycle: Concept, Assessment, Demonstration, Manufacture, In-service, Disposal (T for Termination, in the IT variant) | Introduction, Chapter 7 |
 | CAAT | Cyber Activity and Assurance Tracker: MOD's tool for recording Secure by Design activity and maturity scores. It records what you say; it doesn't check it | Chapters 1, 6, 7, 8 |
-| CAF | NCSC's Cyber Assessment Framework: outcomes judged achieved, partially achieved or not achieved | Chapters 7, 8, Appendix B |
+| CAF | NCSC's Cyber Assessment Framework: outcomes judged achieved, partially achieved or not achieved | Appendices B and D |
 | Capability | The thing being delivered: a system, a service, a piece of equipment, or all three | Throughout |
 | CESG | The information assurance arm of GCHQ, which wrote IS1 and IS2. Became part of NCSC in October 2016 | Introduction |
 | CHECK | NCSC's scheme for approved penetration testing companies. MOD ITHCs use CHECK providers or specialist military units | Chapter 6 |
@@ -25,16 +25,16 @@ Defence runs on acronyms, and security runs on more of them. Here's every one th
 | Context statement | One page saying what the capability is for, where its edges are, what data it holds, who's involved and what it depends on | Chapter 1 |
 | Control | Something that reduces a risk: a technical measure, a process or a person doing a job. Every control should trace to a risk or a requirement | Chapter 4 |
 | COTS | Commercial off-the-shelf: a product you buy rather than build | Appendix C |
-| CRP | Cyber Risk Profile: the Def Stan 05-138 level (0 to 3) a contract requires, set by MOD's risk assessment for that contract | Chapter 5 |
+| CRP | Cyber Risk Profile: the Def Stan 05-138 level (0 to 3) a contract requires, set by MOD's risk assessment for that contract | Chapter 5, Appendix E |
 | CSA | Cyber Security Assessor: the CyDR role that independently assesses delivery teams' adherence to Secure by Design, receives test findings for pan-Defence analysis, and replaced the old CyDR and TLB accreditor roles (ISN 2023/09) | Chapter 6 |
 | CSF | NIST Cybersecurity Framework. This book indexes to CSF 2.0, with 1.1 alongside | Introduction, Appendices |
-| CSM | Cyber Security Model: MOD's process for setting a contract's Cyber Risk Profile and assuring suppliers against it. Version 4 reinstated by ISN 2025/07 from 3 December 2025 | Chapter 5 |
+| CSM | Cyber Security Model: MOD's process for setting a contract's Cyber Risk Profile and assuring suppliers against it. Version 4 reinstated by ISN 2025/07 from 3 December 2025 | Chapter 5, Appendix E |
 | CSPs | NCSC's 14 Cloud Security Principles, used in this book as a shared responsibility checklist | Chapters 1, 2, 4, 5 |
 | CyDR | Directorate of Cyber Defence and Risk, in Defence Digital. Where capabilities are registered, and the contact for the Cyber Security Model. Name as given in ISN 2025/07; some older GOV.UK pages say "Cyber Defence and Resilience" | Chapter 1, Chapter 5 |
 | CySAAS | Cyber Security Assessment & Advisory Services, in CyDR: home of the Cyber Security Assessors, who took over from the old accreditors. Name as given on GOV.UK's CyDR page | Chapter 6 |
 | DART | The assurance tool before CAAT. Records were migrated across | Legacy lane |
-| DCC | Defence Cyber Certification: a supplier's organisation-wide cyber certification, delivered through IASME, Levels 0 to 3 | Chapter 5 |
-| DCPP | Defence Cyber Protection Partnership: the earlier MOD and industry scheme behind Def Stan 05-138 and the SAQ. Its processes now run as the Cyber Security Model | Chapter 5 |
+| DCC | Defence Cyber Certification: a supplier's organisation-wide cyber certification, delivered through IASME, Levels 0 to 3 | Chapter 5, Appendix E |
+| DCPP | Defence Cyber Protection Partnership: the earlier MOD and industry scheme behind Def Stan 05-138 and the SAQ. Its processes now run as the Cyber Security Model | Chapter 5, Appendix E |
 | Def Stan 05-138 | MOD's cyber security standard for suppliers. Issue 4 sets controls at Levels 0 to 3 | Chapter 5, Appendices |
 | DEFCON | A standard MOD contract condition, such as DEFCON 658 (cyber) | Chapter 5 |
 | DLOD | Defence Lines of Development: training, equipment, personnel, information, concepts and doctrine, organisation, infrastructure, logistics, plus interoperability. Security touches all of them | Chapter 7 |
@@ -42,10 +42,10 @@ Defence runs on acronyms, and security runs on more of them. Here's every one th
 | DTL | Delivery Team Leader: runs the delivery team and carries much of the ISN's responsibility | Throughout |
 | DTSL | Delivery Team Security Lead: the person who actually does most of what this book describes | Throughout |
 | Evidence test | One thing you can show, or can't. The book's 67 tests are in Appendix A | Chapter 8, Appendix A |
-| GSCP | Government Security Classifications Policy: the scheme that defines OFFICIAL and the other markings | Chapter 5 |
+| GSCP | Government Security Classifications Policy: the scheme that defines OFFICIAL and the other markings | Chapter 5, Appendix E |
 | HLD / LLD | High-level and low-level design documents | Appendix C |
 | HSM | Hardware security module: a tamper-resistant box for keeping keys safe | Chapters 4, 8 |
-| IASME | The organisation that runs Cyber Essentials and DCC certification | Chapter 5 |
+| IASME | The organisation that runs Cyber Essentials and DCC certification | Chapter 5, Appendix E |
 | Inherited control | A control provided by someone else (the enterprise, a cloud provider, a supplier) that your capability relies on. You still need their evidence | Chapter 4 |
 | IS1 and IS2 | HMG IA Standards No. 1 and No. 2: the old CESG risk assessment and risk treatment standards behind accreditation. Formally deprecated | Introduction |
 | ISMS | Information security management system, as in ISO/IEC 27001 | Chapter 4 |
@@ -65,7 +65,7 @@ Defence runs on acronyms, and security runs on more of them. Here's every one th
 | Residual risk | The risk left after controls, which the SRO accepts or doesn't | Chapter 3 |
 | RMF | NIST Risk Management Framework (SP 800-37). Its *Prepare* step is where MOD's foundation questions come from | Introduction, Chapter 8 |
 | SAL | Security Aspects Letter: tells a supplier what's sensitive about a contract. It doesn't say how to protect it, so requirements must go with it | Chapter 5 |
-| SAQ | Supplier Assurance Questionnaire: the self-declared, per-contract evidence against Def Stan 05-138 under the Cyber Security Model. Live, with annual review, under ISN 2025/07. May be replaced as DCC matures | Chapter 5 |
+| SAQ | Supplier Assurance Questionnaire: the self-declared, per-contract evidence against Def Stan 05-138 under the Cyber Security Model. Live, with annual review, under ISN 2025/07. May be replaced as DCC matures | Chapter 5, Appendix E |
 | SbD | Secure by Design | Everywhere |
 | SIEM | Security information and event management: the tooling that gathers logs and raises alerts | Appendix C |
 | SMP | Security Management Plan: who does what, how risk is judged, which control index, when you'll review | Chapter 2 |
