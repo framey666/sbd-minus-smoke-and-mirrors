@@ -21,6 +21,7 @@ ISO/IEC standards are referred to by clause or control ID only. Their text is co
 | MOD, *CyDR Defence Industry Cyber Security Assurance and Risk Balance Case processes*, GOV.UK, updated June 2024 | SbD launch date (28 July 2023), the end of accreditation, CyDR's second line assessments, the CySAAS name, Chapter 6 and Appendix D |
 | Defence Digital, *Secure by Design: a new way to manage cyber risk in capabilities*, blog, 30 May 2023 | The end of accreditation and the new second line assurance function, Introduction and Chapter 6 |
 | MOD, *JSP 936: Dependable Artificial Intelligence (AI) in Defence, Part 1: Directive*, 13 November 2024, GOV.UK | MOD policy for adopting AI, worked example 5 |
+| MOD, [*The Good Operation: a handbook for those involved in operational policy and its implementation*](https://www.gov.uk/government/publications/the-good-operation), 18 January 2018, GOV.UK | The duty to offer and invite challenge, Introduction |
 | Dstl, *Secure by Design Problem Book*, GOV.UK, April 2025 | Legacy and through-life problems, the legacy lane |
 
 ## Cabinet Office and cross-government
@@ -44,6 +45,8 @@ ISO/IEC standards are referred to by clause or control ID only. Their text is co
 | NCSC, *Cyber Essentials*, ncsc.gov.uk (delivered by IASME) | The supplier baseline, Chapter 5 |
 | NCSC, *Risk management: component-driven risk management methods*, ncsc.gov.uk | IS1 and IS2 formally deprecated, Introduction |
 | GCHQ, *New National Cyber Security Centre becomes operational*, 4 October 2016 | When CESG became part of NCSC, Introduction |
+| NCSC, [*The problems with forcing regular password expiry*](https://www.ncsc.gov.uk/blog-post/problems-forcing-regular-password-expiry), 5 October 2016, ncsc.gov.uk | Official advice that changed, Introduction |
+| NCSC, [*Impact of AI on cyber threat from now to 2027*](https://www.ncsc.gov.uk/report/impact-ai-cyber-threat-now-2027), 7 May 2025, ncsc.gov.uk | The shrinking time between disclosure and exploitation, Introduction and Chapter 7 |
 | NCSC, *Obsolete products* device security guidance, ncsc.gov.uk | Containing old systems, the legacy lane |
 
 ## Frameworks and standards

@@ -12,11 +12,12 @@ It follows MOD's seven Secure by Design steps from first idea to disposal, with 
 
 Because the guidance tells you *what* to do far more often than *how*, and the gap gets filled with guesswork, folklore and spreadsheets. The people doing this work are capable and well-meaning. They've mostly been handed a mandate without the tools. This book tries to supply some of the tools.
 
-Three house rules run through it:
+Four house rules run through it:
 
 - **Map once, comply many.** One version of the truth; frameworks are lenses.
 - **If it's difficult, it won't get done.**
 - **Complexity is the enemy of the truth.**
+- **Question the official story.** Then bring something better.
 
 ## Who wrote it
 

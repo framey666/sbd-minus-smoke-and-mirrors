@@ -93,6 +93,7 @@ It follows the seven MOD Secure by Design steps from first idea to through-life,
 2. **No requirement, no threat, no control.** If it can't be traced, it's waste.
 3. **If it's difficult, it won't get done.**
 4. **Complexity is the enemy of the truth.**
+5. **Question the official story.** Then [bring something better](manual/00-introduction.md#question-the-official-story).
 
 </div>
 
