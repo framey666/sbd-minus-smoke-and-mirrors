@@ -18,6 +18,7 @@ KINDS = [
     ("Already in service?", "sbd-orient"),
     ("For the SRO.", "sbd-orient"),
     ("Automate, or fall behind.", "sbd-view"),
+    ("The author's view.", "sbd-view"),
     ("The short version", "sbd-line"),
 ]
 

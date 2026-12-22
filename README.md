@@ -19,6 +19,7 @@ A no-nonsense field manual for UK Secure by Design, written for Delivery Team Se
 3. **If it's difficult, it won't get done.**
 4. **Complexity is the enemy of the truth.** Beware anyone who disagrees with a pivot table.
 5. **Spreadsheets are outputs, not masters.**
+6. **Question the official story.** Then bring something better.
 
 ## Meet the case studies
 
