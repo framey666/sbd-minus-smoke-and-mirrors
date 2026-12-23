@@ -13,7 +13,7 @@ At entry to service, SPANNER's SRO made four decisions, [recorded in worked exam
 | Input | What was in it | Risk touched |
 |---|---|---|
 | Threats | An advisory on criminal groups phishing IT suppliers' admins with repeated push prompts | R2 |
-| Changes | Sprocket brought in a subcontractor for out-of-hours tablet support | R2, R5 |
+| Changes | Sprocket brought in a subcontractor for out-of-hours tablet support, closing the gap in [the handover record](07-through-life.md#what-the-record-looks-like) | R2, R5 |
 | Findings | Nothing new from scans. The ITHC's Route C retest passed | R1 |
 | Incidents | Two sync conflicts in the quarter. Both were queued for review, not silently resolved | R1 |
 | Stale evidence | C23 (tablet encryption, inherited from MOD tablet management) scored 3 on a compliance report now five months old | R6 |

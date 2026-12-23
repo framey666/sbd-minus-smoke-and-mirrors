@@ -31,6 +31,7 @@ ISO/IEC standards are referred to by clause or control ID only. Their text is co
 | Cabinet Office, *Secure by Design principles*, security.gov.uk | The ten cross-government principles mapped against the seven MOD steps |
 | Cabinet Office, *National Cyber Action Plan*, CP 1733, 9 December 2026, GOV.UK | Supplier expectations, Cyber Essentials and DCC, Chapter 5 and Appendix E |
 | Cabinet Office, *Government Security Classifications Policy*, GOV.UK | Classification as one input to a supplier's level, Appendix E |
+| [*The Teal Book*, Chapter 36: Transition into use](https://projectdelivery.gov.uk/teal-book/home/part-f-solution-delivery/chapter-36-transition-into-use/), Government Project Delivery, July 2024, updated July 2026 | Planning the handover early, with the people who will run it, Chapter 7 |
 | DSIT, *Code of Practice for the Cyber Security of AI*, 31 January 2025, GOV.UK | The 13 voluntary principles for securing AI systems, worked example 5 |
 | Cabinet Office, *Guidance on the Legacy IT Risk Assessment Framework*, GOV.UK, updated August 2026 | Triage of legacy systems, the legacy lane |
 

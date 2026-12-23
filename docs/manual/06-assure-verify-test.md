@@ -94,7 +94,7 @@ Severity from the tester's report is an input, not the answer. A "medium" findin
 
 **7. Share the findings.** Para 42 asks for test findings to be made available to Cyber Security Assessors for pan-Defence analysis. Your finding may be someone else's warning. Share them as a matter of routine, not on request.
 
-**8. Assemble the evidence per risk, and decide.** For each top risk, pull together the controls, their evidence and the residual score. That's the SRO one-pager from Chapter 3: is it covered, can we prove it, is what's left acceptable? The SRO, with the Cyber Security Assessor, then decides: go live, go live with dated acceptances, or not yet.
+**8. Assemble the evidence per risk, and decide.** For each top risk, pull together the controls, their evidence and the residual score. That's the SRO one-pager from Chapter 3: is it covered, can we prove it, is what's left acceptable? The SRO, with the Cyber Security Assessor, then decides: go live, go live with dated acceptances, or not yet. Tell them too whether [the run team is ready to take it](07-through-life.md#a-handover-nobody-gets-ambushed-by), because several of those controls only work if somebody has the time to run them.
 
 **9. Make it repeatable.** Para 43 asks for repeatable testing where possible. Turn the control tests into automated checks: configuration scans, vulnerability scans, test cases in the build pipeline. What you automate now becomes step 7's evidence for free.
 

@@ -70,6 +70,8 @@ Mark any cloud service inside the boundary, with its service model (infrastructu
 
 **Name the people.** Sponsor, SRO, DTL, DTSL, operators, support, suppliers. Names, not job titles. Roles change; the record of who held them should survive.
 
+The name most often missing is whoever will run it once the project has gone home. Para 14 asks who operates and supports the capability, so find the run team now and tell them it's coming. If you're changing something that already exists, they're running it today, and they should be the first people you talk to.
+
 **Set the risk appetite.** This is the SRO's call, informed by MOD's own appetite statements. It's the answer to "how much are we prepared to lose, and of what, to get this capability into service on time and on budget?" More on this below, because it's where most step 1 work goes soft.
 
 **Do the initial risk assessment.** High-level, a page or two. The handful of things that would really hurt, who might cause them, and a first guess at how likely they are. It will be wrong in places. That's allowed. Step 3 is where it grows up.
@@ -201,6 +203,7 @@ Before you move to step 2, you should be able to answer yes to all of these:
 - Is there a one-page context statement, dated, that the sponsor has agreed?
 - Is there a risk appetite the SRO has set, split by type of harm?
 - Does every top risk have a named owner?
+- Does the team that will run it know it's coming?
 - Is the capability registered and its CAAT record open?
 - Could someone new pick this up without phoning anyone?
 
