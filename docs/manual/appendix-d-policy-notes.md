@@ -137,7 +137,18 @@ Chapter: [8. Measuring it](08-measuring-it.md). CAAT is the Cyber Activity and A
 | MOD, *CAAT maturity assessments* | The tracker "does not provide assurance or validation of your actions" | Anything else on this |
 | ISN 2023/09 paras 29 and 39 | Review cyber risk at least quarterly. Show the SRO that risks are controlled and within appetite | How a maturity score shows that |
 
-**How the rubric compares.** Chapter 8's rubric is framework-neutral: it scores any control, whatever its index reference. NIST CSF has Implementation Tiers (Partial, Risk Informed, Repeatable, Adaptive), but they describe an organisation's overall approach to cyber risk, not individual outcomes. Scoring each CSF outcome on a tier-like scale is a local adaptation, which is fine, as long as you know it is one. CAF takes a different approach: each outcome is achieved, partially achieved or not achieved, judged against indicators of good practice. That's much closer to the rubric's pass/fail tests, and if your capability also reports against CAF, the evidence is the same. The CMMI family is where most people's idea of "levels" comes from. Its lesson that still holds is that each level should be defined by what you can observe, not what you aspire to.
+**How the rubric compares.** Chapter 8's rubric is framework-neutral: it scores any control, whatever its index reference. NIST CSF has Implementation Tiers (Partial, Risk Informed, Repeatable, Adaptive), but they describe an organisation's overall approach to cyber risk, not individual outcomes. Scoring each CSF outcome on a tier-like scale is a local adaptation, which is fine, as long as you know it is one. CAF takes a different approach: each outcome is achieved or not achieved (or, for many of them, partially achieved), judged against indicators of good practice. That's much closer to the rubric's pass/fail tests, and if your capability also reports against CAF, the evidence is the same. The CMMI family is where most people's idea of "levels" comes from. Its lesson that still holds is that each level should be defined by what you can observe, not what you aspire to.
+
+**Behind the author's view on CAF.** Chapter 8 argues that CAF would suit the In-Service assessment better than CSF. That's opinion. This is what it rests on:
+
+| Source | What it says |
+|---|---|
+| NIST, *CSF 2.0* | Tiers describe the rigour of an organisation's risk governance and management. The implementation examples are notional, and not a baseline of required actions |
+| NCSC, *CAF v4.0* | Normally all the "achieved" indicators should be present, and one "not achieved" indicator is enough to miss. The indicators inform expert judgement and aren't a checklist. CAF is aimed at organisations responsible for essential functions |
+| NCSC, *CAF v4.0* | A profile sets which outcomes matter most and what level each should reach. The body overseeing the sector sets it, not NCSC |
+| Government Security Group, *GovAssure* | Government organisations assess each in-scope critical system against a CAF profile, Baseline or Enhanced. It covers systems up to OFFICIAL only |
+| MOD, *Def Stan 05-138 Issue 4 Mapping* | Links the supplier controls to CAF v3.1, not the current v4.0 |
+| MOD, *Assess your risk* and *CAAT maturity assessments* | Two question sets for different stages. Neither page says whether answers carry over from one to the other |
 
 ## Legacy systems
 
