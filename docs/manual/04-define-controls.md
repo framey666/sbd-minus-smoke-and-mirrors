@@ -97,7 +97,7 @@ Plus **add**: controls the risk register needs that no baseline has at all.
 
 **7. Map to the index once.** Tag each control with its NIST CSF reference, and fill in the Def Stan 05-138 and CAAT columns where they apply. You map once, here, and every later framework question is answered by looking along the row.
 
-**8. Re-score the residual risk on paper.** With the designed controls in place, what's left? This is the *design residual*. It's a forecast, not a fact: it becomes a fact when the evidence arrives in Chapter 6. Any risk still outside appetite goes to the SRO now, while the design can still change cheaply.
+**8. Re-score the residual risk on paper.** With the designed controls in place, what's left? This is the *design residual*. It's a forecast, not a fact: it becomes a fact when the evidence arrives in Chapter 6. Any risk still outside appetite goes to the SRO now, while the design can still change cheaply. While you're in the register, replace the planned controls from Chapter 3 with the IDs of the real ones.
 
 **9. Review the design.** Walk the threat model again against the actual design. New components, new data flows and new interfaces mean new attack routes. Feed them back into the register. This loop is normal. A design review that finds nothing new is either a very good design or a very quick review.
 
@@ -138,6 +138,24 @@ flowchart LR
     CS --> CAAT[CAAT evidence]
     ARCH --> RR
 ```
+
+### One document or two?
+
+Should the controls live inside the risk register, or in a control set of their own? Keep them separate, and link them by ID.
+
+One control often treats several risks. Write it out under each one and you have several copies, and sooner or later they'll disagree. The register also swells until nobody reads it.
+
+| | Risk register | Control set |
+|---|---|---|
+| Holds | The risk, its owner, scores, treatment decision and review date | The control statement, its owner, index reference, planned evidence and results |
+| Points to the other by | Control ID and short name | Risk ID |
+| Changes when | The threat, the score or the decision changes | The design, the test result or the evidence changes |
+
+**Maintain the link in one place.** That place is the control's "Risks addressed" column. Fill in the register's controls from it, with a filter or a script, and don't type them in twice. [Lens 4](worked-example-lenses.md#the-sro-view-what-youre-accepting) does this for its SRO view.
+
+**Give people names, not just numbers.** "C1, C2, C3" tells an SRO nothing. "C1 Firing solution authentication" tells them enough to ask a question.
+
+**For something tiny, one table is fine.** If you have a handful of controls and each treats one risk, there's nothing to duplicate. Split them the first time you paste the same control under a second risk. The goat's gateway has only three controls, but its network segment helps with three of its four risks, so even the goat gets [two short tables](worked-example-small-system.md#step-4-define-security-controls).
 
 ## Good enough looks like
 
@@ -203,6 +221,18 @@ Notice how little of it is removal. Three rows came out. Most of the rest change
 
 **Design residual.** R1 comes down to likelihood 1, within appetite once C1 to C3 are evidenced. R3 is within appetite once C6 is checked. R2 stays outside appetite on paper, because C5 depends on the prime, and nobody has looked at the prime's signing process yet. The colonel knows this in one sentence, and it sets the agenda for Chapter 5.
 
+### The register, updated
+
+Now the controls exist, the "Controls (planned)" row in [Chapter 3's register](03-risk-management.md#trebuchet-corner) can point at them. Here's the part that changes. Everything else about each risk stays where it was.
+
+| Risk | Planned in Chapter 3 | Controls now |
+|---|---|---|
+| R1 | Message authentication on the radio link; tablet enrolment | C1 Firing solution authentication<br>C2 Tablet enrolment<br>C3 Alert on rejected solution |
+| R2 | Signed firmware verified on the trebuchet; supplier update service hardened and monitored | C4 Firmware signature check<br>C5 Prime's signing key in an HSM<br>C7 Firmware rollback |
+| R3 | Remote access disabled at build; configuration check at acceptance | C6 Solar controller remote access disabled |
+
+The right-hand column is the control set's "Risks" column, read the other way round. The middle column is only here for comparison, and the real register drops it. It does show why the update matters: the plan had no alert for R1 and no rollback for R2, and a register still in its Chapter 3 wording would never mention either. The rest of R2's plan, hardening and monitoring the update service, sits mostly with the prime, and it's picked up in [the cloud table below](#the-trebuchets-cloud-update-service).
+
 Seven controls, three risks, every one traceable and testable. The baseline adds general hygiene, much of it inherited, but these seven are the ones the threat model demanded, and where the testers will spend most of their time.
 
 ### The trebuchet's cloud update service
@@ -241,6 +271,7 @@ The goat's gateway has three controls of its own: its own network segment (answe
 ## Step 4 checkpoint
 
 - Does every control trace to a risk or a documented requirement?
+- Does the register point to controls by ID and short name, with each control written out only once?
 - Have you inherited what you can, with evidence for each inherited control?
 - Is every tailoring decision recorded, one line each?
 - Where a baseline setting would be wrong for this capability, have you changed it and said why, rather than ticking it and working round it?

@@ -81,7 +81,7 @@ That forces a cause, an actor, an event and a consequence into every risk. "Risk
 
 **7. Decide treatment.** For each risk, the owner picks one of four options, the familiar four Ts from HM Treasury's Orange Book: **treat** it with controls, **tolerate** it within appetite, **transfer** it (to a supplier, an insurer, or another part of MOD that agrees to take it), or **terminate** the activity that causes it. Treat is the usual answer, but not the only one. Terminating a risky feature nobody really needs is often the cheapest control there is.
 
-**8. Trace and record.** For every treated risk, record the controls that mitigate it (para 27b), and later the evidence that those controls work. This trace, from threat to risk to control to evidence, is the backbone of the whole book.
+**8. Trace and record.** For every treated risk, record the controls that mitigate it (para 27b), and later the evidence that those controls work. The controls aren't designed yet, so a few plain words for each will do. Chapter 4 gives them IDs, and [the register then points at those](04-define-controls.md#one-document-or-two). This trace, from threat to risk to control to evidence, is the backbone of the whole book.
 
 ```mermaid
 flowchart LR
@@ -116,7 +116,7 @@ Here's what a risk register entry needs, and no more.
 | Owner | One named person who knows they own it | A team, a role, or "SRO" with no name |
 | Inherent score | Likelihood and impact before controls, with one line of rationale | Two numbers and no reasoning |
 | Treatment | Treat, tolerate, transfer or terminate, and who decided | Blank, or "mitigate" for everything |
-| Controls | The specific controls, each with its index reference | "See controls matrix" |
+| Controls | For now, each planned control in a few words. After Chapter 4, its control ID and short name: "C1 Firing solution authentication" | "See controls matrix" with no IDs, or the whole control statement pasted in |
 | Evidence | Where the proof that each control works will be, or is | Nothing until test |
 | Residual score | Likelihood and impact after controls, with rationale | Same as inherent, or suspiciously low |
 | Review | Date last reviewed properly, and the trigger for the next review | "Ongoing" |
@@ -217,11 +217,13 @@ A threat model is good enough when every risk in the register has a route on the
 | Owner | The colonel (SRO) | The colonel, with the prime's security manager | Delivery Team Leader |
 | Inherent | Likelihood 3, impact 5 | Likelihood 3, impact 5 | Likelihood 2, impact 4 |
 | Treatment | Treat | Treat, partly transfer to prime by contract | Treat, and terminate the remote access if not needed |
-| Controls | Message authentication on the radio link; tablet enrolment | Signed firmware verified on the trebuchet; supplier update service hardened and monitored | Remote access disabled at build; configuration check at acceptance |
+| Controls (planned) | Message authentication on the radio link; tablet enrolment | Signed firmware verified on the trebuchet; supplier update service hardened and monitored | Remote access disabled at build; configuration check at acceptance |
 | Evidence | Integration test results, then ITHC | Signing test at integration; supplier assurance at step 5 | Acceptance configuration record |
 | Residual | Likelihood 1, impact 5: within appetite if evidence holds | Likelihood 2, impact 5: outside appetite until supplier assurance done | Likelihood 1, impact 4 |
 | Review | Quarterly, and on any radio change | Quarterly, and on any supplier change | At acceptance |
 | Into service | Yes | Yes, with supplier | No, if closed at acceptance |
+
+The controls are in plain words because nobody has designed them yet. [Chapter 4](04-define-controls.md#the-register-updated) replaces that row with control IDs.
 
 Look at R2. It's outside appetite until step 5 is done, and the SRO knows it, in one sentence. That's an honest register. It also tells the programme exactly where to spend its next pound.
 
