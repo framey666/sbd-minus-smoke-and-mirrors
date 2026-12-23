@@ -80,7 +80,7 @@ Then ask one more question: **does this change what the people running it have t
 > **Automate, or fall behind.** The people probing your attack surface automated years ago, and they don't wait for your quarterly review. [NCSC's 2025 AI assessment](https://www.ncsc.gov.uk/report/impact-ai-cyber-threat-now-2027) says the gap between a flaw being disclosed and being exploited is already down to days, and that AI will almost certainly shorten it. A defence that depends on someone remembering to run a check will always be a step behind. So automate everything that doesn't need a human judgement:
 >
 > - **What you have.** Component inventory and versions, generated rather than typed.
-> - **Whether it's still configured right.** Drift checks against the agreed baseline.
+> - **Whether it's still configured right.** Drift checks against the agreed [platform baseline](04-define-controls.md#from-control-to-setting-three-layers).
 > - **What's vulnerable.** Scans and advisories matched against the inventory.
 > - **Whether the controls still work.** Control tests from Chapter 6, on a schedule, each result dated.
 > - **When to wake someone.** Thresholds tied to the risk register.

@@ -59,6 +59,8 @@ ISO/IEC standards are referred to by clause or control ID only. Their text is co
 | NIST, *SP 800-37 Rev 2, Risk Management Framework for Information Systems and Organizations*, December 2018 | The *Prepare* step, inherited controls, entering the RMF at any step |
 | NIST, *SP 800-30 Rev 1, Guide for Conducting Risk Assessments*, September 2012 | Risk assessment method, Chapter 2 |
 | NIST, *SP 800-53 Rev 5, Security and Privacy Controls*, September 2020 | A catalogue to shop from, not a list to complete, Chapter 4 |
+| NIST, [*SP 800-171 Rev 3*](https://csrc.nist.gov/pubs/sp/800/171/r3/final), May 2024 | A middle layer for suppliers working to 05-138, Chapter 4 |
+| Center for Internet Security, [*CIS Controls* v8.1](https://www.cisecurity.org/controls) and *CIS Benchmarks* | The Controls are the other middle layer; the Benchmarks are settings for specific products, Chapter 4. IDs only |
 | ISO/IEC 27001:2022 | Clause and control IDs only |
 | MITRE, *ATT&CK* knowledge base, attack.mitre.org | Attack sequencing in threat models and test scoping, Chapter 3 |
 | MITRE, *ATLAS*, atlas.mitre.org | Threats to AI systems, via the drone, Chapter 3 and worked example 5 |

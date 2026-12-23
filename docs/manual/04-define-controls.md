@@ -101,6 +101,47 @@ Plus **add**: controls the risk register needs that no baseline has at all.
 
 **9. Review the design.** Walk the threat model again against the actual design. New components, new data flows and new interfaces mean new attack routes. Feed them back into the register. This loop is normal. A design review that finds nothing new is either a very good design or a very quick review.
 
+## From control to setting: three layers
+
+A good control statement still isn't a setting. "Phishing-resistant MFA for supplier admins" is testable, but somebody has to turn it into a tick box on a particular admin console, and somebody else has to notice when it gets unticked. Test T4.05 in [Appendix A](appendix-a-evidence-tests.md) asks for a **platform baseline** for each component type: the agreed settings for that product, named and versioned. It isn't the control baseline from step 3. That one helps you choose controls. This one says how the kit is set.
+
+Think of three layers, each answering "how, exactly?" for the one above.
+
+```mermaid
+flowchart LR
+    R["1. What must be true:<br/>Risk or documented<br/>requirement"]
+    C["2. Technically:<br/>Control statement,<br/>tagged to CSF"]
+    D["1. What must be true:<br/>05-138 control, where<br/>the contract names it"]
+    M["2. Technically:<br/>NIST SP 800-171 or<br/>CIS Controls, pick one"]
+    B["3. Exact setting:<br/>CIS Benchmark,<br/>vendor guide or<br/>own build"]
+    R --> C --> B
+    D --> M --> B
+```
+
+The top route is the capability's. It starts from a risk, not a framework, because a framework at the top is the catalogue dump with better manners. The bottom route is for a supplier whose contract calls up 05-138, which makes it a documented requirement. Both end at the same settings, so build and check those once. The [DCC Field Guide, Chapter 22](https://framey666.github.io/DCC-Field-Guide/22-building-the-canonical-technical-control-set/) covers the bottom route in full, including how to pick the middle layer.
+
+The method is the author's. To build layer 3:
+
+1. **List the component types** in your boundary, including the ones you inherit. For those, get the provider's baseline and its version.
+2. **Pick one baseline for each**: a CIS Benchmark, the vendor's hardening guide, or your own documented build if neither exists.
+3. **Trace settings upwards in groups.** Each group names the control it delivers. General hardening can trace to the requirement for a secure build. If a group traces to nothing, ask why you're applying it.
+4. **Record each deviation in one line**: what isn't applied, why, what you do instead, and who accepted it.
+5. **Check for drift** on a schedule. The results are Chapter 7's evidence.
+
+Some kit has no baseline and can't be hardened. Record it as an exception, contain it, and tie the exception to its risk.
+
+> **Notional example.** SPANNER is the fictional maintenance tracker from the [worked examples](worked-example-threat-model.md). The settings are illustrative.
+
+| Layer | From the risk | From the supplier's 05-138 contract |
+|---|---|---|
+| 1. What must be true | R2: a supplier admin is phished; records and backups are encrypted | 2201 Multi-factor authentication |
+| 2. Technically | C07: phishing-resistant MFA for supplier admins (PR.AA-03) | 800-171 Rev 3 3.5.3 (MOD's mapping), or CIS Safeguard 6.5 (the author's) |
+| 3. Exact setting | Cloud admin console: hardware key required for every admin account, all other sign-in methods off, no exclusions | The same setting |
+
+05-138 asks for MFA. It doesn't ask for the phishing-resistant kind, so ordinary push prompts could satisfy the right-hand column and still leave R2 open. The risk is what sets the stricter setting.
+
+"No exclusions" matters too. SPANNER's testers later found [a break-glass admin account on a password alone](worked-example-remediation.md). A drift check of every admin account against that line would have found it first, and for less money.
+
 ## How many controls?
 
 Fewer than you think. For a large programme, a few dozen meaningful, testable, owned controls, each tracing to risks, is far more valuable than four hundred rows from a baseline. Many of those dozens will be inherited, which is good: someone else maintains them.
@@ -122,6 +163,7 @@ The provider's half is assessed in Chapter 5, using their evidence. (A provider'
 | Control set | Each control with its statement, owner, risks addressed, inherited or own, index reference and planned evidence | Build, Chapter 6 testing, CAAT, supplier requirements |
 | Tailoring record | What was removed from or added to the baseline, and why, one line each | Reviews, audits, future changes |
 | Inherited control register | Which controls come from which platform or provider, with evidence owner | Supplier and platform assurance in Chapter 5 |
+| Platform baselines | One per component type, named and versioned, with settings traced to controls and deviations recorded | Build, configuration checks in Chapter 6, drift checks in Chapter 7 |
 | Cloud shared responsibility table | The 14 Cloud Security Principles, each with who holds it, the provider's claim, evidence and your covering controls | Supplier assessment in Chapter 5, testing in Chapter 6 |
 | Security architecture | Diagrams and design showing where controls sit along the data flows and trust boundaries | Design review, ITHC scope, through-life change |
 | Updated risk register | Controls linked to risks, with design residual scores | SRO decisions, Chapter 6 |
@@ -276,6 +318,7 @@ The goat's gateway has three controls of its own: its own network segment (answe
 - Is every tailoring decision recorded, one line each?
 - Where a baseline setting would be wrong for this capability, have you changed it and said why, rather than ticking it and working round it?
 - Can every control be tested, with the evidence named?
+- Does every component type have a named platform baseline, or a recorded exception?
 - Does every control have an owner who'll run it in service?
 - Does every cloud service have a 14-principle shared responsibility table, with no principle unheld?
 - Has the SRO seen what's still outside appetite after design?
