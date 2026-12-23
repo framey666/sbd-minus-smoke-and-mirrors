@@ -727,6 +727,10 @@
 .md-footer-meta {
   font-size: 0.66rem;
 }
+/* "Published <date>, version <commit>", from hooks/published.py. */
+.sbd-published {
+  color: var(--md-footer-fg-color--light);
+}
 
 /* ------------------------------------------------------------------ */
 /* Motion and print                                                    */
