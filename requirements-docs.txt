@@ -1,3 +1,5 @@
 # Only needed to build the website version of the book. Not needed to read it,
 # and not needed to run the lens scripts.
 mkdocs-material==9.5.50
+# UK clock-change dates, for the "Published" line. Only Windows lacks its own.
+tzdata; sys_platform == "win32"

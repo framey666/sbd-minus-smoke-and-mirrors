@@ -26,6 +26,7 @@ import puppeteer from "puppeteer";
 const ROOT = process.cwd();
 const SITE = path.join(ROOT, "site");
 const SITE_URL = "https://framey666.github.io/sbd-minus-smoke-and-mirrors/";
+const REPO_URL = "https://github.com/framey666/sbd-minus-smoke-and-mirrors";
 const OUT_DIR = path.join(SITE, "files");
 const OUT_NAME = "sbd-minus-smoke-and-mirrors.pdf";
 const WORK_DIR = path.join(ROOT, "build", "pdf"); // build/ is git-ignored
@@ -73,8 +74,13 @@ try {
   const page = await browser.newPage();
   await guard(page);
 
-  // 1. Page order, from the site's own menu.
+  // 1. Page order, from the site's own menu, and the "Published ..." line from
+  // its footer (hooks/published.py), so the PDF and the website always agree.
   await page.goto(siteRoot + "index.html", { waitUntil: "load" });
+  const published = await page.$eval(".sbd-published", (e) => ({
+    line: e.querySelector(".sbd-published__line").textContent.trim(),
+    commit: e.dataset.commit,
+  }));
   const navUrls = await page.$$eval("nav.md-nav--primary a.md-nav__link[href]", (as) => as.map((a) => a.href));
   const order = [];
   for (const url of navUrls) {
@@ -143,8 +149,8 @@ try {
   }
 
   // 3. One print page.
-  const built = new Date().toISOString().slice(0, 10);
-  const commit = (process.env.GITHUB_SHA || "").slice(0, 7);
+  // A saved PDF gets old, so its link lists what has changed since this version.
+  const changes = published.commit ? `${REPO_URL}/compare/${published.commit}...main` : `${REPO_URL}/commits/main`;
   const css = pathToFileURL(path.join(ROOT, "tools", "pdf", "print.css")).href;
   const cover = pathToFileURL(path.join(ROOT, "assets", "cover", "cover.svg")).href;
 
@@ -174,7 +180,8 @@ try {
   <div class="notice-small">
     <p>This book is not written, endorsed or approved by the Ministry of Defence, the NCSC or any other part of government. All examples are notional. It is no substitute for your SRO, your contract or your security authorities.</p>
     <p>Text and evidence tests: CC BY 4.0. Code: MIT. Def Stan 05-138 identifiers are Crown copyright and appear only for cross-reference.</p>
-    <p>PDF edition, built ${built}${commit ? ` from commit ${commit}` : ""}. The website is the current version: <a href="${SITE_URL}">${SITE_URL}</a></p>
+    <p>${escapeHtml(published.line)} · <a href="${changes}">What's changed since</a></p>
+    <p>The website is the current version: <a href="${SITE_URL}">${SITE_URL}</a></p>
   </div>
 </section>
 <nav class="contents">

@@ -1,0 +1,16 @@
+{#- The theme's own footer text, plus the "Published ..." line worked out by
+    hooks/published.py. The PDF build reads that line from the home page. -#}
+{%- set published = config.extra.published %}
+<div class="md-copyright">
+  <div class="md-copyright__highlight">
+    {{ config.copyright }}
+  </div>
+  <div class="sbd-published" data-commit="{{ published.commit }}">
+    <span class="sbd-published__line">{{ published.label }} {{ published.when }}{% if published.version %} · version {{ published.version }}{% endif %}</span>
+    · <a href="{{ config.repo_url }}/commits/main" target="_blank" rel="noopener">What's changed</a>
+  </div>
+  Made with
+  <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+    Material for MkDocs
+  </a>
+</div>

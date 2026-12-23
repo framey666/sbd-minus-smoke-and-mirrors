@@ -60,6 +60,8 @@ hooks:
   # Serves the data lists, lens scripts and licences from the site under
   # files/, plus one zip, so they download even where GitHub is blocked.
   - hooks/downloads.py
+  # The "Published <date>, version <commit>" line in the footer and the PDF.
+  - hooks/published.py
   # Book typesetting: a class for each kind of quote box, chapter titles
   # split into label, title and "or..." line, and the line drawings inlined
   # (cover drawing on the home page, an opener on the first page of each
