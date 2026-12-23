@@ -60,6 +60,7 @@ Defence runs on acronyms, and security runs on more of them. Here's every one th
 | NCSC | National Cyber Security Centre, part of GCHQ. Opened 3 October 2016, bringing together CESG, CERT-UK and other bodies | Throughout |
 | NIST | US National Institute of Standards and Technology, publisher of CSF and the SP 800 series | Throughout |
 | OSD | Out-of-service date: when the capability is planned to leave service. Matters a lot in the legacy lane | Chapter 7, Legacy lane |
+| Platform baseline | The agreed secure settings for one type of component, named and versioned. Not the same as a control baseline, which is a starting set of controls | Chapters 4, 7 |
 | Principle | One of the ten cross-government Secure by Design principles from the Cabinet Office, such as *adopt a risk-driven approach*. Not to be confused with a *step* | Introduction, Appendix C |
 | RACI | Responsible, accountable, consulted, informed: who does what for an activity | Appendix C |
 | Residual risk | The risk left after controls, which the SRO accepts or doesn't | Chapter 3 |
