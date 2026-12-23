@@ -48,6 +48,14 @@ Each level is a pass/fail test with evidence a stranger could check. Levels are 
 
 Notice what moves you up. Not better documents. At 2, the control is owned and has been tested. At 3, it has kept working. At 4, someone is watching how well it works and acting on it. That's what maturity actually means, and it maps directly onto the steps: 2 comes out of step 6, 3 and 4 come out of step 7.
 
+> **The author's view.** If it were up to me, the In-Service assessment would be built on NCSC's Cyber Assessment Framework (CAF), not NIST CSF. CSF tells you which outcomes to aim for, but not how to judge whether you've got there. CAF gives every outcome indicators of good practice, so two people looking at the same evidence have more to go on than a feeling. GovAssure already uses it to check government's critical systems, and MOD has mapped its own supplier standard to it.
+>
+> Foundation is different. That early there may be nothing to assess except a business case, so asking about the groundwork is the right idea. What I can't find in the public guidance is the join: how evidence collected for Foundation carries into In-Service, so nobody has to start again.
+>
+> The case against: CAF was written for organisations that run essential services, not for a trebuchet, so MOD would have to write a profile to fit. It still takes expert judgement, too. If a trial showed two teams scoring the same capability just as far apart with CAF as with CSF, I'd change my mind.
+>
+> Meanwhile, CSF is what you'll be asked for, so it's still what this book is indexed by. If you need CAF as well, [Appendix B](appendix-b-lenses.md#caf-v31-by-way-of-05-138) has the links, and [Appendix D](appendix-d-policy-notes.md#caat-guidance) has the sources for this box.
+
 ### Four rules that stop the drift
 
 **1. No evidence, no score above 1.** If you can't produce something a stranger could check, the control scores 1 at most, however confident everyone is. This is the single rule that does the most good. Use the MOD evidence minimum as your test: title, version, date and location. If you can't fill in those four fields, you don't have evidence.
