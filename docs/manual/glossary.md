@@ -64,6 +64,7 @@ Defence runs on acronyms, and security runs on more of them. Here's every one th
 | RACI | Responsible, accountable, consulted, informed: who does what for an activity | Appendix C |
 | Residual risk | The risk left after controls, which the SRO accepts or doesn't | Chapter 3 |
 | RMF | NIST Risk Management Framework (SP 800-37). Its *Prepare* step is where MOD's foundation questions come from | Introduction, Chapter 8 |
+| Run team | Whoever keeps the capability working once the project has gone home: IT support, operations, the service desk, the SOC | Chapters 1, 2, 7 |
 | SAL | Security Aspects Letter: tells a supplier what's sensitive about a contract. It doesn't say how to protect it, so requirements must go with it | Chapter 5 |
 | SAQ | Supplier Assurance Questionnaire: the self-declared, per-contract evidence against Def Stan 05-138 under the Cyber Security Model. Live, with annual review, under ISN 2025/07. May be replaced as DCC matures | Chapter 5, Appendix E |
 | SbD | Secure by Design | Everywhere |

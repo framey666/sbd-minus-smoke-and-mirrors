@@ -113,12 +113,12 @@ The CSF 1.1 column is the nearest equivalent, not an exact match: some 2.0 outco
 
 | ID | Test | Source artefact | Good enough | CSF 2.0 | CSF 1.1 | Def Stan 05-138 |
 |---|---|---|---|---|---|---|
-| T7.01 | Security ownership is handed over to the Capability Owner with a walkthrough | Handover record | New owner can explain the security position unaided | GV.RR-02 | ID.AM-06 | 1102, 4104 |
+| T7.01 | Security ownership is handed over to the Capability Owner with a walkthrough | Handover record | New owner can explain the security position unaided; run team has accepted it by name | GV.RR-02 | ID.AM-06 | 1102, 4104 |
 | T7.02 | Alerts reach a named person, and response time has been tested | Monitoring runbook, exercise record | Named receiver, tested time from alert to human | DE.AE-06<br>RS.MA-02 | DE.AE-05<br>RS.AN-01 | 3104 |
 | T7.03 | An inventory of components, including software versions and firmware, is generated and searchable | Component inventory | Generated from tooling, dated, searchable by component and version | ID.AM-01<br>ID.AM-02 | ID.AM-01<br>ID.AM-02 | 1300, 1301, 2423, (2310), (2322) |
 | T7.04 | Vulnerabilities are triaged against the risk register and patched within the agreed times | Vulnerability and patch records | Time to patch measured against the contract | ID.RA-01<br>PR.PS-02 | ID.RA-01<br>PR.IP-12 | 1200, 1201, 2400, 2402, 2426 |
 | T7.05 | The team can say whether it is exposed to a newly published vulnerability within a day, and has timed it | Zero-day playbook, drill record | Owner, searches, supplier clause, timed drill | ID.RA-08 | RS.AN-05 | 2402 |
-| T7.06 | Every change gets a security impact check, and significant changes go back to step 2 | Change impact records | One line per change, significant ones flagged | ID.RA-07 | PR.IP-03 | 1200, 1201, (2404) |
+| T7.06 | Every change gets a security impact check, and significant changes go back to step 2 | Change impact records | One line per change, significant ones flagged, run team's agreement noted where their work changes | ID.RA-07 | PR.IP-03 | 1200, 1201, (2404) |
 | T7.07 | Reviews ask what has changed and record the decisions, at least quarterly and on defined triggers | Review records | Questions asked, answers and decisions recorded | GV.OV-03<br>ID.IM-03 | ID.RA-05<br>RS.IM-01 | 1205, 1206, 2503, 2505, 3100, 4103, 4105, 4200, (4201) |
 | T7.08 | Evidence age is tracked, and most evidence refreshes automatically | Control set, evidence log | Age per control visible; level 3 and above from the current cycle | GV.OV-03<br>DE.CM-09 | DE.CM-04<br>DE.CM-07 | 1205, 1206, 2415, 3101, 3102, (4201) |
 | T7.09 | The SRO sees a few measures tied to risks, with targets set from the appetite | Measures report | No average scores; gaps traced to risks | GV.OV-03 | - | 1205, 1206, (4201) |

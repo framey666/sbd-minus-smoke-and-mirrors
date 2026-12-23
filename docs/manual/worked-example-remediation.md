@@ -183,6 +183,7 @@ The SRO's decision: go live. No new acceptances. One note in the decision record
 | Doris's owner | IT-08, and a note that SPANNER's live link depends on it |
 | Cyber Security Assessors | All nine findings, with their triage |
 | Sprocket's patching queue | IT-09, with a date |
+| The support team | The open fixes and acceptances, each with an owner, in [the handover record](07-through-life.md#what-the-record-looks-like) |
 
 ## Good enough check
 

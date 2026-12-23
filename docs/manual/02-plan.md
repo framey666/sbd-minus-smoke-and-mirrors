@@ -69,11 +69,13 @@ Alongside the index, name the NCSC guidance the capability will be assessed agai
 
 **Embed security in governance.** Security should appear in the programme's gate criteria, its risk reviews, its engineering backlog and its budget. If the only place security appears is a separate document the engineers have never opened, it isn't embedded. It's attached.
 
-**Cost the through-life bit.** Patching, monitoring, vulnerability management, re-testing, certificate renewals, licence renewals, the DTSL's successor. Para 19h asks for it at handover, but you can only hand over a cost you planned for. Get a line in the budget now, even a rough one.
+**Cost the through-life bit.** Patching, monitoring, vulnerability management, re-testing, certificate renewals, licence renewals, the DTSL's successor, and the run team's hours. Para 19h asks for it at handover, but you can only hand over a cost you planned for. Get a line in the budget now, even a rough one.
 
 **Plan the people.** Who needs what training to play their part, from the SRO to the operators? A short training needs analysis is enough: role, what they need to know, how they'll learn it.
 
 **Plan the handover.** Para 22 says the security approach transfers to the Capability Owner before service. Decide now what that handover looks like, so the last DTSL isn't the only copy of it.
+
+Bring the run team in now as well, while the design can still change. Ask what they'll have to learn, do, rewrite and stop doing, and agree what would make them say "not yet". This applies just as much to an upgrade as to something new. Chapter 7 has [the four questions, the "don't accept it until" list and a filled-in record](07-through-life.md#a-handover-nobody-gets-ambushed-by).
 
 ## What you produce
 
@@ -112,7 +114,7 @@ On many programmes the SMP is the document everyone has and nobody reads. It run
 | Assurance and testing | What, when, who, pass criteria, and the ITHC slot booked or requested | "Penetration testing will be carried out prior to go-live" |
 | Governance | Which gates include security criteria, and what those criteria are | "Security will be considered throughout" |
 | Through-life cost | A budget line with the main items listed, even if rough | Nothing, or "to be confirmed by Capability Owner" |
-| Handover | What transfers, to whom, and when | Silence |
+| Handover | What transfers, to whom, and when; the run team named, consulted and funded for the extra work | Silence, or "the support team will be briefed before go-live" |
 | Review | When the SMP itself gets reviewed, and what triggers an early review | No date |
 
 If the SMP is more than about ten pages for a large programme, ask what each extra page is for. If the answer is "the template had a section for it", delete the section.
@@ -172,6 +174,7 @@ The goat's music gateway has a plan of half a page: who looks after it, which ri
 - Are the risk method and control index written down, with versions?
 - Is the testing planned, and the ITHC slot requested?
 - Is there a through-life cost line in the budget?
+- Has the run team said what the work will take, and is it funded?
 - Has the SRO signed the SMP, and does it fit on a few pages?
 
 If yes, you have a plan that can actually be followed. Next, the bit everyone thinks they've already done: risk.

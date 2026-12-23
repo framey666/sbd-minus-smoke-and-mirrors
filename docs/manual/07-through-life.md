@@ -28,7 +28,7 @@ Through-life security is the servicing, not the MOT. The quarterly review is the
 
 ```mermaid
 flowchart TB
-    subgraph OPS[Operations and SOC]
+    subgraph OPS[Run team, including the SOC]
         A1[Monitor, detect,<br/>respond]
         A2[Patch and manage<br/>vulnerabilities]
     end
@@ -61,6 +61,8 @@ flowchart TB
 
 The test is the one from Chapter 1: could the new owner explain the capability's security position back to you without phoning the delivery team? If not, the handover isn't finished.
 
+That covers the knowledge. The people who'll run it day to day need more than that, and sooner: see [below](#a-handover-nobody-gets-ambushed-by).
+
 **2. Run detect and respond.** The logging, monitoring and alerting designed in Chapter 4 only count if someone watches them. Confirm who receives alerts, how fast they respond, and when that was last exercised. An incident response plan that has never been rehearsed is a document, not a capability.
 
 **3. Manage vulnerabilities.** Keep an accurate list of the components the capability is built from, including software versions and firmware, so you can tell quickly whether a newly published vulnerability affects you. Patch within the times you agreed in the contract (Chapter 5). Triage new vulnerabilities against the risk register, as in Chapter 6: a vulnerability on your most serious attack route matters more than its score suggests. Where you can't patch, contain, and record the decision with a date.
@@ -68,6 +70,8 @@ The test is the one from Chapter 1: could the new owner explain the capability's
 **Rehearse the bad day.** When the next Log4Shell lands, someone will ask "are we exposed?" within the hour. Decide now who owns that question, how quickly suppliers must answer (put a time in the contract; 24 hours is a reasonable start), which stopgaps are pre-approved, and when the SRO hears. Treat "don't know" as "yes" until shown otherwise. Once a year, replay a real past vulnerability as a tabletop and time it.
 
 **4. Check every change.** Principle 10 says make changes securely. Every change gets a security impact check, proportionate to its size. Most take five minutes: does this change the boundary, the data, the suppliers, the attack routes or a control? If no, record that and carry on. If yes, it's a significant change, and it re-enters the seven steps at step 2, as the flow diagram in the introduction shows. A new cloud region, a new supplier, a new interface or a new data type is significant. A font change on the crew display is not.
+
+Then ask one more question: **does this change what the people running it have to know or do?** A change can leave every risk where it was and still land a new console and a pile of out-of-date procedures on the support team. If the answer is yes, they agree the plan before it goes ahead.
 
 **5. Review what changed, not what exists.** Ask the five "what changed?" questions from Chapter 3, plus one that matters more in service: has any risk acceptance reached its expiry date? If every answer is no, the review takes ten minutes, and that's a success, not a failure. There's more [below](#the-quarterly-review-that-isnt-lip-service).
 
@@ -90,6 +94,72 @@ The test is the one from Chapter 1: could the new owner explain the capability's
 **9. Learn and improve.** Para 45 also asks for a culture of learning and visible improvement. Every incident, near miss and test finding should leave the capability slightly better than before. Write down what you changed because of it.
 
 **10. Plan the exit.** CADMID ends with D for disposal, and so does security. When the capability leaves service: MOD data returned or securely destroyed, with certificates from suppliers (Chapter 5); keys and certificates revoked; accounts closed; the risk register closed with a final note; and the lessons passed to whoever builds the replacement.
+
+## A handover nobody gets ambushed by
+
+Most handovers don't fail on handover day. They fail months earlier, when the project is busy with the new thing and nobody asks the people who will run it.
+
+It isn't malice. A project is funded, measured and thanked for delivering a change. The run team is measured on keeping everything else working, so nobody's plan has a line for the two of them to talk. The first the run team hears is a go-live date and an invitation to a training session.
+
+**It happens on upgrades too.** Take a move from Windows 10 to 11, with Defender for Endpoint rolled out alongside. The project sees a new version of something the support team already knows. The support team sees a new security console, new alerts to sort through, new ways to isolate a device, a new way of building machines and a stack of out-of-date procedures, all on top of the day job. Defender for Endpoint is a separate service that covers both versions of Windows, so bringing it in was a choice, and the choice had a running cost. Somebody should have asked who would pay it.
+
+The government's own project guidance agrees. [The Teal Book's chapter on transition into use](https://projectdelivery.gov.uk/teal-book/home/part-f-solution-delivery/chapter-36-transition-into-use/) wants the transition planned from high-level design, and the person who'll manage the live solution involved from planning onwards.
+
+### Ask the run team four questions
+
+Ask at step 2, again at design, and before any change that lands on them. If the system already exists, ask them first: they know things about it that aren't written down anywhere.
+
+| Question | What a useful answer looks like |
+|---|---|
+| What will you have to learn? | Named people, named skills, and training finished before go-live, not booked for after it |
+| What will you have to do, and how often? | Hours a week, including nights and weekends, set against the hours you've actually got |
+| What will you have to rewrite? | The procedures, build guides and call scripts that change, and who has time to change them |
+| What can you stop doing? | The old tool switched off, with a date. If the answer is "nothing", the workload has only gone up |
+
+If the hours don't fit, that's a finding, not a grumble. Fund more people, cut the scope, move the date, or put it in the risk register with an owner. An alert nobody has time to read is a control that doesn't work.
+
+### Two things move, and not on the same day
+
+**Ownership of the security position** goes to the Capability Owner before service (para 22). **The day-to-day running** goes to the run team, and that works best after an overlap: the run team does the job, and the delivery team stays close enough to help. Write down the date each one moves. Between "we've left" and "we didn't know it was ours" is where alerts go unread and certificates expire.
+
+### Don't accept it until...
+
+This list is for the run team. Agree it with the project at step 2, so that "not yet" is a planned answer and not a row.
+
+- You've done the job yourself, on the real system, with the delivery team watching and not driving.
+- Every admin account, key and certificate has a named holder on your side, and you know when each one expires.
+- The delivery team's and testers' own access has an end date.
+- Every open fix and dated risk acceptance has an owner who has agreed to be the owner.
+- Suppliers know who to call, and who can now give them instructions.
+- The hours and the money are in your budget, not in a promise.
+- You know who to phone during the overlap, and the day it ends.
+
+If the date can't move, the Capability Owner can take it with gaps, but each gap gets written down with an owner and a date. If a gap leaves a risk outside appetite, it goes to the SRO.
+
+### What the record looks like
+
+> **Notional example.** SPANNER, Sprocket & Daughters and the support team are fictional. The findings and decisions come from [worked example 4](worked-example-remediation.md).
+
+SPANNER is the maintenance tracker from the worked examples. Sprocket runs the application. A five-person support team in equipment support takes the calls, looks after the tablets and does the MOD side of the security jobs. They already look after nine other systems.
+
+| Item | SPANNER handover record |
+|---|---|
+| Ownership moves | To the Capability Owner, the day before go-live. The in-service DTSL explained R1 to R3 back at the walkthrough, unaided |
+| Running moves | To the support team lead, four weeks after go-live. Until then the delivery team answers within the hour |
+| New work | Six hours a week: the sync-conflict queue, the nightly stock export check, tablet calls. Two more once Sprocket's admin log feed arrives (C10) |
+| Room for it | The old job-tracking spreadsheet stops at go-live, which frees four hours. The other four are funded from the in-service budget |
+| Learned | Two of the team shadowed the ITHC retests. All five have handled a practice sync conflict and a "lost" tablet |
+| Access | Delivery team admin accounts close when the overlap ends. The testers' support account and the access key they added are already gone |
+| Keys and certificates | Break-glass key in Sprocket's safe, two-person log. Three certificates listed with expiry dates, each with a named person on both sides |
+| Open fixes | Offline countersign (IT-01): support team lead, tester retest booked in Q1. Older TLS settings (IT-09): Sprocket, dated |
+| Acceptances | C05, end of Q1: head of fleet maintenance. C08 and C10, three months: commercial lead and in-service DTSL. Nightly export: SRO, at the first quarterly review |
+| Supplier | Sprocket told in writing who can instruct them from which date. Monthly service meeting moved to the support team lead |
+| Accepted with a gap | No out-of-hours cover for tablet calls. Paper job cards until then. Sprocket to propose cover within the first quarter |
+| Accepted by | Capability Owner and support team lead, both by name, both dated |
+
+The team lead said "not yet" once. At the first walkthrough, the extra hours were "to be absorbed", which is project language for "your problem". It took one conversation and a budget line to fix. It would have been harder to fix after go-live, with a queue of sync conflicts and nobody to read them.
+
+The gap got closed too. It's why [the first quarterly review](worked-example-first-review.md) finds a new subcontractor doing out-of-hours support, and it shows why closing a gap is a change that needs checking like any other.
 
 ## The quarterly review that isn't lip service
 
@@ -167,7 +237,7 @@ Notice what isn't there: an average maturity score. Averages hide the weakest li
 
 | Artefact | What it is | Feeds |
 |---|---|---|
-| Handover record | What transferred, to whom, when, and the walkthrough notes | In-service ownership |
+| Handover record | What transferred, to whom, when, the gaps accepted, and the walkthrough notes | In-service ownership |
 | Live risk register | Updated at every review and trigger, with acceptances dated | SRO decisions, CAAT, next ITHC |
 | Change impact records | One line per change, with the significant ones flagged | Step 2 re-entry, audit |
 | Vulnerability and patch records | What was found, what was done, how fast | Measures, risk register |
@@ -179,10 +249,10 @@ Notice what isn't there: an average maturity score. Averages hide the weakest li
 
 | Field | Good enough | Not yet |
 |---|---|---|
-| Handover | Walkthrough held; new owner can explain the position unaided | Document list with Y/N |
+| Handover | Walkthrough held; new owner can explain the position unaided; run team has done the job and accepted it by name | Document list with Y/N |
 | Review | The "what changed?" questions asked and answered, decisions recorded | Date updated, nothing else |
 | Triggers | Defined events that force a review, written in the SMP | Calendar only |
-| Change | Every change checked; significant ones re-enter step 2 | Security consulted "where appropriate" |
+| Change | Every change checked; significant ones re-enter step 2; the run team agrees anything that changes their work | Security consulted "where appropriate" |
 | Evidence | Mostly automated, with age tracked | Last tested at acceptance |
 | Measures | A few, tied to risks, with targets from the appetite | An average score |
 | Disposal | Planned, with data and key handling covered | "Out of scope" |
@@ -237,6 +307,7 @@ The goat's gateway has a quarterly vulnerability scan, an annual certificate ren
 ## Step 7 checkpoint
 
 - Did the handover pass the "explain it back without phoning anyone" test?
+- Has the run team accepted it, with the hours, skills and access to do the job?
 - Does every review ask what changed, and record the answer?
 - Are escalation triggers written into the SMP, so nobody argues about them on the day?
 - Are review triggers defined, beyond the calendar, with a time to review for each, and do they take priority over the next scheduled review?

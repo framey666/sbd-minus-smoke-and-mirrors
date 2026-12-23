@@ -54,12 +54,12 @@ T6.08,6,"The SRO has accepted residual risk, per risk, before MOD data is used o
 T6.09,6,Test findings are shared with the Cyber Security Assessor,Assurance submission,A record of what was shared and when,GV.RM-05,
 T6.10,6,"An incident response plan covers triage, escalation, containment, who must be told and when, and recovery",Incident response plan,"Names and times, not just roles; MOD and supplier contacts included",ID.IM-04;RS.MA-03;RS.MA-04;RS.CO-02;RS.MI-01;RC.RP-02,PR.IP-09;RS.AN-04;RS.CO-02;RS.MI-01;RC.RP-01
 T6.11,6,Each control was verified in the design before it was built,Design review record,"Review date, reviewer and outcome per control, or per design review",ID.IM-01,PR.IP-10
-T7.01,7,Security ownership is handed over to the Capability Owner with a walkthrough,Handover record,New owner can explain the security position unaided,GV.RR-02,ID.AM-06
+T7.01,7,Security ownership is handed over to the Capability Owner with a walkthrough,Handover record,New owner can explain the security position unaided; run team has accepted it by name,GV.RR-02,ID.AM-06
 T7.02,7,"Alerts reach a named person, and response time has been tested",Monitoring runbook; exercise record,"Named receiver, tested time from alert to human",DE.AE-06;RS.MA-02,DE.AE-05;RS.AN-01
 T7.03,7,"An inventory of components, including software versions and firmware, is generated and searchable",Component inventory,"Generated from tooling, dated, searchable by component and version",ID.AM-01;ID.AM-02,ID.AM-01;ID.AM-02
 T7.04,7,Vulnerabilities are triaged against the risk register and patched within the agreed times,Vulnerability and patch records,Time to patch measured against the contract,ID.RA-01;PR.PS-02,ID.RA-01;PR.IP-12
 T7.05,7,"The team can say whether it is exposed to a newly published vulnerability within a day, and has timed it",Zero-day playbook; drill record,"Owner, searches, supplier clause, timed drill",ID.RA-08,RS.AN-05
-T7.06,7,"Every change gets a security impact check, and significant changes go back to step 2",Change impact records,"One line per change, significant ones flagged",ID.RA-07,PR.IP-03
+T7.06,7,"Every change gets a security impact check, and significant changes go back to step 2",Change impact records,"One line per change, significant ones flagged, run team's agreement noted where their work changes",ID.RA-07,PR.IP-03
 T7.07,7,"Reviews ask what has changed and record the decisions, at least quarterly and on defined triggers",Review records,"Questions asked, answers and decisions recorded",GV.OV-03;ID.IM-03,ID.RA-05;RS.IM-01
 T7.08,7,"Evidence age is tracked, and most evidence refreshes automatically",Control set; evidence log,Age per control visible; level 3 and above from the current cycle,GV.OV-03;DE.CM-09,DE.CM-04;DE.CM-07
 T7.09,7,"The SRO sees a few measures tied to risks, with targets set from the appetite",Measures report,No average scores; gaps traced to risks,GV.OV-03,
