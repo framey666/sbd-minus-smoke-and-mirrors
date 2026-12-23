@@ -93,7 +93,7 @@ If the customer insists on their own template for every artefact, fill it from y
 
 The trap is building the map and then letting the sources go stale, so that every artefact is consistently wrong instead of inconsistently wrong. That's an improvement, but not much of one. The sources only stay true if they're kept as part of the work: the component list from the build pipeline, the register at every review, the control evidence from the tests. [Chapter 7](07-through-life.md) covers keeping them fresh.
 
-The second trap is turning the map into a new mega-spreadsheet, with every artefact as a tab. Keep the sources small and separate, each with an owner. One version of the truth doesn't mean one file.
+The second trap is turning the map into a new mega-spreadsheet, with every artefact as a tab. Keep the sources small and separate, each with an owner. One version of the truth doesn't mean one file. [Chapter 4](04-define-controls.md#one-document-or-two) shows how to link the two that get merged most often, the risk register and the control set.
 
 ## Checkpoint
 
