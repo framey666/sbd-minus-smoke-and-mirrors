@@ -17,6 +17,16 @@ Every chapter, worked example and appendix in one file, with the cover, the diag
 
 It's a big file (a few megabytes, about 180 pages), mostly because of the diagrams. Links between chapters jump within the PDF; links to downloads go to this website.
 
+## The whole book for Kindle and other e-readers
+
+<!-- Plain HTML link for the same reason as the PDF: tools/epub/build-epub.py
+     makes the file after MkDocs builds the site. -->
+<a class="md-button md-button--primary" href="../files/sbd-minus-smoke-and-mirrors.epub" download>Download the book (EPUB)</a>
+
+The same words as the website and the PDF, rebuilt with them each time the site is published, and set for a small screen. Wide tables become one entry per row, because a seven-column table on a six-inch screen is a punishment. Wide diagrams are redrawn tall.
+
+To read it on a Kindle, upload the file to Amazon's [Send to Kindle](https://www.amazon.co.uk/sendtokindle) page. Apple Books, Kobo and most other reading apps open it directly. A copy on your e-reader won't update itself, so check the date on its first page now and then, and come back here for a fresh one.
+
 ## The quick way: one zip
 
 [Download everything (zip)](files/sbd-minus-smoke-and-mirrors-files.zip){ .md-button .md-button--primary }
