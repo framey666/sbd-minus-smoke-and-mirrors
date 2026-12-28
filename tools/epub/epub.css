@@ -1,0 +1,34 @@
+/* Kindle edition. No fonts, no fixed text colours, no backgrounds: the reader
+   chooses those, and dark mode has to work. */
+body { margin: 0; padding: 0; }
+p { margin: 0 0 0.7em 0; }
+h1, h2, h3 { text-align: left; line-height: 1.2; page-break-after: avoid; break-after: avoid; }
+h1 { font-size: 1.7em; margin: 0.6em 0 0.8em 0; }
+h2 { font-size: 1.3em; margin: 1.5em 0 0.5em 0; }
+h3 { font-size: 1.1em; margin: 1.2em 0 0.4em 0; }
+.label { display: block; font-size: 0.55em; font-weight: normal; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.3em; }
+.sub { display: block; font-size: 0.65em; font-weight: normal; font-style: italic; margin-top: 0.3em; }
+.banner { font-size: 0.75em; font-style: italic; border-bottom: 1px solid #888888; padding-bottom: 0.3em; }
+blockquote { margin: 1em 0; padding: 0 0 0 0.8em; border-left: 3px solid #888888; }
+ul, ol { margin: 0 0 0.8em 0; padding-left: 1.4em; }
+li { margin-bottom: 0.3em; }
+table { width: 100%; border-collapse: collapse; margin: 0.8em 0 1.2em 0; font-size: 0.8em; }
+th, td { border: 1px solid #888888; padding: 0.35em; text-align: left; vertical-align: top; }
+th { font-weight: bold; }
+/* A wide table's row, set as an entry instead. */
+.entries { margin: 0.8em 0 1.2em 0; border-bottom: 1px solid #888888; }
+.entry { border-top: 1px solid #888888; padding: 0.5em 0 0.3em 0; }
+.entry p { margin: 0 0 0.25em 0; text-align: left; }
+.entry .field { margin-left: 1em; font-size: 0.9em; }
+.entry .name { font-weight: bold; page-break-after: avoid; break-after: avoid; }
+.fieldname { font-style: italic; }
+.picture { margin: 1em 0; text-align: center; page-break-inside: avoid; break-inside: avoid; }
+.caption { font-size: 0.8em; font-style: italic; text-align: center; }
+pre { font-family: monospace; font-size: 0.7em; white-space: pre-wrap; overflow-wrap: break-word; word-wrap: break-word; text-align: left; margin: 0.8em 0; }
+code, a, td { overflow-wrap: break-word; word-wrap: break-word; }
+code { font-family: monospace; font-size: 0.9em; }
+.part { text-align: center; margin-top: 15%; }
+.part h1 { text-align: center; }
+.contents ol { list-style-type: none; padding-left: 0; }
+.contents ol ol { padding-left: 1.2em; }
+.contents li { margin: 0.4em 0; }
