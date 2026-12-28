@@ -47,7 +47,7 @@ They aren't ten separate chores. Two of them, *create responsibility* and *adopt
 
 *Tap or click the picture to open it full size. Unofficial redraw, not MOD or NCSC endorsed.*
 
-The seven MOD steps are the "when, and in what order" layer. They walk a capability from first idea to living in service:
+The seven MOD steps are the "when, and in what order" layer. They walk a capability from first idea to living in service. (Officially these are MOD's seven *principles*. Calling them steps is a deliberate choice, and [I explain it below](#why-i-say-steps-when-mod-says-principles).)
 
 ```mermaid
 flowchart LR
@@ -70,6 +70,25 @@ Here's the same thing with the furniture in, showing what typically happens in e
 If you want to see which principle does its work in which step, [Appendix C](appendix-c-crosswalk.md) puts the two layers side by side.
 
 MOD mandates SbD in JSP 440 Leaflet 5C, and told industry what it expects in Industry Security Notice (ISN) 2023/09, *Secure by Design Requirements*. The ISN is public, short and, honestly, not bad. This book helps with the bits the policy points at but doesn't walk through: how to do a threat assessment, what a risk register should say, and how to measure whether any of it is working.
+
+### Why I say "steps" when MOD says "principles"
+
+If you work in MOD, you know these as the seven Secure by Design principles. That's their official name, it's what the ISN calls them, and it's what most of your colleagues will keep saying. So when this book says "step 3", it may look like I've got it wrong.
+
+I haven't. It's a conscious choice, and I've stuck to it all the way through. If it looks odd at first, bear with me.
+
+The main reason is that I think they fit better as lifecycle stages. Read them in order: understand the context, plan the activities, manage the risk, define the controls, deal with the supply chain, assure and test, then look after it through life. That's a capability's life story, from first idea to disposal. A principle is something you believe in. These are things you do, and the ISN gives each one a list of what named roles must do.
+
+The other reason is that the Cabinet Office has its own ten Secure by Design principles, for the whole of government. Two sets with the same name and different numbers is asking for trouble. Principle 5 is *build in detect and respond security* on one list and *engage and manage the supply chain* on the other.
+
+So in this book:
+
+| When I say | I mean | Official name |
+|---|---|---|
+| Principle 1 to 10 | The Cabinet Office's ten: what good looks like | Cabinet Office principles 1 to 10 |
+| Step 1 to 7 | MOD's seven: what to do, and roughly when | MOD principles 1 to 7 |
+
+"Step" doesn't mean you do it once and tick it off. Risk management never stops, and steps overlap and loop back, as the pictures above show. And when you're writing to MOD, or filling in something of theirs, use the official word: my step 4 is MOD's Principle 4. The numbers match, so nothing gets lost.
 
 ### Myth number one: "Are we SbD compliant?"
 
@@ -108,6 +127,22 @@ Running through all of this is a simple rule. Every control should trace back to
 People love arguing about control frameworks. NIST CSF or CAF? 800-53 or 05-138? It feels like the big decision. It isn't. What makes or breaks assurance is the lifecycle: knowing your context, owning your risks, tracing every control to a reason, testing what matters, and keeping it true in service. Do that well and almost any sensible framework will be satisfied. Do it badly and the best framework in the world just gives you a tidier list of things you haven't done.
 
 So this book doesn't ask you to pick a winner. It keeps its own short set of evidence tests, hung on the seven MOD steps, in [Appendix A](appendix-a-evidence-tests.md). Each test is indexed to NIST CSF 2.0, because CSF is what MOD's own tracker, CAAT, is built on. CSF 1.1 and Def Stan 05-138 sit alongside as mapped columns, so a supplier and a delivery team are looking at the same evidence from different angles.
+
+### Why CSF 2.0, when CAAT looks like 1.1?
+
+If you've scored a CAAT assessment, you may notice that this book's CSF numbers don't match yours. As I write this in December 2026, CAAT's in-service questions still appear to be based on CSF 1.1. MOD's public guidance says "NIST CSF" without giving a version, and I've seen nothing to say when it might move to 2.0.
+
+So using 2.0 was my call, not MOD's. You could call it arbitrary. I went with ordinary industry good practice: start on the current version, which NIST published in February 2024, not the one it replaced. I expect CAAT to catch up eventually. That's a hunch, not inside knowledge.
+
+You don't lose anything by it. NIST says [the meaning of everything in 1.1 is still there in 2.0](https://www.nist.gov/cyberframework/faqs). The biggest visible change is a new Govern function, covering things like who owns the risk and how much of it they'll accept. Those are the questions SbD asks first anyway.
+
+If you're filling in CAAT today:
+
+- **Use the IDs CAAT gives you.** Don't renumber your assessment to match this book.
+- **Find the matching tests by 1.1 ID.** They're in [tests-by-csf-1.1.csv](../files/lens-output/tests-by-csf-1.1.csv), and [Appendix A](appendix-a-evidence-tests.md) shows both versions side by side. The book writes 1.1 IDs with two digits, so CSF's DE.AE-2 is DE.AE-02 here.
+- **Expect a few gaps.** Some tests have no 1.1 equivalent, mostly on governance. Keep that evidence anyway. You need it to run the risk, whether or not CAAT has a box for it.
+
+If CAAT does move, the numbers on your evidence change. The evidence doesn't.
 
 ## The house rules
 

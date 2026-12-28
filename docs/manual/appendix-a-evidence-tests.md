@@ -14,7 +14,7 @@ There are 67 tests. That's deliberate. A test set you can read in one sitting ge
 - **Scoring CAAT:** find the CSF outcome you're scoring, find the tests indexed to it, and apply the Chapter 8 rubric. A test you can't evidence scores 1 at most.
 - **Suppliers:** the 05-138 column shows which of your controls cover the same ground. Point your customer at that evidence rather than writing it again.
 
-MOD's public guidance says the in-service CAAT question set has 108 questions based on CSF. CSF 1.1 has exactly 108 outcomes, so the 1.1 column very likely lines up with today's CAAT questions. That's an inference from the numbers, not something MOD has said, so check it against your own CAAT record.
+MOD's public guidance says the in-service CAAT question set has 108 questions based on CSF. CSF 1.1 has exactly 108 outcomes, so the 1.1 column very likely lines up with today's CAAT questions. That's an inference from the numbers, not something MOD has said, so check it against your own CAAT record. [The Introduction explains](00-introduction.md#why-csf-20-when-caat-looks-like-11) why the book uses 2.0 anyway.
 
 ## How it's built
 

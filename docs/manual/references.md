@@ -46,6 +46,8 @@ ISO/IEC standards are referred to by clause or control ID only. Their text is co
 | NCSC, *CHECK* penetration testing scheme, ncsc.gov.uk | ITHC providers, Chapter 6 |
 | NCSC, *Cyber Essentials*, ncsc.gov.uk (delivered by IASME) | The supplier baseline, Chapter 5 |
 | NCSC, *Risk management: component-driven risk management methods*, ncsc.gov.uk | IS1 and IS2 formally deprecated, Introduction |
+| NCSC, [*Risk management: threat modelling*](https://www.ncsc.gov.uk/collection/risk-management/threat-modelling), 23 June 2023, ncsc.gov.uk | What a system model should show, Chapter 1 |
+| CESG, *HMG IA Standard No. 1: Technical Risk Assessment*, Issue 3.51, October 2009, first published on cesg.gov.uk and now only in web archives | The accreditation, reliance and analysis scopes, Chapter 1. Deprecated: history, not guidance |
 | GCHQ, *New National Cyber Security Centre becomes operational*, 4 October 2016 | When CESG became part of NCSC, Introduction |
 | NCSC, [*The problems with forcing regular password expiry*](https://www.ncsc.gov.uk/blog-post/problems-forcing-regular-password-expiry), 5 October 2016, ncsc.gov.uk | Official advice that changed, Introduction |
 | NCSC, [*Impact of AI on cyber threat from now to 2027*](https://www.ncsc.gov.uk/report/impact-ai-cyber-threat-now-2027), 7 May 2025, ncsc.gov.uk | The shrinking time between disclosure and exploitation, Introduction and Chapter 7 |
@@ -56,7 +58,7 @@ ISO/IEC standards are referred to by clause or control ID only. Their text is co
 | Source | What the book uses it for |
 |---|---|
 | NIST, *The NIST Cybersecurity Framework (CSF) 2.0*, CSWP 29, February 2024 | The book's control index |
-| NIST, *Framework for Improving Critical Infrastructure Cybersecurity*, version 1.1, April 2018 | The CSF 1.1 column, and today's CAAT question set |
+| NIST, *Framework for Improving Critical Infrastructure Cybersecurity*, version 1.1, April 2018 | The CSF 1.1 column, and what today's CAAT question set appears to be based on |
 | NIST, *SP 800-37 Rev 2, Risk Management Framework for Information Systems and Organizations*, December 2018 | The *Prepare* step, inherited controls, entering the RMF at any step |
 | NIST, *SP 800-30 Rev 1, Guide for Conducting Risk Assessments*, September 2012 | Risk assessment method, Chapter 2 |
 | NIST, *SP 800-53 Rev 5, Security and Privacy Controls*, September 2020 | A catalogue to shop from, not a list to complete, Chapter 4 |
