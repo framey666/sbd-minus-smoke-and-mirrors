@@ -35,20 +35,24 @@ Everything below follows from spotting that early.
 flowchart LR
     subgraph OUT[Outside: commodity providers]
         STR[Streaming<br/>service]
-        SAT[Satellite<br/>terminal]
+        SAT[Satellite<br/>provider]
     end
     subgraph HUT[Paddock hut: the boundary]
+        TERM[Satellite<br/>terminal]
         GW[Gateway<br/>mini-PC]
-        SPK[Speaker and<br/>touchscreen]
+        TS[Touchscreen]
+        SPK[Speaker]
     end
     NET[(Regimental<br/>network)]
-    STR -- "music, over satellite" --> SAT
-    SAT --> GW
+    STR --> SAT
+    SAT -- "music" --> TERM
+    TERM --> GW
+    TS --> GW
     GW --> SPK
     NET -. "management only:<br/>the one risk worth having" .-> GW
 ```
 
-Four boxes, and one dotted line that matters more than the rest put together. If you only draw one diagram for a small system, draw this one: what's inside, what's outside, and every connection that crosses the line.
+Four boxes inside the line, and one dotted line that matters more than the rest put together. If you only draw one diagram for a small system, draw this one: what's inside, what's outside, and every connection that crosses the line. [Chapter 1](01-context.md#what-a-boundary-looks-like) shows how to draw it, arrow by arrow.
 
 **Risk appetite.** "The goat must not be exposed to anything other than brass band music. The gateway must not create any new way into the regimental network." The first sentence is a joke. The second is the actual appetite, and it's the most useful sentence on this page, because it turns a vague worry into a testable requirement.
 
