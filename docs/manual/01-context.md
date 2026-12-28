@@ -62,7 +62,7 @@ It isn't a queue either. You don't need a finished boundary diagram to start tal
 
 **Write down the purpose.** One paragraph. What does the capability do, for whom, and what happens to the mission if it stops, lies or leaks? If you can't say this in plain English, stop here. Nothing else will make sense.
 
-**Draw the boundary.** What's in, what's out, and what crosses the line. A single diagram showing users, components, external services, data flows and who operates each piece. It doesn't need to be pretty. It needs to be right, and it needs a date on it.
+**Draw the boundary.** What's in, what's out, and what crosses the line. A single diagram showing users, components, external services, data flows and who operates each piece. It doesn't need to be pretty. It needs to be right, and it needs a date on it. There's [one drawn out below](#what-a-boundary-looks-like).
 
 Mark any cloud service inside the boundary, with its service model (infrastructure, platform or software as a service) and who provides it. Each one brings NCSC's Cloud Security Principles into play, and the service model decides which half of them is yours. Chapter 4 shows how to split them.
 
@@ -77,6 +77,56 @@ The name most often missing is whoever will run it once the project has gone hom
 **Do the initial risk assessment.** High-level, a page or two. The handful of things that would really hurt, who might cause them, and a first guess at how likely they are. It will be wrong in places. That's allowed. Step 3 is where it grows up.
 
 **Register and start tracking.** Register with CyDR and open the capability's CAAT record, so that it exists centrally from day one rather than appearing, fully formed and slightly suspicious, just before go-live.
+
+### What a boundary looks like
+
+> **Notional example.** The regimental mascot's music gateway is fictional, as is the goat.
+
+"Draw the boundary" is easy to say and oddly hard to start. So here's a small one: a gateway in a paddock hut that streams brass band music, over satellite, to a goat.
+
+```mermaid
+flowchart TB
+    GM[Goat major]
+    subgraph RELY[Not ours, but we rely on it]
+        STR[Streaming<br/>service]
+        SAT[Satellite<br/>provider]
+        NET[Regimental network:<br/>management server]
+    end
+    subgraph OWN[Ours: paddock hut]
+        TERM[Satellite<br/>terminal]
+        GW[Gateway<br/>mini-PC]
+        TS[Touchscreen]
+        SPK[Speaker]
+    end
+    GOAT[The goat]
+    STR <--> SAT
+    SAT <-- "F1 login out,<br/>music in" --> TERM
+    TERM <--> GW
+    TS --> GW
+    GW --> SPK
+    GM -- "F2 picks<br/>the playlist" --> TS
+    SPK -- "F3 brass band" --> GOAT
+    NET -. "F4 management" .-> GW
+```
+
+*Version 2, 3 March. Drawn by the DTSL, checked with IT support and the installer.*
+
+It took three moves:
+
+1. **Box what you answer for.** If it breaks or gets broken into, is it your problem to fix? Then it's inside.
+2. **Box what you rely on but don't run.** You can't fix these, so you need to know who does, and what they can show you.
+3. **Number every arrow that crosses a line.** Arrows inside a box can wait. For each crossing, write down who is at the other end and the question it raises.
+
+| Crossing | Who's at the other end | The question it raises |
+|---|---|---|
+| F1 Login out, music in | Streaming service (software as a service) and satellite provider, both on standard terms | What else could arrive down this link? |
+| F2 Playlist choice | The goat major | Who else can reach the touchscreen? |
+| F3 Sound | The goat, who has no account | None. Write "none" and move on |
+| F4 Management | The regimental network team | Can anything travel back the other way? |
+
+Now look at F1 and F4 together. One is a private internet connection, the other is the regimental network, and the gateway touches both. That's a side door round the regiment's front door, and it's the only serious risk in the system. Version 1 of the diagram didn't show F4, because the installer had only mentioned the hut's network socket in passing. Everything on it was correct. The arrow that wasn't on it was the one that mattered.
+
+**If you grew up on IS1**, you'll recognise the two boxes. It asked for an accreditation scope (what the project is responsible for delivering), a reliance scope (what it depends on but doesn't supply) and an analysis scope (everything the risk assessment covers). The standard has been retired, but the question behind it is still a good one, so I've kept it. I've left behind its modelling technique, which was optional and had a notation of its own. A plain data flow diagram does the job, matches what NCSC's threat modelling guidance asks for today, and goes straight into the threat model at step 3 without being redrawn.
 
 ## What you produce
 
@@ -182,7 +232,7 @@ The colonel, who is double-hatted and busy, has read it, agreed the appetite, an
 
 > **Notional example.** The regimental mascot's music gateway is fictional, as is the goat.
 
-The small case study shows how far step 1 scales down. The satellite gateway that streams brass band music to the regimental mascot has a context statement of six lines, a boundary diagram with four boxes, and a risk appetite of "the goat must not be exposed to anything other than brass band music". Its only interesting risk is that the gateway sits on a network with other things on it. That's the whole of step 1, done in an afternoon, and it's still worth doing, because the network is the bit that matters.
+The small case study shows how far step 1 scales down. The satellite gateway that streams brass band music to the regimental mascot has a context statement of six lines, [a boundary diagram](#what-a-boundary-looks-like) with four boxes inside the line, and a risk appetite of "the goat must not be exposed to anything other than brass band music". Its only interesting risk is that the gateway sits on a network with other things on it. That's the whole of step 1, done in an afternoon, and it's still worth doing, because the network is the bit that matters. [Worked example 3](worked-example-small-system.md) takes it through all seven steps.
 
 ### The drone, briefly
 

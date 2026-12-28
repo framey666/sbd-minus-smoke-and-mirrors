@@ -47,7 +47,7 @@ Defence runs on acronyms, and security runs on more of them. Here's every one th
 | HSM | Hardware security module: a tamper-resistant box for keeping keys safe | Chapters 4, 8 |
 | IASME | The organisation that runs Cyber Essentials and DCC certification | Chapter 5, Appendix E |
 | Inherited control | A control provided by someone else (the enterprise, a cloud provider, a supplier) that your capability relies on. You still need their evidence | Chapter 4 |
-| IS1 and IS2 | HMG IA Standards No. 1 and No. 2: the old CESG risk assessment and risk treatment standards behind accreditation. Formally deprecated | Introduction |
+| IS1 and IS2 | HMG IA Standards No. 1 and No. 2: the old CESG risk assessment and risk treatment standards behind accreditation. Formally deprecated | Introduction, Chapter 1 |
 | ISMS | Information security management system, as in ISO/IEC 27001 | Chapter 4 |
 | ISN 2023/09 | MOD's Industry Security Notice *Secure by Design Requirements*, July 2023: the public, paragraph-numbered source this book quotes | Every step chapter |
 | ITHC | IT Health Check: vulnerability assessment, configuration review and penetration testing, usually by a CHECK provider | Chapters 6, 7 |
