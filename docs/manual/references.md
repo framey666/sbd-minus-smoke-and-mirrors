@@ -56,7 +56,7 @@ ISO/IEC standards are referred to by clause or control ID only. Their text is co
 | Source | What the book uses it for |
 |---|---|
 | NIST, *The NIST Cybersecurity Framework (CSF) 2.0*, CSWP 29, February 2024 | The book's control index |
-| NIST, *Framework for Improving Critical Infrastructure Cybersecurity*, version 1.1, April 2018 | The CSF 1.1 column, and today's CAAT question set |
+| NIST, *Framework for Improving Critical Infrastructure Cybersecurity*, version 1.1, April 2018 | The CSF 1.1 column, and what today's CAAT question set appears to be based on |
 | NIST, *SP 800-37 Rev 2, Risk Management Framework for Information Systems and Organizations*, December 2018 | The *Prepare* step, inherited controls, entering the RMF at any step |
 | NIST, *SP 800-30 Rev 1, Guide for Conducting Risk Assessments*, September 2012 | Risk assessment method, Chapter 2 |
 | NIST, *SP 800-53 Rev 5, Security and Privacy Controls*, September 2020 | A catalogue to shop from, not a list to complete, Chapter 4 |

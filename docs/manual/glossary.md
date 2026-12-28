@@ -27,7 +27,7 @@ Defence runs on acronyms, and security runs on more of them. Here's every one th
 | COTS | Commercial off-the-shelf: a product you buy rather than build | Appendix C |
 | CRP | Cyber Risk Profile: the Def Stan 05-138 level (0 to 3) a contract requires, set by MOD's risk assessment for that contract | Chapter 5, Appendix E |
 | CSA | Cyber Security Assessor: the CyDR role that independently assesses delivery teams' adherence to Secure by Design, receives test findings for pan-Defence analysis, and replaced the old CyDR and TLB accreditor roles (ISN 2023/09) | Chapter 6 |
-| CSF | NIST Cybersecurity Framework. This book indexes to CSF 2.0, with 1.1 alongside | Introduction, Appendices |
+| CSF | NIST Cybersecurity Framework. This book indexes to CSF 2.0, with 1.1 alongside. [The Introduction explains why](00-introduction.md#why-csf-20-when-caat-looks-like-11) | Introduction, Appendices |
 | CSM | Cyber Security Model: MOD's process for setting a contract's Cyber Risk Profile and assuring suppliers against it. Version 4 reinstated by ISN 2025/07 from 3 December 2025 | Chapter 5, Appendix E |
 | CSPs | NCSC's 14 Cloud Security Principles, used in this book as a shared responsibility checklist | Chapters 1, 2, 4, 5 |
 | CyDR | Directorate of Cyber Defence and Risk, in Defence Digital. Where capabilities are registered, and the contact for the Cyber Security Model. Name as given in ISN 2025/07; some older GOV.UK pages say "Cyber Defence and Resilience" | Chapter 1, Chapter 5 |

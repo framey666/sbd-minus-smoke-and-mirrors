@@ -109,7 +109,8 @@ def build(tests, full, partial, unknown):
     add("MOD's public guidance says the in-service CAAT question set has 108 questions based "
         "on CSF. CSF 1.1 has exactly 108 outcomes, so the 1.1 column very likely lines up "
         "with today's CAAT questions. That's an inference from the numbers, not something "
-        "MOD has said, so check it against your own CAAT record.")
+        "MOD has said, so check it against your own CAAT record. [The Introduction explains]"
+        "(00-introduction.md#why-csf-20-when-caat-looks-like-11) why the book uses 2.0 anyway.")
     add("")
     add("## How it's built")
     add("")
