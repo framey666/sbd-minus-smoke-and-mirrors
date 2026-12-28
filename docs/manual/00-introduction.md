@@ -47,7 +47,7 @@ They aren't ten separate chores. Two of them, *create responsibility* and *adopt
 
 *Tap or click the picture to open it full size. Unofficial redraw, not MOD or NCSC endorsed.*
 
-The seven MOD steps are the "when, and in what order" layer. They walk a capability from first idea to living in service:
+The seven MOD steps are the "when, and in what order" layer. They walk a capability from first idea to living in service. (MOD calls these principles too. I call them steps, and [there's a reason](#why-i-say-steps-when-mod-says-principles).)
 
 ```mermaid
 flowchart LR
@@ -70,6 +70,23 @@ Here's the same thing with the furniture in, showing what typically happens in e
 If you want to see which principle does its work in which step, [Appendix C](appendix-c-crosswalk.md) puts the two layers side by side.
 
 MOD mandates SbD in JSP 440 Leaflet 5C, and told industry what it expects in Industry Security Notice (ISN) 2023/09, *Secure by Design Requirements*. The ISN is public, short and, honestly, not bad. This book helps with the bits the policy points at but doesn't walk through: how to do a threat assessment, what a risk register should say, and how to measure whether any of it is working.
+
+### Why I say "steps" when MOD says "principles"
+
+If you open the ISN, you'll find MOD's seven listed as Principle 1 to Principle 7. This book calls them steps, all the way through. That's my choice, not MOD's, and there are two reasons for it.
+
+The first is that the Cabinet Office has its own ten Secure by Design principles, for the whole of government. Two sets with the same name and different numbers is how you end up in a meeting where "principle 3" means *adopt a risk-driven approach* to one person and *implement continuous risk management* to another. Those two happen to be close. Try it with principle 5, which is *build in detect and respond security* on one list and *engage and manage the supply chain* on the other.
+
+The second is that MOD's seven read like things you do. Understand the context, plan the activities, define the controls, assure and test. The ISN gives each one a list of things that named roles must do. That's a step, whatever the heading says.
+
+So in this book:
+
+| When I say | I mean | What its owners call it |
+|---|---|---|
+| Principle 1 to 10 | The Cabinet Office's ten: what good looks like | Principle |
+| Step 1 to 7 | MOD's seven: what to do, and roughly when | Principle |
+
+"Step" doesn't mean you do it once and tick it off. Risk management never stops, and steps overlap and loop back, as the pictures above show. And when you're writing to MOD, or filling in something of theirs, use their word: my step 4 is their Principle 4. The numbers match, so nothing gets lost.
 
 ### Myth number one: "Are we SbD compliant?"
 
