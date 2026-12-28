@@ -75,7 +75,7 @@ Defence runs on acronyms, and security runs on more of them. Here's every one th
 | SPANNER | The notional equipment maintenance tracker in the worked examples. Entirely made up | Worked examples |
 | SRO | Senior Responsible Owner: accountable for the capability, including its cyber risk. Usually double-hatted | Throughout |
 | Statement of assurance | The SRO's endorsement of a CAAT report. Only endorsed reports go to major milestones | Chapter 8 |
-| Step | One of MOD's seven Secure by Design stages, 1 Context to 7 Through-life. The ISN calls them principles; this book says *steps* to avoid confusion with the Cabinet Office's ten principles | Introduction |
+| Step | One of MOD's seven Secure by Design stages, 1 Context to 7 Through-life. Officially they're MOD's seven principles; this book deliberately says *steps*, because they work better as lifecycle stages and to avoid confusion with the Cabinet Office's ten. [The Introduction explains](00-introduction.md#why-i-say-steps-when-mod-says-principles). The numbers match | Introduction |
 | STRIDE | Spoofing, tampering, repudiation, information disclosure, denial of service, elevation of privilege: a prompt list for finding threats along data flows | Chapter 3, worked example 1 |
 | Threat model | A picture of how an attacker would go after the things that matter, and where | Chapter 3 |
 | TLB | Top Level Budget: a major MOD budget area, such as a front-line command | Chapter 3 |
