@@ -31,7 +31,7 @@ Some mail guards and web proxies take a dim view of zips with scripts inside. If
 |---|---|---|
 | [evidence-tests.csv](files/evidence-tests.csv) | The evidence tests. The master copy, the single version of the truth. | [Appendix A](manual/appendix-a-evidence-tests.md) |
 | [tests-by-csf-2.0.csv](files/lens-output/tests-by-csf-2.0.csv) | Every CSF 2.0 outcome and the tests that evidence it | [Appendix B, Lens 1](manual/appendix-b-lenses.md) |
-| [tests-by-csf-1.1.csv](files/lens-output/tests-by-csf-1.1.csv) | The same for CSF 1.1, for anyone still on the older CAAT question set | [Appendix B, Lens 1](manual/appendix-b-lenses.md) |
+| [tests-by-csf-1.1.csv](files/lens-output/tests-by-csf-1.1.csv) | The same for CSF 1.1, for scoring CAAT, whose questions still appear to be based on 1.1 | [Appendix B, Lens 1](manual/appendix-b-lenses.md) |
 | [tests-by-caf-3.1.csv](files/lens-output/tests-by-caf-3.1.csv) | CAF v3.1 IDs and the tests to start from, worked out through 05-138. IDs only | [Appendix B, Lens 1](manual/appendix-b-lenses.md) |
 | [05-138-controls-and-tests.csv](files/lens-output/05-138-controls-and-tests.csv) | Each Def Stan 05-138 control, its levels, and the tests that line up with it | [Appendix B, Lens 2](manual/appendix-b-lenses.md) |
 | [csf-2.0-outcomes-without-a-test.csv](files/lens-output/csf-2.0-outcomes-without-a-test.csv) | CSF 2.0 outcomes with no test, for you to decide whether that's a gap | [Appendix B, Lens 3](manual/appendix-b-lenses.md) |

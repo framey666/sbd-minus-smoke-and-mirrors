@@ -61,7 +61,7 @@ flowchart TB
 
 **Choose the risk method.** Pick one way of assessing risk and stick to it for the life of the capability. For most programmes a simple, well-defined likelihood and impact scale, tied to the risk appetite from step 1, is plenty. Chapter 3 shows one. If a capability is complex or high-threat, you may need something more structured, such as the approach in NIST SP 800-30 Rev 1. Fancier isn't better. Consistent is better.
 
-**Choose the control index.** Para 21a asks for a control framework "such as NIST". This book uses NIST CSF, because CAAT does, with Def Stan 05-138 alongside for suppliers. The choice matters less than making it once. Write down which framework you're using, which version, and why. That one sentence will save an argument at every review.
+**Choose the control index.** Para 21a asks for a control framework "such as NIST". This book uses NIST CSF, because CAAT does ([though probably not the same version](00-introduction.md#why-csf-20-when-caat-looks-like-11)), with Def Stan 05-138 alongside for suppliers. The choice matters less than making it once. Write down which framework you're using, which version, and why. That one sentence will save an argument at every review.
 
 Alongside the index, name the NCSC guidance the capability will be assessed against. For most programmes that means NCSC's secure design guidance, and the 14 Cloud Security Principles for any cloud service in the boundary. Naming them in the plan means nobody discovers at the acceptance gate that a cloud service was never assessed.
 

@@ -128,6 +128,22 @@ People love arguing about control frameworks. NIST CSF or CAF? 800-53 or 05-138?
 
 So this book doesn't ask you to pick a winner. It keeps its own short set of evidence tests, hung on the seven MOD steps, in [Appendix A](appendix-a-evidence-tests.md). Each test is indexed to NIST CSF 2.0, because CSF is what MOD's own tracker, CAAT, is built on. CSF 1.1 and Def Stan 05-138 sit alongside as mapped columns, so a supplier and a delivery team are looking at the same evidence from different angles.
 
+### Why CSF 2.0, when CAAT looks like 1.1?
+
+If you've scored a CAAT assessment, you may notice that this book's CSF numbers don't match yours. As I write this in December 2026, CAAT's in-service questions still appear to be based on CSF 1.1. MOD's public guidance says "NIST CSF" without giving a version, and I've seen nothing to say when it might move to 2.0.
+
+So using 2.0 was my call, not MOD's. You could call it arbitrary. I went with ordinary industry good practice: start on the current version, which NIST published in February 2024, not the one it replaced. I expect CAAT to catch up eventually. That's a hunch, not inside knowledge.
+
+You don't lose anything by it. NIST says [the meaning of everything in 1.1 is still there in 2.0](https://www.nist.gov/cyberframework/faqs). The biggest visible change is a new Govern function, covering things like who owns the risk and how much of it they'll accept. Those are the questions SbD asks first anyway.
+
+If you're filling in CAAT today:
+
+- **Use the IDs CAAT gives you.** Don't renumber your assessment to match this book.
+- **Find the matching tests by 1.1 ID.** They're in [tests-by-csf-1.1.csv](../files/lens-output/tests-by-csf-1.1.csv), and [Appendix A](appendix-a-evidence-tests.md) shows both versions side by side. The book writes 1.1 IDs with two digits, so CSF's DE.AE-2 is DE.AE-02 here.
+- **Expect a few gaps.** Some tests have no 1.1 equivalent, mostly on governance. Keep that evidence anyway. You need it to run the risk, whether or not CAAT has a box for it.
+
+If CAAT does move, the numbers on your evidence change. The evidence doesn't.
+
 ## The house rules
 
 These are the author's own principles. They'll come up a lot.

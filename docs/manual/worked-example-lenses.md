@@ -210,7 +210,7 @@ Mind the version. MOD mapped CAF v3.1, and NCSC has since moved to v4.0, where s
 
 **NIST SP 800-53 isn't in**, so this page doesn't pretend otherwise. A made-up mapping is worse than none, because someone will eventually rely on it.
 
-Adding another framework is one more column in the data, not another spreadsheet. The lens doesn't care which framework a column belongs to. If you're on an older CAAT question set keyed to CSF 1.1, the book's tests already carry CSF 1.1 IDs: Lens 1 in [Appendix B](appendix-b-lenses.md) gives you that view.
+Adding another framework is one more column in the data, not another spreadsheet. The lens doesn't care which framework a column belongs to. CAAT's questions still appear to be keyed to CSF 1.1, so the book's tests already carry CSF 1.1 IDs: Lens 1 in [Appendix B](appendix-b-lenses.md) gives you that view.
 
 ## Round again next quarter
 
