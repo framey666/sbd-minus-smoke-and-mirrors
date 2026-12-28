@@ -11,8 +11,18 @@ const jobs = JSON.parse(await readFile(jobFile, "utf8"));
 const mermaidConfig = { theme: "neutral", securityLevel: "strict", htmlLabels: false, flowchart: { htmlLabels: false, wrappingWidth: 280 } };
 const browser = await puppeteer.launch({ headless: true, args: ["--no-sandbox", "--disable-setuid-sandbox"] });
 const sizes = {};
+const blocked = [];
 try {
   const page = await browser.newPage();
+  // Local files only, the same rule as the PDF build.
+  await page.setRequestInterception(true);
+  page.on("request", (req) => {
+    if (/^(file|data|about):/.test(req.url())) req.continue();
+    else {
+      blocked.push(req.url());
+      req.abort();
+    }
+  });
   for (const job of jobs) {
     let w, h, target;
     if (job.page) {
@@ -45,4 +55,5 @@ try {
 } finally {
   await browser.close();
 }
+if (blocked.length) throw new Error("Pages asked for outside addresses: " + blocked.join(", "));
 await writeFile(path.join(outDir, "sizes.json"), JSON.stringify(sizes));

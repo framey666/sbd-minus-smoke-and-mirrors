@@ -8,7 +8,7 @@ Same words as the website, set for a small screen:
 
 Run from the repository root, after `npm run diagrams` and `mkdocs build`:
     python tools/epub/build-epub.py
-Needs beautifulsoup4, lxml, Pillow and PyYAML, plus the site's Node tools.
+Needs requirements-docs.txt and the site's Node tools (npm ci).
 """
 
 import copy
@@ -23,11 +23,14 @@ import subprocess
 import uuid
 import zipfile
 from datetime import datetime, timezone
+from urllib.parse import unquote
+from xml.etree import ElementTree
 
 import yaml
 from bs4 import BeautifulSoup, Comment
 from PIL import Image
 
+REPO_URL = "https://github.com/framey666/sbd-minus-smoke-and-mirrors"
 SITE_URL = "https://framey666.github.io/sbd-minus-smoke-and-mirrors/"
 TITLE = "Secure by Design, Minus the Smoke and Mirrors"
 BANNER = "Unofficial. Not MOD or NCSC endorsed."
@@ -311,6 +314,8 @@ toc = []   # (file name, title, [(file name, title)])
 with open("site/index.html", encoding="utf-8") as handle:
     published = BeautifulSoup(handle, "lxml").select_one(".sbd-published")
 line = " ".join(published.select_one(".sbd-published__line").get_text().split())
+commit = published.get("data-commit")
+changes = f"{REPO_URL}/compare/{commit}...main" if commit else f"{REPO_URL}/commits/main"
 notice = f"""<h1>{TITLE}</h1>
 <p>An unofficial, plain-English field manual for UK Secure by Design</p>
 <p>Iain Frame</p>
@@ -318,7 +323,8 @@ notice = f"""<h1>{TITLE}</h1>
 <p>This book is not written, endorsed or approved by the Ministry of Defence, the NCSC or any other part of government. All examples are notional. It is no substitute for your SRO, your contract or your security authorities.</p>
 <p>Text and evidence tests: CC BY 4.0. Code: MIT. Def Stan 05-138 identifiers are Crown copyright and appear only for cross-reference.</p>
 <p>In this edition, wide tables are set as entries, one per row. Where the text mentions a column, look for the label in italics.</p>
-<p>{esc(line)}. The website is the current version: <a href="{SITE_URL}">{SITE_URL}</a></p>"""
+<p>{esc(line)}. <a href="{changes}">What's changed since</a></p>
+<p>The website is the current version: <a href="{SITE_URL}">{SITE_URL}</a></p>"""
 docs.append(("notice", "Notice", xhtml("Notice", notice, "frontmatter")))
 for part, pages in parts:
     children = []
@@ -397,6 +403,27 @@ opf = f"""<?xml version="1.0" encoding="utf-8"?>
 container = """<?xml version="1.0" encoding="utf-8"?>
 <container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container"><rootfiles><rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/></rootfiles></container>
 """
+
+def check():
+    """Every page must be well-formed, and every link inside the book must land."""
+    pages = {f + ".xhtml": ElementTree.fromstring(text) for f, _, text in docs}
+    pages["nav.xhtml"] = ElementTree.fromstring(nav_doc)
+    ids = {f: {e.get("id") for e in root.iter()} for f, root in pages.items()}
+    broken = []
+    for f, root in pages.items():
+        for link in root.iter("{http://www.w3.org/1999/xhtml}a"):
+            href = link.get("href", "")
+            if re.match(r"[a-z]+:", href):
+                continue
+            target, _, anchor = href.partition("#")
+            target = target or f
+            if target not in pages or (anchor and unquote(anchor) not in ids[target]):
+                broken.append(f"{f} -> {href}")
+    if broken:
+        raise SystemExit("Links in the EPUB that go nowhere:\n  " + "\n  ".join(broken))
+
+
+check()
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 with zipfile.ZipFile(OUT, "w", zipfile.ZIP_DEFLATED) as z:
     z.writestr("mimetype", "application/epub+zip", zipfile.ZIP_STORED)

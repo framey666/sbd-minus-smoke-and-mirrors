@@ -44,6 +44,9 @@ jobs:
       # site/files/, so it's served from the site like the other downloads.
       # The build fails if any page asks for an outside address.
       - run: npm run pdf
+      # The Kindle (EPUB) edition, from the same pages, into the same folder.
+      # The build fails if a chapter, picture or link inside it is broken.
+      - run: python tools/epub/build-epub.py
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

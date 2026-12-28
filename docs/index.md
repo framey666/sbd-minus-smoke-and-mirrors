@@ -67,9 +67,9 @@ It follows the seven MOD Secure by Design steps from first idea to through-life,
 
     The [Glossary](manual/glossary.md)
 
-- **If you want it in Excel, offline or on paper**
+- **If you want it in Excel, on a Kindle or on paper**
 
-    [Get the files](get-the-files.md): direct downloads and the PDF edition, no GitHub needed
+    [Get the files](get-the-files.md): direct downloads, plus PDF and Kindle editions, no GitHub needed
 
 </div>
 
